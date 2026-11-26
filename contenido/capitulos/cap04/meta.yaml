@@ -1,0 +1,19 @@
+# ============================================================
+# CAP04 — metadatos
+# ============================================================
+
+capitulo: 4
+id: cap04
+modulo: "2"              # numeración del temario oficial
+titulo: "Salud del suelo y biocontrol de enfermedades y plagas"
+subtitulo: "Qué hace sano a un suelo, cómo cuidarlo y qué esperar de los bioinsumos"
+
+estado: borrador         # muestra | borrador | revisado | aprobado
+es_muestra: false
+
+# --- Atribución --------------------------------------------------------
+docente: "William Rivera"
+fuente_original: "salud-suelo-control-biologico.docx"
+
+# --- Clase -------------------------------------------------------------
+duracion: "90 min"

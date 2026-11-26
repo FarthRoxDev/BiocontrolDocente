@@ -72,7 +72,7 @@ se imprime sale de `modulo:` en cada `meta.yaml`.
 | cap01 | 4 | Biofertilización y micorrizas | sí | *(por asignar)* |
 | cap02 | 1 | Material de siembra élite y semilla artificial | sí | *(por asignar)* |
 | cap03 | 3.1 | Monitoreo y control de insectos | sí | *(por asignar)* |
-| cap04 | 2 | Biocontrol de enfermedades y salud del suelo | **falta** | *(por asignar)* |
+| cap04 | 2 | Salud del suelo y biocontrol de enfermedades y plagas | sí | **William Rivera** |
 | cap05 | 3.2 | Tratamientos poscosecha | sí | *(por asignar)* |
 
 El temario completo está en `referencias/temario-capacitaciones.docx`.
