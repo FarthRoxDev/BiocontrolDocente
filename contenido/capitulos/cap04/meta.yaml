@@ -17,3 +17,61 @@ fuente_original: "salud-suelo-control-biologico.docx"
 
 # --- Clase -------------------------------------------------------------
 duracion: "90 min"
+duracion_min: 90         # orientativo, verificar con la programación del curso
+duracion_detalle:
+  exposicion_min: 55
+  ejercicios_min: 25
+  cierre_min: 10
+
+curso: "Biocontrol y manejo biológico para productores agrícolas"
+institucion: "Laboratorio de Biocontrol, Centro de Investigación en Biotecnología (CIB) — TEC, Costa Rica"
+publico: "Productores agrícolas"
+
+# --- Paginación --------------------------------------------------------
+# Numeración GLOBAL del libro, medida en salidas/libro/cap04-paginas.json.
+# El cuerpo del capítulo ocupa las páginas 4–27 (los ejercicios van después).
+pagina_inicio: 4
+paginas_total: 24
+
+# --- Objetivos de aprendizaje -----------------------------------------
+objetivos:
+  - "Distinguir la calidad del suelo de la salud del suelo y explicar para qué sirve cada una."
+  - "Identificar las propiedades físicas, químicas y biológicas que conviene analizar antes de sembrar."
+  - "Nombrar las cuatro estrategias para aumentar la salud del suelo y reconocer el error que las anula."
+  - "Explicar qué es biocontrol y qué es bioprotección, y qué productos entran en cada concepto."
+  - "Reconocer las presentaciones comerciales de los bioinsumos y el nivel tecnológico con que fueron producidos."
+  - "Aplicar las recomendaciones de compra, almacenamiento, preparación de mezcla y aplicación de bioinsumos."
+  - "Revisar si un bioinsumo cumple los criterios mínimos de calidad antes de comprarlo."
+
+temas:
+  - salud y calidad del suelo
+  - cuidados para la salud del suelo
+  - biocontrol y bioprotección
+  - presentaciones comerciales y niveles tecnológicos
+  - categorías de registro
+  - recomendaciones de uso y criterios mínimos de calidad
+
+requisitos_previos:
+  - "Ninguno. Se parte de la experiencia de campo del participante."
+
+materiales_clase:
+  - "Un análisis de suelo real (del participante o de ejemplo) con el porcentaje de materia orgánica."
+  - "Dos o tres envases de bioinsumo con etiqueta y panfleto, de distinto nivel tecnológico si es posible."
+  - "Acceso a internet o capturas de la base de consultas del Servicio Fitosanitario del Estado."
+  - "Manual de bioinsumos registrados en Costa Rica, impreso o digital."
+  - "Calculadora o celular para el ejercicio de cálculo."
+
+archivos:
+  fuente: 01-fuente.md
+  libro: 02-libro.md
+  ejercicios: 03-ejercicios.md
+  docente: 04-docente.md
+  diapositivas: 05-diapositivas.md
+
+# --- Control de datos faltantes ---------------------------------------
+# El material original no traía ninguna de las cuatro figuras que su texto
+# referencia (2.1 a 2.4), perdió 18 citas bibliográficas al exportar y dejó
+# la dirección de la plataforma de registros como «XXXXXXXXXXXXX».
+# Buscar los marcadores <!-- FALTA: confirmar con el docente --> antes de
+# aprobar el capítulo.
+datos_pendientes: true
