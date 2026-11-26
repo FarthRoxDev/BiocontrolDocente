@@ -828,3 +828,72 @@ ul.bc-opciones>li::before{
    para no duplicar la numeración. */
 .bc-numeracion-propia h2::before,
 .bc-numeracion-propia h3::before{ content:none; }
+
+/* ============================================================
+   IDENTIDAD INSTITUCIONAL TEC
+   Capa que se aplica sobre la portada y los créditos. El azul
+   institucional manda en la cubierta, que es donde el libro se
+   presenta como producto del Tecnológico; dentro del libro siguen
+   gobernando los colores didácticos, que son los que el productor
+   usa para distinguir una nota de una precaución.
+   ============================================================ */
+
+.bc-portada{
+  background:var(--bc-tec-azul) !important;
+}
+.bc-portada__trama{
+  background-image:repeating-linear-gradient(
+    90deg, rgba(255,255,255,.07) 0 2px, transparent 2px 14px) !important;
+}
+
+/* El logotipo va arriba, con aire propio: el manual prohíbe
+   acompañarlo de otros elementos o alterarlo. */
+.bc-portada__marca{
+  position:absolute; top:20mm; left:22mm;
+  width:62mm; height:auto;
+}
+
+.bc-portada__colec{
+  color:rgba(255,255,255,.82) !important;
+}
+.bc-portada__titulo{ color:#FFFFFF !important; }
+.bc-portada__subtitulo{ color:rgba(255,255,255,.88) !important; }
+
+/* La regla roja cita la línea del logotipo: es el 5% de rojo que
+   el manual admite. */
+.bc-portada__regla{
+  border:0; height:3px; width:46mm; margin:var(--bc-s5) 0;
+  background:var(--bc-tec-rojo);
+}
+.bc-portada__capitulo{
+  font-family:var(--bc-font-cuerpo); font-size:var(--bc-t-h3);
+  color:#FFFFFF; margin:0 0 var(--bc-s2);
+}
+.bc-portada__autor{
+  font-family:var(--bc-font-cuerpo); font-size:10.5pt;
+  color:rgba(255,255,255,.80); margin:0;
+}
+.bc-portada__pie{ color:rgba(255,255,255,.78) !important; }
+.bc-portada__proyecto{
+  display:block; max-width:120mm; font-size:7.6pt; line-height:1.45;
+  color:rgba(255,255,255,.62); margin-bottom:var(--bc-s2);
+}
+.bc-portada__sello{
+  border-color:var(--bc-tec-rojo) !important;
+  color:var(--bc-tec-rojo) !important;
+}
+
+/* --- Créditos ------------------------------------------------ */
+.bc-creditos__marca{ width:52mm; height:auto; margin-bottom:var(--bc-s6); }
+.bc-creditos h2{ color:var(--bc-tec-azul); }
+.bc-creditos__proyecto{
+  font-size:9.5pt; line-height:1.5; color:var(--bc-tinta-suave);
+  border-left:3px solid var(--bc-tec-rojo);
+  padding-left:var(--bc-s3); margin:0 0 var(--bc-s5);
+}
+
+/* --- Apertura de capítulo ------------------------------------ */
+/* El número grande pasa a azul institucional: es el elemento que
+   más se repite en el libro y lo ancla al TEC sin teñir el resto. */
+.bc-apertura__numero{ color:var(--bc-tec-azul-20) !important; }
+.bc-apertura__rotulo{ color:var(--bc-tec-azul) !important; }

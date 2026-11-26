@@ -12,7 +12,7 @@ estado: borrador         # muestra | borrador | revisado | aprobado
 es_muestra: false
 
 # --- Atribución --------------------------------------------------------
-docente: "William Rivera"
+docente: "Dr. William Rivera Méndez"
 fuente_original: "salud-suelo-control-biologico.docx"
 
 # --- Clase -------------------------------------------------------------
@@ -75,3 +75,13 @@ archivos:
 # Buscar los marcadores <!-- FALTA: confirmar con el docente --> antes de
 # aprobar el capítulo.
 datos_pendientes: true
+
+# --- Identidad de la obra ---------------------------------------------
+coleccion: "Capacitación para el sector hortícola"
+libro: "Biotecnología agrícola aplicada"
+libro_subtitulo: "Guía para agricultores y extensionistas"
+proyecto: >
+  Proyecto de Extensión: Fortalecimiento de las capacidades productivas del sector hortícola mediante la formación en biotecnología agrícola aplicada a la producción agropecuaria sostenible para agricultores y extensionistas
+editor: "Tecnológico de Costa Rica"
+institucion_sigla: "TEC"
+anio: 2026

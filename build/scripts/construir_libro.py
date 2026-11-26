@@ -685,6 +685,7 @@ def main(argv=None) -> int:
     capitulo = {
         "id": cap,
         "numero": meta.get("numero", f"{numero_int:02d}"),
+        "modulo": str(meta.get("modulo", "")) or None,
         "numero_int": numero_int,
         "titulo": meta.get("titulo", f"Capítulo {numero_int}"),
         "bajada": meta.get("bajada") or meta.get("subtitulo", ""),
@@ -702,12 +703,18 @@ def main(argv=None) -> int:
         "licencia": meta.get("licencia", ""),
         "nota_legal": meta.get("nota_legal", ""),
         "muestra": bool(meta.get("muestra", "[MUESTRA]" in str(capitulo["titulo"]))),
+        "proyecto": meta.get("proyecto", ""),
         "edicion_docente": es_docente,
     }
-    creditos = meta.get("creditos") or (
-        [{"rol": "Material del docente", "nombre": capitulo["docente"]}]
-        if capitulo["docente"] else []
-    )
+    dir_marca = RAIZ / "diseno" / "assets" / "marca"
+    marca = {}
+    for clave, archivo in (("logo", "tec-logo.svg"), ("logo_blanco", "tec-logo-blanco.svg")):
+        f = dir_marca / archivo
+        marca[clave] = f.resolve().as_uri() if f.exists() else ""
+
+    # El docente ya se imprime como "Contenido académico" en la plantilla;
+    # no se repite aquí.
+    creditos = meta.get("creditos") or []
 
     # --- markdown → bloques → HTML -------------------------------------
     aparte: dict = {}
@@ -766,6 +773,7 @@ def main(argv=None) -> int:
             css_tokens=Markup(tokens),
             css_libro=Markup(css_libro),
             libro=libro,
+            marca=marca,
             capitulo=capitulo,
             creditos=creditos,
             indice=indice_render,

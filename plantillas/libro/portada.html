@@ -1,39 +1,63 @@
 {# ------------------------------------------------------------------
-   portada.html — portada a sangre completa + página de créditos.
-   Variables: libro{coleccion,titulo,subtitulo,edicion,anio,editor,
-                    isbn,licencia,nota_legal}, capitulo{...},
-              creditos[] (lista de {rol, nombre})
+   portada.html — portada a sangre + página de créditos.
+   La portada es institucional: azul PANTONE 295C del TEC y el
+   logotipo en su versión negativa, que es la que el Manual de
+   Identidad permite sobre fondo azul sólido. El verde y el ocre del
+   libro no aparecen aquí: son los colores del contenido didáctico,
+   no de la marca.
+   Variables: libro{...,proyecto}, marca{logo,logo_blanco},
+              capitulo{...}, creditos[]
    ------------------------------------------------------------------ #}
 <section class="bc-portada" id="portada">
-  <div class="bc-portada__banda"></div>
   <div class="bc-portada__trama"></div>
 
+  {% if marca.logo_blanco %}
+  <img class="bc-portada__marca" src="{{ marca.logo_blanco }}"
+       alt="Tecnológico de Costa Rica">
+  {% endif %}
+
   <div class="bc-portada__contenido">
-    <p class="bc-portada__colec">{{ libro.coleccion | default('Colección Biocontrol') }}</p>
+    <p class="bc-portada__colec">{{ libro.coleccion }}</p>
     <h1 class="bc-portada__titulo">{{ libro.titulo }}</h1>
     {% if libro.subtitulo %}
     <p class="bc-portada__subtitulo">{{ libro.subtitulo }}</p>
     {% endif %}
     <hr class="bc-portada__regla">
-    <p class="bc-portada__subtitulo" style="font-size:var(--bc-t-h3)">
-      Capítulo {{ capitulo.numero }} &middot; {{ capitulo.titulo }}
+    <p class="bc-portada__capitulo">
+      Módulo {{ capitulo.modulo | default(capitulo.numero) }} &middot; {{ capitulo.titulo }}
     </p>
+    {% if capitulo.docente %}
+    <p class="bc-portada__autor">{{ capitulo.docente }}</p>
+    {% endif %}
   </div>
 
   <div class="bc-portada__pie">
     {% if libro.muestra %}<span class="bc-portada__sello">[MUESTRA]</span><br>{% endif %}
-    <strong>{{ libro.editor | default('Equipo Biocontrol') }}</strong><br>
-    {{ libro.edicion | default('Primera edición') }} &middot; {{ libro.anio }}
+    {% if libro.proyecto %}<span class="bc-portada__proyecto">{{ libro.proyecto }}</span><br>{% endif %}
+    <strong>{{ libro.editor }}</strong> &middot; {{ libro.edicion | default('Primera edición') }} &middot; {{ libro.anio }}
   </div>
 </section>
 
 <section class="bc-creditos bc-libro" id="creditos">
+  {% if marca.logo %}
+  <img class="bc-creditos__marca" src="{{ marca.logo }}" alt="Tecnológico de Costa Rica">
+  {% endif %}
+
   <h2>Créditos de la edición</h2>
+
+  {% if libro.proyecto %}
+  <p class="bc-creditos__proyecto">{{ libro.proyecto }}</p>
+  {% endif %}
+
   <dl>
     <dt>Título</dt>
     <dd>{{ libro.titulo }}{% if libro.subtitulo %}. {{ libro.subtitulo }}{% endif %}</dd>
-    <dt>Capítulo</dt>
-    <dd>{{ capitulo.numero }}. {{ capitulo.titulo }}</dd>
+    <dt>Módulo</dt>
+    <dd>{{ capitulo.modulo | default(capitulo.numero) }}. {{ capitulo.titulo }}</dd>
+    {% if capitulo.docente %}
+    <dt>Contenido académico</dt>
+    <dd>{{ capitulo.docente }}</dd>
+    {% endif %}
     {% for c in creditos %}
     <dt>{{ c.rol }}</dt>
     <dd>{{ c.nombre }}</dd>
@@ -45,9 +69,10 @@
     <dt>Edición</dt>
     <dd>{{ libro.edicion | default('Primera edición') }}, {{ libro.anio }}</dd>
   </dl>
+
   <p class="bc-creditos__legal">
-    {{ libro.nota_legal | default('Material didáctico de uso interno para capacitación de productores agrícolas.
-    Las dosis, cepas y cifras que aparecen en este capítulo provienen del material aportado por el docente;
+    {{ libro.nota_legal | default('Material didáctico elaborado en el marco del proyecto de extensión indicado.
+    Las dosis, cepas y cifras que aparecen en este módulo provienen del material aportado por el docente;
     ante cualquier duda, consultar siempre con el asesor técnico responsable del lote.') }}
     {% if libro.isbn %}<br>ISBN {{ libro.isbn }}.{% endif %}
     {% if libro.licencia %}<br>{{ libro.licencia }}.{% endif %}

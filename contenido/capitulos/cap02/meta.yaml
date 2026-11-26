@@ -14,7 +14,7 @@ es_muestra: false
 
 # --- Atribución --------------------------------------------------------
 # No se sabe quién entregó material-siembra-elite.pptx. NO adivinar.
-docente: null            # <!-- FALTA: confirmar con el docente -->
+docente: "MSc. Luis Barboza Fallas"
 fuente_original: "material-siembra-elite.pptx"
 docente_revisor: null    # <!-- FALTA: confirmar con el docente -->
 fecha_material: null
@@ -81,3 +81,13 @@ archivos:
 #   <!-- FALTA: confirmar con el docente -->
 # Buscar esos marcadores antes de aprobar el capítulo.
 datos_pendientes: true
+
+# --- Identidad de la obra ---------------------------------------------
+coleccion: "Capacitación para el sector hortícola"
+libro: "Biotecnología agrícola aplicada"
+libro_subtitulo: "Guía para agricultores y extensionistas"
+proyecto: >
+  Proyecto de Extensión: Fortalecimiento de las capacidades productivas del sector hortícola mediante la formación en biotecnología agrícola aplicada a la producción agropecuaria sostenible para agricultores y extensionistas
+editor: "Tecnológico de Costa Rica"
+institucion_sigla: "TEC"
+anio: 2026

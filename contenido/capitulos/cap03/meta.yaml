@@ -14,7 +14,7 @@ es_muestra: false
 
 # --- Atribución --------------------------------------------------------
 # Completar con el docente que entregó el material.
-docente: null            # FALTA: confirmar quién aportó monitoreo-control-insectos.docx
+docente: "Dr. Randall Chacón Cerdas"
 fuente_original: "monitoreo-control-insectos.docx"
 docente_revisor: null    # <!-- FALTA: confirmar con el docente -->
 fecha_material: null
@@ -95,3 +95,13 @@ archivos:
 #   <!-- FALTA: confirmar con el docente -->
 # Buscar esos marcadores antes de aprobar el capítulo.
 datos_pendientes: true
+
+# --- Identidad de la obra ---------------------------------------------
+coleccion: "Capacitación para el sector hortícola"
+libro: "Biotecnología agrícola aplicada"
+libro_subtitulo: "Guía para agricultores y extensionistas"
+proyecto: >
+  Proyecto de Extensión: Fortalecimiento de las capacidades productivas del sector hortícola mediante la formación en biotecnología agrícola aplicada a la producción agropecuaria sostenible para agricultores y extensionistas
+editor: "Tecnológico de Costa Rica"
+institucion_sigla: "TEC"
+anio: 2026

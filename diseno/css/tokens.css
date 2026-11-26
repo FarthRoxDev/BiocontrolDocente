@@ -21,6 +21,19 @@
   --bc-alerta-600:#B3432B;  /* precaución, dosis, fitotoxicidad */
   --bc-alerta-100:#FBE8E3;
 
+  /* --- Identidad institucional TEC -------------------------
+     Manual de Identidad Institucional del Tecnológico de Costa Rica.
+     El azul es PANTONE 295C y el rojo, PANTONE 032C. No se alteran:
+     son marca registrada, no decisiones de diseño de este libro.
+     El manual pide una proporción cercana a 70% blanco, 20% azul,
+     5% rojo y 5% otros colores, y advierte contra usar rojo, cian o
+     la combinación amarillo+azul en proporciones significativas,
+     porque identifican a otras universidades estatales.           */
+  --bc-tec-azul:#002855;
+  --bc-tec-azul-80:#335270;
+  --bc-tec-azul-20:#CCD4DD;
+  --bc-tec-rojo:#EF3340;
+
   --bc-papel:#FFFFFF;       /* fondo de página (blanco) */
   --bc-papel-alt:#F4F5F4;   /* gris casi blanco, para separar bloques */
   --bc-tinta:#1A2420;       /* texto cuerpo */

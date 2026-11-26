@@ -139,7 +139,7 @@ Los cuatro grupos no compiten: se ayudan. Libro, **página 6**.
 ---
 slide: 6
 pagina: 7
-seccion: micorrizas-el-hongo-que-le-alarga-la-raiz
+seccion: micorrizas-el-hongo-que-explora-donde-la-raiz-no-llega
 titulo: "El hongo llega donde la raíz no llega"
 layout: vinetas
 ---
@@ -165,7 +165,7 @@ Libro, **página 7**.
 ---
 slide: 7
 pagina: 7
-seccion: micorrizas-el-hongo-que-le-alarga-la-raiz
+seccion: micorrizas-el-hongo-que-explora-donde-la-raiz-no-llega
 titulo: "Sin raíz viva, la micorriza se muere"
 layout: dato
 dato: "Raíz viva"
@@ -217,7 +217,7 @@ No atribuir efectos por género más allá de la tabla del libro
 ---
 slide: 9
 pagina: 9
-seccion: fijadores-de-nitrogeno-sacarlo-del-aire
+seccion: fijadores-de-nitrogeno-tomarlo-del-aire
 titulo: "El nitrógeno del aire, convertido en amonio"
 layout: vinetas
 ---
@@ -243,7 +243,7 @@ inoculación no ocurrió. Libro, **página 8**.
 ---
 slide: 10
 pagina: 9
-seccion: solubilizadores-de-fosforo-abrir-lo-que-esta-bajo-llave
+seccion: solubilizadores-de-fosforo-liberar-el-que-esta-bajo-llave
 titulo: "El fósforo ya está ahí, pero bajo llave"
 layout: dato
 dato: "90 %"
@@ -266,7 +266,7 @@ promueve crecimiento. Libro, **página 9**.
 ---
 slide: 11
 pagina: 10
-seccion: pgpr-los-que-mandan-senales
+seccion: pgpr-las-bacterias-que-mandan-senales
 titulo: "Las PGPR no dan comida: mandan señales"
 layout: vinetas
 ---

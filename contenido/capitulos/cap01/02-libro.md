@@ -136,7 +136,7 @@ mejor que las de una sola.
 
 <!-- pagina: 7 -->
 
-## Micorrizas: el hongo que le alarga la raíz
+## Micorrizas: el hongo que explora donde la raíz no llega
 
 Las micorrizas arbusculares —en las etiquetas las va a ver como **HMA**— son
 hongos del suelo que se asocian con la raíz. Se asocian con más del **80 % de las
@@ -197,7 +197,7 @@ comparando dos productos de precio parecido, ese es un criterio a favor.
 
 <!-- pagina: 9 -->
 
-## Fijadores de nitrógeno: sacarlo del aire
+## Fijadores de nitrógeno: tomarlo del aire
 
 El aire que usted respira es casi todo nitrógeno, pero la planta no lo puede
 tomar de ahí. Las bacterias fijadoras sí: lo capturan y lo convierten en
@@ -231,7 +231,7 @@ cuál es, pregunte antes de comprar.
 
 <!-- pagina: 9 -->
 
-## Solubilizadores de fósforo: abrir lo que está bajo llave
+## Solubilizadores de fósforo: liberar el que está bajo llave
 
 Este es el grupo que más sorprende al productor, porque ataca un problema que
 casi nadie tiene medido.
@@ -264,7 +264,7 @@ comerciales lo incluyen: hace tres trabajos a la vez.
 
 <!-- pagina: 10 -->
 
-## PGPR: los que mandan señales
+## PGPR: las bacterias que mandan señales
 
 Las siglas significan bacterias promotoras del crecimiento vegetal. Este grupo
 no le consigue nutrientes a la planta: le **manda señales químicas**.
@@ -358,7 +358,7 @@ cultivo como el suyo y en **condiciones parecidas** a las suyas.
 
 <!-- pagina: 13 -->
 
-## Con qué NO se puede mezclar
+## Con qué no se puede mezclar
 
 Si de este capítulo se lleva una sola página, que sea esta. Un biofertilizante
 mal mezclado no rinde menos: **no rinde nada**, y usted pagó por él igual.

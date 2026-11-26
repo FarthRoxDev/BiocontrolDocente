@@ -691,8 +691,14 @@ def main(argv=None):
     ap.add_argument("--entrada", help="ruta explicita a un .md de diapositivas")
     ap.add_argument("--slug", help="nombre base de las salidas si se usa --entrada")
     ap.add_argument("--salida", help="directorio de salida (default salidas/presentacion)")
+    # El .pptx se entrega EDITABLE por defecto: quien da la clase necesita
+    # poder cambiar una palabra sin volver a generar el proyecto entero.
+    # --imagen-fiel vuelve a la ruta anterior, que reproduce el diseño HTML
+    # exacto pero deja cada diapositiva como una foto intocable.
+    ap.add_argument("--imagen-fiel", action="store_true",
+                    help="construye el .pptx con cada diapositiva como imagen, en vez de texto editable")
     ap.add_argument("--texto-editable", action="store_true",
-                    help="construye el .pptx con cajas de texto nativas en vez de PNG a sangre")
+                    help=argparse.SUPPRESS)   # compatibilidad: ya es el comportamiento por defecto
     ap.add_argument("--umbral-palabras", type=int, default=UMBRAL_PALABRAS,
                     help=f"palabras maximas por diapositiva antes de avisar (default {UMBRAL_PALABRAS})")
     ap.add_argument("--marcar-densas", action="store_true",
@@ -744,12 +750,12 @@ def main(argv=None):
     dir_png = dir_salida / f"_png-{slug}"
     pngs = exportar_pdf_y_pngs(ruta_html, ruta_pdf, dir_png, len(slides))
     print(f"PDF  : {ruta_pdf}")
-    if len(pngs) != len(slides) and not args.texto_editable:
+    if len(pngs) != len(slides) and not (not args.imagen_fiel):
         aviso(f"se rasterizaron {len(pngs)} de {len(slides)} diapositivas")
 
     ruta_pptx = dir_salida / f"{slug}.pptx"
-    construir_pptx(slides, pngs, ruta_pptx, args.texto_editable)
-    modo = "texto editable (cajas nativas)" if args.texto_editable else "imagen fiel (PNG a sangre)"
+    construir_pptx(slides, pngs, ruta_pptx, (not args.imagen_fiel))
+    modo = "texto editable (cajas nativas)" if (not args.imagen_fiel) else "imagen fiel (PNG a sangre)"
     print(f"PPTX : {ruta_pptx}  [{modo}, notas del expositor como texto real]")
 
     paginas = [s.pagina for s in slides if s.pagina is not None]

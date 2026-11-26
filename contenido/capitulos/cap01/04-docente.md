@@ -165,7 +165,7 @@ cuarto (PGPR) sobre la fisiología de la planta.
 
 Cómo explicarla: dibujar en la pizarra una raíz y cuatro flechas rotuladas
 con los cuatro grupos. Decir el trabajo de cada uno en cinco palabras:
-«alarga la raíz», «saca nitrógeno del aire», «abre el fósforo bloqueado»,
+«explora donde la raíz no llega», «toma nitrógeno del aire», «abre el fósforo bloqueado»,
 «manda señales». No entrar en géneros todavía. Advertir que cuando un
 vendedor dice «un biofertilizante» sin decir de cuál grupo habla, no se
 sabe qué se está comprando.
@@ -282,7 +282,7 @@ pegadas todas al inicio. Dejar el dibujo para el tramo siguiente.
 **Pregunta de discusión:** ¿en qué semana de su ciclo entra usted hoy al
 lote con la primera aplicación, y le cabe ahí el biofertilizante?
 
-### 48–55 min · Con qué NO se puede mezclar
+### 48–55 min · Con qué no se puede mezclar
 
 **Diapositivas 14–15 (fungicida, bactericida y cobre matan el biofertilizante; compatible, espaciar o no mezclar). Libro: página 12.**
 
