@@ -142,7 +142,7 @@ Si piden dosis de compost o de bocashi: el material no las trae.
 ---
 slide: 6
 pagina: 9
-seccion: carbono-insoluble-el-que-tarda-cien-anos
+seccion: carbono-insoluble-el-que-tarda-cien-anos-en-formarse
 titulo: "Cien años para hacerse, una labor para perderlo"
 layout: dato
 dato: "100–200 años"
@@ -167,7 +167,7 @@ suelo» no venía en el documento. **No improvisar el esquema.**
 slide: 7
 pagina: 10
 seccion: si-agrega-microorganismos-y-no-agrega-carbono-esta-botando-la-plata
-titulo: "Microorganismos sin carbono es botar la plata"
+titulo: "Echar microorganismos sin carbono es botar la plata"
 layout: dato
 dato: "Primero el carbono"
 cita: "Agregar microorganismos al suelo tiene sentido solamente si, a la vez, se está mejorando la incorporación de materia orgánica y de carbono insoluble."
@@ -196,7 +196,7 @@ microorganismos solos**.
 ---
 slide: 8
 pagina: 11
-seccion: las-labores-lo-que-usted-hace-en-el-suelo-mata-o-salva
+seccion: las-labores-cada-practica-agresiva-le-cobra-al-suelo
 titulo: "Después de cada golpe, recargue el suelo"
 layout: vinetas
 ---
@@ -207,7 +207,7 @@ layout: vinetas
 
 :::notas
 **25–28 min.** Los microorganismos que conectan el suelo con la planta son
-altamente susceptibles a las labores del agricultor. No se trata de prohibir
+muy sensibles a las labores del agricultor. No se trata de prohibir
 nada: cada labor agresiva le cobra algo al suelo que después hay que
 reponer.
 
@@ -220,7 +220,7 @@ el suelo no levanta.
 ---
 slide: 9
 pagina: 12
-seccion: biocontrol-una-estrategia-vieja-con-nombre-nuevo
+seccion: biocontrol-una-estrategia-antigua-con-nombre-nuevo
 titulo: "El biocontrol no es nuevo: es milenario"
 layout: vinetas
 ---
@@ -231,7 +231,7 @@ layout: vinetas
 - En el país: 50 años de uso comercial, 15 de crecimiento
 
 :::notas
-**28–31 min.** Bajar el misterio: es una estrategia vieja con nombre nuevo.
+**28–31 min.** Bajar el misterio: es una estrategia antigua con nombre nuevo.
 Antes se clasificaba en clásico, por aumentación y por conservación, según
 la intervención humana; hoy por el tipo de organismo o producto
 —invertebrados, nematodos, hongos, bacterias, virus, metabolitos
@@ -247,7 +247,7 @@ crecimiento comercial en el mundo.
 ---
 slide: 10
 pagina: 14
-seccion: bioproteccion-el-paraguas-grande
+seccion: bioproteccion-la-caja-grande
 titulo: "Bioprotección es la caja grande"
 layout: vinetas
 ---
@@ -333,7 +333,7 @@ estimarla.**
 ---
 slide: 13
 pagina: 19
-seccion: registro-como-saber-si-el-producto-existe-de-verdad
+seccion: registro-como-saber-si-el-producto-esta-inscrito
 titulo: "Sin registro no hay a quién reclamarle"
 layout: vinetas
 ---
@@ -396,7 +396,7 @@ layout: vinetas
 - Fresco, seco y sin sol directo
 - Empaque abierto: **consumir el producto**
 - Artrópodos y nematodos: no guardarlos
-- Casero u hongo en agua: **máximo 2 días**
+- Bacteria casera u hongo en agua: **máximo 2 días**
 
 :::notas
 **46–49 min.** Unir almacenamiento (**página 21**) y preparación de la
@@ -428,8 +428,8 @@ layout: tabla
 | Fungistático | No usar |
 
 :::notas
-**49–52 min.** Media página que es plata contante: una mezcla mal hecha no
-rinde menos, no rinde nada.
+**49–52 min.** Media página que vale plata: una mezcla mal hecha no rinde
+menos, no rinde nada.
 
 Sí se pueden mezclar siempre: adherentes, penetrantes, coadyuvantes y
 reguladores de dureza del agua. Con fertilizantes sintéticos, algunas

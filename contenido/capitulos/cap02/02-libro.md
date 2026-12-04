@@ -220,8 +220,8 @@ llegue el lote, resuelva eso antes de hacer el pedido.
 ## Aclimatación: del frasco al campo, poco a poco
 
 Dentro del frasco la planta vive protegida: humedad alta, sin viento, sin sol
-directo. Al salir tiene que aprender a controlar su propia agua y a funcionar en
-un ambiente real. Ese cambio tiene que ser **gradual**.
+directo. Al salir tiene que ajustar su manejo del agua y funcionar en un
+ambiente real. Ese cambio tiene que ser **gradual**.
 
 :::figura{src="../../../diseno/assets/cap02/material-siembra-elite-d07-3.jpg" pie="De izquierda a derecha, la secuencia completa: plántulas en frasco, bandeja bajo domo con humedad alta y plantas ya firmes, listas para el campo."}
 :::
@@ -275,15 +275,15 @@ manejo de su finca.
 | 1 | ¿Corresponde a la variedad o clon solicitado? | No lo siembre: consulte al proveedor |
 | 2 | ¿Tiene lote, fecha, proveedor y cantidad? | Pida los datos antes de descargar |
 | 3 | ¿Llega firme, sin olor raro ni pudrición? | Separe y fotografíe |
-| 4 | ¿Las raíces y el sustrato están en condición adecuada? | Separe y consulte |
+| 4 | ¿Las raíces y el sustrato vienen en buenas condiciones? | Separe y consulte |
 | 5 | ¿Hay plantas que deben separarse y fotografiarse? | Hágalo antes de mezclar |
 :::
 
 :::precaucion
 **Separar no significa desechar: significa no mezclar hasta aclarar.** Una
 bandeja apartada y fotografiada se puede reclamar, se puede consultar y se puede
-sembrar aparte para ver qué pasa. Una bandeja dudosa ya revuelta con las buenas
-no se puede hacer nada con ella.
+sembrar aparte para ver qué pasa. Con una bandeja dudosa ya revuelta con las
+buenas no se puede hacer nada.
 :::
 
 :::ejemplo
@@ -465,9 +465,9 @@ Y después, el semáforo:
 :::tabla{titulo="Cuadro 9. Cómo se lee el semáforo"}
 | Luz | Qué vio | Qué hace |
 |---|---|---|
-| **Verde** | Misma recomendación de etiqueta, agua limpia, uso inmediato | Mezcle y aplique |
+| **Verde** | La etiqueta autoriza la mezcla, agua limpia y uso inmediato | Mezcle y aplique |
 | **Amarillo** | No hay información clara | Haga una prueba pequeña y consulte |
-| **Rojo** | Grumos, sedimento raro, mal olor o contradicción de etiqueta | **No mezcle** |
+| **Rojo** | Grumos, sedimento raro, mal olor o contradicción con la etiqueta | **No mezcle** |
 :::
 
 :::precaucion
@@ -479,7 +479,7 @@ No reemplaza la etiqueta ni una prueba sobre unas pocas plantas.
 
 <!-- pagina: 17 -->
 
-## Trasplante: proteger raíces, humedad y tiempo
+## Trasplante: cuidar las raíces, la humedad y el tiempo
 
 Un material caro y bien cuidado durante meses se puede perder en minutos: sol,
 viento, un golpe, una profundidad equivocada.
@@ -490,7 +490,7 @@ viento, un golpe, una profundidad equivocada.
 Cinco reglas, en orden:
 
 1. **Prepare la cama y el riego antes de sacar las plantas.** El agua lista primero; las plantas, de últimas.
-2. **Tome la plántula por el cepellón, no por el tallo.** El tallo se estrangula y la planta no se repone.
+2. **Tome la plántula por el cepellón, no por el tallo.** El tallo se machuca y la planta no se repone.
 3. **Evite raíces expuestas al sol y al viento.** Lo que se seca ahí no vuelve.
 4. **Siembre a profundidad adecuada, sin compactar de más.** La raíz necesita aire.
 5. **Revise el lote en las horas siguientes y registre las pérdidas.** Esas horas le dicen si hubo que corregir algo.
@@ -584,8 +584,8 @@ responsable y sin fecha no se adopta.
 
 ## Los cinco desafíos que hay que mirar de frente
 
-El material presenta cinco desafíos para que esta tecnología funcione de verdad
-en la finca. No son motivos para descartarla: son las cosas que hay que resolver
+Para que esta tecnología funcione de verdad en la finca hay cinco desafíos por
+delante. No son motivos para descartarla: son las cosas que hay que resolver
 antes de escalar.
 
 :::tabla{titulo="Cuadro 12. Los cinco desafíos"}
@@ -626,7 +626,7 @@ su plan en cinco líneas:
 3. Hay cuatro tipos de material y cada uno se vigila distinto: sexual, vegetativo, in vitro y artificial. En el vegetativo se mueve tejido vivo, y con él se puede mover una enfermedad.
 4. El material élite recorre cinco etapas: planta madre, verificación, multiplicación, aclimatación y finca. Si se pierde la etiqueta o se mezclan lotes, se pierde parte de lo que usted pagó.
 5. «In vitro» dice cómo se produjo el material, no qué va a rendir. Pregunte siempre qué protocolo de aclimatación acompaña la entrega.
-6. La aclimatación va de a poco: sombra y humedad alta, menos protección gradualmente, riego sin encharcar, y al campo solo cuando la planta está firme. La mortalidad temprana suele ser que se aceleró o que se saturó.
+6. La aclimatación va de a poco: sombra y humedad alta, menos protección gradualmente, riego sin encharcar, y al campo solo cuando la planta está firme. La mortalidad temprana suele deberse a que se aceleró o a que se saturó.
 7. La recepción es la página que no se puede saltar: cinco preguntas al abrir el lote, antes de sembrar. Separar no es desechar: es no mezclar hasta aclarar.
 8. Registre a los días 0, 7, 14, 21 y 30, y calcule el prendimiento: plantas vivas ÷ plantas sembradas × 100. Cuente todos los lotes en la misma fecha.
 9. La semilla artificial es un propágulo vivo encapsulado, no una semilla común recubierta. Exija viabilidad, capacidad de convertirse en planta, almacenamiento, sanidad y evidencia de establecimiento real.

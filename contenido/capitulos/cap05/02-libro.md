@@ -197,7 +197,7 @@ manipulación hay riesgo.
 :::glosario
 **FIFO.** Del inglés *first in, first out*: primero en entrar, primero en salir. El lote más viejo se despacha primero.
 
-**HR (humedad relativa).** Cuánta agua tiene el aire comparada con la que podría tener. Humedad alta reduce la marchitez; demasiada alta produce agua libre y moho.
+**HR (humedad relativa).** Cuánta agua tiene el aire comparada con la que podría tener. Humedad alta reduce la marchitez; demasiado alta produce agua libre y moho.
 
 **Agua libre.** Gotas de agua sobre el producto, por condensación o por lavado mal escurrido. Es el ambiente que el hongo necesita.
 :::
@@ -243,8 +243,8 @@ a daño o enfermedad.
 Estas cinco acciones no requieren inversión. Requieren que alguien las haga
 cumplir todos los días.
 
-- **Sombra ya.** Coloque el producto de inmediato bajo sombra ventilada y acorte
-  el tiempo hasta el acondicionamiento o el enfriamiento.
+- **Sombra de inmediato.** Coloque el producto bajo sombra ventilada y acorte el
+  tiempo hasta el acondicionamiento o el enfriamiento.
 - **Recipientes sanos.** Limpios, lisos y del tamaño adecuado. Retire bordes,
   grapas o astillas que puedan perforar.
 - **Nada de lanzar.** No lance, no arrastre, no vacíe desde altura. Baje el
@@ -271,7 +271,7 @@ empaque se definen por producto, no por costumbre de la bodega.
 
 <!-- pagina: 11 -->
 
-## El agua de lavado: si solo lee una página, lea esta
+## El agua de lavado: donde el producto sano se contamina
 
 Acá se pierde más producto del que la mayoría cree, y se pierde de la forma más
 injusta: **el producto sano se contamina en el tanque**.
@@ -396,7 +396,7 @@ maduración, la pérdida de agua y el crecimiento de muchos microorganismos.
 **Cadena de frío.** Mantener la temperatura sin interrupciones desde el empaque hasta el destino. Si se corta en un tramo, se perdió.
 :::
 
-El preenfriamiento remueve el calor de campo; la refrigeración posterior
+El preenfriamiento retira el calor de campo; la refrigeración posterior
 mantiene la condición. Los dos tienen que formar **una cadena continua**.
 
 La humedad relativa alta suele reducir la marchitez y la pérdida de peso, pero
@@ -500,7 +500,7 @@ lo cocina. El nivel bajo costo también tiene su riesgo, y es el más silencioso
 ## Qué conviene saber de cada tratamiento técnico
 
 **Térmicos.** En algunos casos controlan insectos o patógenos y modifican
-respuestas del hospedero. La combinación de tiempo y temperatura **debe
+la respuesta del propio fruto. La combinación de tiempo y temperatura **debe
 validarse** para no dañar el producto.
 
 **Recubrimientos.** Reducen la transferencia de vapor de agua y de gases. Una

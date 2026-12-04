@@ -157,7 +157,7 @@ Multiplicación rápida, más uniformidad, saneamiento, poco espacio
 
 ### No garantiza
 
-Planta libre de todo, supervivencia sin aclimatación, rendimiento con suelo malo
+Planta libre de todo, supervivencia sin aclimatación, rendimiento con suelo o riego deficientes
 
 :::notas
 **23–28 min.** Preguntar primero: «¿qué creen que les garantiza una
@@ -188,8 +188,8 @@ layout: vinetas
 
 :::notas
 **28–32 min.** Si hay bandejas o un domo a mano, mostrarlos. Explicar que
-dentro del frasco la planta vivía protegida y al salir tiene que aprender a
-controlar su propia agua.
+dentro del frasco la planta vivía protegida y al salir tiene que ajustar su
+manejo del agua.
 
 **Dato pendiente:** el material no da duración de cada paso, ni porcentaje
 de sombra, ni rango de humedad. Está marcado en el libro, **página 10**. Si
@@ -231,7 +231,7 @@ layout: vinetas
 - ¿Es la variedad o clon que pedí?
 - ¿Trae lote, fecha, proveedor, cantidad?
 - ¿Llega firme, sin olor ni pudrición?
-- ¿Raíces y sustrato en buena condición?
+- ¿Raíces y sustrato en buenas condiciones?
 - ¿Hay plantas que separar?
 
 :::notas
@@ -387,12 +387,12 @@ mezcla.** No reemplaza la etiqueta.
 ---
 slide: 15
 pagina: 17
-seccion: trasplante-proteger-raices-humedad-y-tiempo
-titulo: "Se pierden en minutos"
+seccion: trasplante-cuidar-las-raices-la-humedad-y-el-tiempo
+titulo: "Meses de cuidado se pierden en minutos"
 layout: vinetas
 ---
 
-# Se pierden en minutos
+# Meses de cuidado se pierden en minutos
 
 - Cama y riego listos antes de sacar las plantas
 - Por el cepellón, nunca por el tallo

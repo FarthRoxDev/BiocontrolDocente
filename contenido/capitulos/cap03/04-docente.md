@@ -146,7 +146,7 @@ Advertir que el Cuadro 1 es orientación, no identificación definitiva.
 Discusión: «¿quién ha matado una mariquita creyendo que era plaga?».
 
 ### 24–32 min · Dónde mirar · **actividad de campo**
-**Diapositiva 5 «El envés es el órgano que nadie revisa» · libro página 10**
+**Diapositiva 5 «El envés es el órgano que casi nadie revisa» · libro página 10**
 
 Idea única: *el envés concentra lo que importa, y es donde tampoco llega la
 gota de la aspersión.*
@@ -199,7 +199,7 @@ días. Si preguntan, anotarlo en la pizarra como pendiente del curso.
 Discusión: «¿por dónde entra usted al lote, y por qué siempre por ahí?».
 
 ### 50–57 min · Trampas
-**Diapositiva 9 «Amarilla abre el panorama, azul afina trips» · libro página 17**
+**Diapositiva 9 «La amarilla abre el panorama; la azul afina la lectura de trips» · libro página 17**
 
 Idea única: *la trampa detecta actividad; la planta confirma la infestación.*
 
@@ -295,7 +295,7 @@ Usar la lista de verificación de polinizadores de la página 28.
 Discusión: «¿quién ha aplicado con el cultivo en flor?».
 
 ### 97–105 min · Cómo se selecciona la resistencia
-**Diapositiva 16 «El que cambia es el insecto, no el producto» · libro página 29**
+**Diapositiva 16 «La que cambia es la población, no el producto» · libro página 29**
 
 Idea única: *la resistencia es heredable y ocurre en la población, no en el
 producto.*
@@ -518,7 +518,7 @@ grupo IRAC y ejercer una presión de selección semejante.
 **Dónde se tranca el grupo:** en c). Cuesta aceptar que un producto biológico
 tenga riesgo. Volver sobre «eficacia, selectividad y riesgo».
 
-### 9. Tipo de daño y grupo asociado *(página 9)* — **a-3, b-1, c-4, d-2, e-5**
+### 9. Lo que se ve y el tipo de daño *(página 9)* — **a-3, b-1, c-4, d-2, e-5**
 
 Raspado y succión deja áreas plateadas o bronceadas; masticación deja bordes
 consumidos y agujeros; minado deja galerías dentro de la hoja; succión
@@ -597,7 +597,7 @@ confirmación especializada si persiste.
 **Dónde se tranca el grupo:** en b). Tienden a contestar «cambiar de
 producto», que es el paso 7, no una verificación previa.
 
-### 14. Dejar la serie comparable *(páginas 19 y 20)*
+### 14. Mantener la serie comparable *(páginas 19 y 20)*
 
 **a)** (14 + 20 + 11 + 19) ÷ 4 = 64 ÷ 4 = **16 adultos/trampa/7 días**.
 
@@ -664,8 +664,9 @@ Empezando por los marcadores `FALTA`:
 - [ ] **Secuencia concreta de grupos IRAC** y duración de las ventanas o
       bloques, para las plagas principales del curso. *(página 33; el temario
       3.1.4 pide «rotación por modo de acción»)*
-- [ ] **Docente que aportó `monitoreo-control-insectos.docx`.** `meta.yaml`
-      mantiene `docente: null`: no se atribuye a nadie hasta confirmarlo.
+- [ ] **Docente revisor del capítulo.** `meta.yaml` atribuye el material al
+      Dr. Randall Chacón Cerdas y mantiene `docente_revisor: null`: falta
+      confirmar quién revisa la versión final.
 - [ ] **Lista de enemigos naturales frecuentes** en los cultivos del curso,
       con foto, para que el productor pueda reconocer benéficos en el
       recorrido. El material pide registrarlos pero no enseña a

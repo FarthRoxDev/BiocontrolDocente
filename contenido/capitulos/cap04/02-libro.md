@@ -42,7 +42,7 @@ Al terminar este capítulo, usted podrá:
 
 ## Qué es el suelo y qué hay que mirarle
 
-El suelo es un sistema ordenado de materiales orgánicos y minerales donde vive
+El suelo es un sistema ordenado de materiales orgánicos y minerales donde viven
 la planta, los animales del suelo y los microorganismos. Para la agricultura
 interesa por dos cosas: es el medio donde crecen las raíces y es el lugar donde
 la planta se relaciona con todos esos organismos.
@@ -138,8 +138,8 @@ cuidando la salud.
 
 ## Las cuatro formas de subir la salud del suelo
 
-La investigación sobre suelos apunta a una sola conclusión de fondo: la salud
-del suelo es la base para tener un suelo de calidad agrícola. No es al revés.
+Los estudios de suelos apuntan todos a lo mismo: la salud del suelo es la base
+para tener un suelo de calidad agrícola. No es al revés.
 
 Las formas de subir esa salud se resumen en cuatro estrategias. Las cuatro son
 prácticas, y usted puede empezar con cualquiera de ellas la semana que viene:
@@ -150,7 +150,7 @@ prácticas, y usted puede empezar con cualquiera de ellas la semana que viene:
 4. **Cuidar todas las labores agrícolas** que se hacen en el cultivo.
 
 :::nota
-Note que de las cuatro, tres son **aportar algo** y la cuarta es **dejar de
+Fíjese que de las cuatro, tres son **aportar algo** y la cuarta es **dejar de
 hacer daño**. La cuarta es gratis, y en muchas fincas es la que más rinde.
 :::
 
@@ -222,7 +222,7 @@ porcentaje de materia orgánica.
 
 <!-- pagina: 9 -->
 
-## Carbono insoluble: el que tarda cien años
+## Carbono insoluble: el que tarda cien años en formarse
 
 Este es el carbono del que casi nadie habla y es indispensable para que todo lo
 vivo se sostenga en la finca. Es un carbono de **alta resistencia** a la
@@ -298,7 +298,7 @@ El orden correcto es: **primero el carbono, después los microorganismos.** O la
 dos cosas a la vez. Nunca los microorganismos solos.
 :::
 
-Piénselo como una finca. Usted no mete ganado en un potrero pelado y espera que
+Véalo así. Usted no mete ganado en un potrero pelado y espera que
 engorde. Primero hay pasto, después entra el animal. Con los microorganismos es
 igual: la materia orgánica es el pasto y el carbono insoluble es el corral.
 
@@ -322,11 +322,11 @@ la hizo lo que había en el suelo antes de que llegara.
 
 <!-- pagina: 11 -->
 
-## Las labores: lo que usted hace en el suelo mata o salva
+## Las labores: cada práctica agresiva le cobra al suelo
 
 La cuarta estrategia no se compra. Los microorganismos que cuidan la relación de
 la planta con el suelo —los que hacen que las propiedades físicas y químicas
-lleguen de verdad a la planta— son **altamente susceptibles a las labores que
+lleguen de verdad a la planta— son **muy sensibles a las labores que
 hace el agricultor**.
 
 Por eso hay que cuidar cada labor que toca el suelo, desde la preparación del
@@ -353,7 +353,7 @@ manejo del ciclo:
 :::sabias-que
 Esta es la única recomendación del capítulo que no le cuesta un colón de
 entrada: hacer menos. Menos pases de rastra, menos quema de residuos, menos
-fumigante. El suelo responde solo cuando se lo deja.
+fumigante. El suelo se recupera por su cuenta cuando se lo deja.
 :::
 
 :::actividad
@@ -370,7 +370,7 @@ Las cruces sin recarga son las que le explican por qué el suelo no levanta.
 
 <!-- pagina: 12 -->
 
-## Biocontrol: una estrategia vieja con nombre nuevo
+## Biocontrol: una estrategia antigua con nombre nuevo
 
 El control biológico de plagas y enfermedades no es una novedad: es una
 estrategia **milenaria** para proteger cultivos, basada en procesos naturales de
@@ -416,16 +416,16 @@ ganó aceptación y creció la industria local de producción de biocontroladore
 Además, se está usando bastante bioinsumo importado y registrado en el país.
 
 :::sabias-que
-A nivel internacional, los insumos de control biológico son **los productos
+En el mundo, los insumos de control biológico son **los productos
 agrícolas de mayor crecimiento comercial**. Varias de las empresas tradicionales
 de agroquímicos están basando en ellos su estrategia de crecimiento. El
-biocontrol ya no complementa de refilón: complementa en serio las estrategias
-químicas, físicas y culturales.
+biocontrol ya es una realidad que complementa las estrategias químicas, físicas
+y culturales, y cada día pesa más entre los productores.
 :::
 
 <!-- pagina: 14 -->
 
-## Bioprotección: el paraguas grande
+## Bioprotección: la caja grande
 
 El desarrollo tecnológico trajo una familia de insumos que no son de síntesis
 química, pero que tampoco son controladores biológicos clásicos. Vienen de
@@ -536,8 +536,8 @@ de comparar dos productos de precio distinto, porque explica qué está pagando.
 
 **Nivel 1: artesanal.** Poco equipo y tecnología baja. Muchos productores
 locales de bioinsumos están acá. Generalmente los productos **no están
-formulados**, y su vida útil y capacidad de almacenamiento es prácticamente
-inexistente. Ejemplos: hongos producidos sobre cereales; concentrados de esporas
+formulados**, y su vida útil y su capacidad de almacenamiento son
+prácticamente inexistentes. Ejemplos: hongos producidos sobre cereales; concentrados de esporas
 lavados directamente en agua; bacterias producidas en estañones o en envases sin
 control de la fermentación, sin determinación de cinéticas y sin preservación
 posterior.
@@ -555,8 +555,8 @@ mezclados con elementos que alargan su conservación; los hongos deshidratados
 con protocolos estrictos, tamizados o separados usando las fuerzas del aire y el
 peso de las esporas, y luego formulados para preservar la espora, protegerla de
 los rayos ultravioleta y mejorar su adherencia a hojas y tallos; y los nematodos
-entomopatógenos formulados en soluciones preservantes. El país ya tiene empresas
-ofreciendo este tipo de insumo, pero la mayoría todavía viene de empresas
+entomopatógenos formulados en soluciones preservantes. El país ya tiene empresas que
+ofrecen este tipo de insumo, pero la mayoría todavía viene de empresas
 extranjeras que producen sobre todo en Europa y Estados Unidos.
 
 **Nivel 4: la generación nueva.** Procesos físicos y químicos de alta
@@ -618,13 +618,12 @@ reguladores hormonales.
 
 <!-- pagina: 19 -->
 
-## Registro: cómo saber si el producto existe de verdad
+## Registro: cómo saber si el producto está inscrito
 
 Para los biocontroladores que están en el mercado con número de registro en el
 país, el curso incluye el documento **«Manual de bioinsumos registrados en Costa
 Rica»**, elaborado por los investigadores y asistentes de este proyecto, en el
-marco de trabajo del Laboratorio de Biocontrol del Centro de Investigación en
-Biotecnología del TEC.
+Laboratorio de Biocontrol del Centro de Investigación en Biotecnología del TEC.
 
 El manual agrupa los biocontroladores en las categorías que usa el sistema de
 registro del **Servicio Fitosanitario del Estado**, el ente encargado dentro del
@@ -655,8 +654,8 @@ Fitosanitario del Estado, que a la fecha del material tiene esta dirección:
 
 > `https://app.sfe.go.cr/SFEInsumos/aspx/Seguridad/Home.aspx`
 
-Ahí está la información de todos los productos disponibles reglamentariamente en
-el mercado de insumos agrícolas del país, incluidos los agroquímicos.
+Ahí está la información de todos los productos que se venden legalmente en el
+mercado de insumos agrícolas del país, incluidos los agroquímicos.
 
 :::nota
 También existe una versión del manual como **plataforma digital de libre
@@ -789,7 +788,7 @@ no es el producto que usted compró el viernes.
 
 ## Con qué no se puede mezclar
 
-Esta media página es plata contante. Una mezcla mal hecha no le rinde menos: no
+Esta media página vale plata. Una mezcla mal hecha no le rinde menos: no
 le rinde nada.
 
 :::tabla{titulo="Compatibilidad de los insumos biológicos"}

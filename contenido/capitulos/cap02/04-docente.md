@@ -74,8 +74,8 @@ en la mano: la mitad de los tramos pierden fuerza sin un objeto real.
 
 - [ ] **Una bandeja de plántulas real**, de cualquier cultivo. Es el objeto
       del tramo 36–44 min (revisión de recepción, diapositiva 9) y de la
-      demostración del cepellón del tramo 67–72 min (diapositiva 15, «Se
-      pierden en minutos»). Si no hay bandeja, fotos grandes.
+      demostración del cepellón del tramo 67–72 min (diapositiva 15, «Meses de
+      cuidado se pierden en minutos»). Si no hay bandeja, fotos grandes.
 - [ ] **Una bolsa de semilla o un atado de estacas con su etiqueta**, para
       el ejercicio de los cuatro filtros del tramo 09–14 min.
 - [ ] **Una etiqueta de un producto biológico**, para el tramo 58–67 min.
@@ -96,7 +96,7 @@ el material entregado define los **procedimientos** pero casi ninguna
 normal» o que «la aclimatación son dos semanas» va a tomar decisiones de
 compra y de reclamo con un dato inventado en esta aula.
 
-El segundo riesgo es el opuesto al entusiasmo: que alguien convierta «in
+El segundo riesgo es el contrario del entusiasmo: que alguien convierta «in
 vitro no garantiza nada» en «el in vitro no sirve». El material es explícito
 en que son herramientas con límites, no tecnologías descartables. Cortar las
 dos derivas en el momento en que aparezcan.
@@ -217,7 +217,7 @@ Los tramos son los mismos que están en las notas de cada diapositiva en
 - **Pregunta:** «¿quién ha mezclado dos cosas en el tanque para ahorrarse un viaje?».
 
 ### 67–72 min · Trasplante
-**Diapositiva 15, «Se pierden en minutos» · libro página 17**
+**Diapositiva 15, «Meses de cuidado se pierden en minutos» · libro página 17**
 
 - **Idea única:** meses de cuidado se pierden en minutos por sol, viento, un golpe o una mala profundidad.
 - **Material físico:** demostración. Sostener la plántula por el cepellón y luego por el tallo; que una o dos personas lo repitan.
@@ -382,9 +382,9 @@ artificial entrega **un propágulo encapsulado** que hay que sembrar.
 
 **9. El semáforo de la mezcla** *(libro, página 16)*
 
-- **9.1 → C, verde.** Misma recomendación de etiqueta, agua limpia, uso inmediato: las tres condiciones.
+- **9.1 → C, verde.** La etiqueta autoriza la mezcla, agua limpia y uso inmediato: las tres condiciones.
 - **9.2 → A, amarillo.** No hay información clara: prueba pequeña y consulta.
-- **9.3 → B, rojo.** Grumos, sedimento raro, mal olor o contradicción de etiqueta: no mezcle.
+- **9.3 → B, rojo.** Grumos, sedimento raro, mal olor o contradicción con la etiqueta: no mezcle.
 
 *Clave de la corrección:* el verde exige **las tres** condiciones a la vez. Si
 falta una, ya no es verde. Mucha gente lo lee como «dos de tres alcanza».

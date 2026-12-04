@@ -38,11 +38,11 @@ en orden — reconocer, ubicar, escoger, comprobar.
 slide: 2
 pagina: 5
 seccion: diagnostico-rapido-tres-causas-y-como-se-ven
-titulo: "Tres causas, y una se esconde"
+titulo: "Tres causas, y una no se ve"
 layout: vinetas
 ---
 
-# Tres causas, y una se esconde
+# Tres causas, y una no se ve
 
 - **Microorganismos:** pudrición, micelio, exudado, olor
 - **Artrópodos:** perforación, galería, larva, excreta
@@ -135,11 +135,11 @@ asentado, que vuelve en empaque y en almacenamiento.
 slide: 6
 pagina: 9
 seccion: cosecha-madurez-y-horario
-titulo: "Hay tres madureces y no son la misma"
+titulo: "Hay tres madureces y no son lo mismo"
 layout: columnas
 ---
 
-# Hay tres madureces y no son la misma
+# Hay tres madureces y no son lo mismo
 
 ### Las tres
 
@@ -192,7 +192,7 @@ temperatura baja *aumenta* la susceptibilidad al impacto.
 ---
 slide: 8
 pagina: 11
-seccion: el-agua-de-lavado-si-solo-lee-una-pagina-lea-esta
+seccion: el-agua-de-lavado-donde-el-producto-sano-se-contamina
 titulo: "Lavar no es esterilizar"
 layout: dato
 dato: "Un lote podrido contamina el tanque"

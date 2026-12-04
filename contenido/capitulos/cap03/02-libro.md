@@ -26,7 +26,7 @@ cada aplicación selecciona a los insectos que la aguantaron.
 
 El manejo de insectos no es una acción suelta: es un proceso que se repite.
 Identificar bien el problema, mirarlo de forma ordenada, anotar lo que vio,
-decidir con un criterio, actuar por el nivel más bajo que resuelva, y volver a
+decidir con un criterio, actuar con el nivel menos agresivo que resuelva, y volver a
 mirar. Este capítulo recorre ese proceso en el orden en que usted lo vive en el
 campo.
 
@@ -49,8 +49,8 @@ Al terminar este capítulo, usted podrá:
 
 ## El proceso completo, de un vistazo
 
-El manejo de insectos debe entenderse como un proceso continuo y no como una
-acción aislada de control. Cada etapa le aporta algo distinto, y saltarse una
+El manejo de insectos es un proceso continuo, no una acción aislada de control.
+Cada etapa le aporta algo distinto, y saltarse una
 hace que la siguiente trabaje a ciegas.
 
 :::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-1.png" pie="Figura 1. La lógica general del manejo de insectos: seis pasos que se repiten durante todo el ciclo del cultivo."}
@@ -376,9 +376,9 @@ la mitad del valor del monitoreo.
 En un mismo recorrido usted puede tomar datos de varias plagas a la vez. Es
 probable que le interesen más unas que otras, pero ya que está adentro, conviene
 armar una guía corta de qué buscar por órgano y por tipo de daño, cuantificando
-todo lo que afecte el desempeño del cultivo.
+todo lo que afecte el rendimiento del cultivo.
 
-:::tabla{titulo="Cuadro 2. Tabla de revisión resumida por estructura"}
+:::tabla{titulo="Cuadro 2. Revisión por estructura de la planta"}
 | Estructura | Aspectos principales de revisión |
 |---|---|
 | **Brotes** | Deformaciones, por establecimiento de colonias, puestas de huevos y estados inmaduros alimentándose |
@@ -726,7 +726,7 @@ sirvió, y el año que viene va a repetirlo a ciegas.
 
 <!-- pagina: 25 -->
 
-## MIP por niveles: empezar por abajo
+## MIP por niveles: empezar por lo preventivo
 
 El MIP integra diferentes estrategias de prevención y manejo, escogidas según el
 diagnóstico, el monitoreo y el riesgo.
@@ -747,13 +747,13 @@ uno a otro.
 | Nivel | Qué hace | Objetivo práctico |
 |---|---|---|
 | **1. Cultural y preventivo** | Prevenir y reducir condiciones favorables | Que la plaga no llegue ni se establezca |
-| **2. Mecánico y físico** | Excluir, contener o retirar focos | Sacarla sin producto |
+| **2. Mecánico y físico** | Excluir, contener o retirar focos | Retirarla sin producto |
 | **3. Biológico** | Conservar o reforzar la regulación natural | Que la controle otro organismo |
 | **4. Químico responsable** | Intervenir cuando el riesgo lo justifica | Resolver sin generar resistencia |
 
 <!-- pagina: 26 -->
 
-## Niveles 1 y 2: prevenir y sacar
+## Niveles 1 y 2: prevenir y retirar
 
 ### Nivel 1. Manejo cultural y preventivo
 
@@ -807,7 +807,7 @@ El control biológico tiene tres formas, y conviene no confundirlas, porque cues
 distinto y se decide distinto.
 
 :::glosario
-**Control biológico natural.** Ocurre cuando los enemigos naturales que ya están en el agroecosistema regulan espontáneamente las poblaciones de plagas. No cuesta nada; hay que no estorbarlo.
+**Control biológico natural.** Ocurre cuando los enemigos naturales que ya están en el agroecosistema regulan espontáneamente las poblaciones de plagas. No cuesta nada: basta con no estorbarlo.
 
 **Control biológico por conservación.** Proteger y favorecer a esos enemigos naturales: menos perturbación, menos aplicaciones innecesarias de amplio espectro, mantener refugios y darles recursos adecuados.
 
@@ -892,7 +892,7 @@ resistencia se desarrollan en las páginas siguientes. Son parte de la condició
 
 <!-- pagina: 29 -->
 
-## Resistencia: el que cambia es el insecto
+## Resistencia: la que cambia es la población
 
 :::glosario
 **Resistencia.** Reducción heredable de la susceptibilidad de una población a un insecticida que antes daba un control adecuado cuando se usaba correctamente.
@@ -909,13 +909,13 @@ Las dos razones principales de que aparezcan plagas resistentes son el uso
 intensivo de insecticidas **a dosis subletales** y la exposición repetida al
 **mismo ingrediente activo**, aunque los productos se llamen distinto.
 
-La biología del insecto le ayuda: en períodos cortos adopta estrategias de
+La biología del insecto favorece ese proceso: en períodos cortos adopta estrategias de
 supervivencia y adaptación, y unos pocos individuos pueden regenerar poblaciones
 numerosas —por reproducción sexual o asexual— capaces de completar su ciclo aun
 con insecticidas de por medio, estableciendo a base de mutaciones mecanismos
 bioquímicos que les permiten tolerar bajas dosis del químico.
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-3.png" pie="Figura 5. Cómo se selecciona la resistencia. Nadie se la 'pega' al insecto: la aplicación repetida va dejando vivos a los que la aguantan, y esos son los que se reproducen."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-3.png" pie="Figura 5. Cómo se selecciona la resistencia. Nadie se la «pega» al insecto: la aplicación repetida va dejando vivos a los que la aguantan, y esos son los que se reproducen."}
 :::
 
 :::glosario
@@ -971,7 +971,7 @@ finca.
 
 <!-- pagina: 32 -->
 
-## Cómo se defiende el insecto
+## Cómo resiste el insecto
 
 La mayoría de los mecanismos de resistencia están en la capacidad de adaptación
 del insecto. Son cuatro, y entenderlos explica por qué cambiar de marca a veces
@@ -1039,7 +1039,7 @@ La columna que hay que mirar en ese cuadro no es «Producto». Es **«Grupo IRAC
 
 ### Cómo se rota de verdad
 
-Una rotación conceptual adecuada **alterna grupos de modo de acción diferentes**
+Rotar de verdad es **alternar grupos de modo de acción diferentes**
 —por ejemplo Grupo 1 → Grupo 2 → Grupo 3— siempre que los productos estén
 autorizados, sean eficaces para la plaga y se usen conforme a la etiqueta. Cuando
 sea posible, hay que evitar exponer varias generaciones sucesivas al mismo grupo.
@@ -1160,9 +1160,9 @@ que arrancó este capítulo:
 8. Manejar los modos de acción para reducir la resistencia.
 9. Volver a monitorear para evaluar el resultado.
 
-Esta lógica evita que el manejo se reduzca a una respuesta reactiva basada en
-aplicaciones, y le permite construir decisiones técnicamente sustentadas,
-adaptables a diferentes cultivos y condiciones.
+Así el manejo deja de ser una reacción a punta de aplicaciones. Usted decide con
+respaldo técnico, y ese mismo criterio le sirve en otros cultivos y en otras
+condiciones.
 
 ## Resumen del capítulo
 

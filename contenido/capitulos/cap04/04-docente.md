@@ -34,8 +34,8 @@ duracion_min: 90
 
 ### Revisar con 48 horas de antelación
 
-1. **Barrer los marcadores `FALTA`.** Son seis y están en `02-libro.md`
-   (páginas 6, 9, 14, 16, 18 y 19) y repetidos en las notas de las
+1. **Barrer los marcadores `FALTA`.** Son siete y están en `02-libro.md`
+   (páginas 6, 9, 14, 16, 18 y 19 —dos en la 19—) y repetidos en las notas de las
    diapositivas 3, 6, 10, 11, 12 y 13. Cuatro son las figuras que el
    documento original citaba y no traía; uno es la vida útil del cuarto
    nivel tecnológico; el último, y el más grave para el productor, es la
@@ -51,7 +51,7 @@ duracion_min: 90
    el productor recupera la plata. La página 10 hay que poder dictarla sin
    el libro.
 4. **Repasar la clave de `03-ejercicios.md`** contra las respuestas
-   explicadas de la sección 5. A la fecha coinciden; si se edita una,
+   explicadas de la sección 5. Hoy coinciden; si se edita una,
    corregir la otra en la misma sesión.
 5. **Revisar si el Manual de bioinsumos registrados en Costa Rica está
    impreso** o disponible en pantalla. El tramo de la página 19 se enseña
@@ -171,7 +171,7 @@ de las notas de `05-diapositivas.md`.
   dosis de un producto concreto. **Para la dosis, la etiqueta manda.**
 - **Dato pendiente:** la Figura 2.2 no venía en el documento.
 
-### 19–25 min · La página del capítulo — diapositiva 7 «Microorganismos sin carbono es botar la plata» · libro página 10
+### 19–25 min · La página del capítulo — diapositiva 7 «Echar microorganismos sin carbono es botar la plata» · libro página 10
 
 - **Idea única:** agregar microorganismos solo tiene sentido si al mismo
   tiempo sube la materia orgánica y el carbono insoluble. Si no, es botar la

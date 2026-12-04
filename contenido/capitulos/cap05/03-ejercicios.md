@@ -98,7 +98,7 @@ modificada. La secuencia racional indica:
 | 7.1 | Enfriar el producto repara las magulladuras que se hicieron antes del enfriamiento. | |
 | 7.2 | La materia orgánica que entra al tanque consume desinfectante y le baja la eficacia. | |
 | 7.3 | Al sumergir el producto, una diferencia de temperatura puede favorecer la infiltración de agua hacia adentro. | |
-| 7.4 | Una humedad relativa cuanto más alta, siempre mejor: nunca perjudica al producto. | |
+| 7.4 | Cuanto más alta sea la humedad relativa, mejor: nunca perjudica al producto. | |
 | 7.5 | La ruta de salida del residuo no debe cruzar la de los envases limpios ni la del producto listo. | |
 :::
 

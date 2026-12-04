@@ -105,7 +105,7 @@ objetivos sin desarrollarlos.
 ---
 
 ### 04–09 min · Las tres causas del daño
-**Diapositiva 2** («Tres causas, y una se esconde») · **Libro, página 5**
+**Diapositiva 2** («Tres causas, y una no se ve») · **Libro, página 5**
 
 **Idea única:** el daño de manipulación es latente — se empaca invisible.
 
@@ -166,7 +166,7 @@ controles. Dejar FIFO bien asentado, que vuelve dos veces más.
 ---
 
 ### 22–27 min · Cosecha: madurez y horario
-**Diapositiva 6** («Hay tres madureces y no son la misma») · **Libro, página 9**
+**Diapositiva 6** («Hay tres madureces y no son lo mismo») · **Libro, página 9**
 
 **Idea única:** el criterio de corte se define por cultivo y por destino.
 

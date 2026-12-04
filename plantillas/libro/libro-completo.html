@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{ libro.titulo }}{% if libro.es_docente %} — Edición docente{% endif %}</title>
+<style>{{ css_tokens }}</style>
+<style>{{ css_libro }}</style>
+<style>
+  /* Cada módulo abre en página nueva y reinicia los contadores de
+     figura, tabla y sección, que son por capítulo. */
+  .bc-modulo{ break-before:page; }
+  .bc-indice-general li{ font-size:var(--bc-t-cuerpo); }
+  .bc-indice-general .bc-indice__num{ min-width:14mm; }
+  .bc-indice-general .bc-indice--mod{ margin-top:var(--bc-s4); font-weight:700; }
+  .bc-portada__equipo{
+    display:block; margin-top:var(--bc-s4); font-size:9pt; line-height:1.6;
+    color:rgba(255,255,255,.80);
+  }
+</style>
+</head>
+<body>
+
+{# ---------- Portada general ---------- #}
+<section class="bc-portada" id="portada">
+  <div class="bc-portada__trama"></div>
+  {% if marca.logo_blanco %}
+  <img class="bc-portada__marca" src="{{ marca.logo_blanco }}" alt="Tecnológico de Costa Rica">
+  {% endif %}
+
+  <div class="bc-portada__contenido">
+    {% if libro.coleccion %}<p class="bc-portada__colec">{{ libro.coleccion }}</p>{% endif %}
+    <h1 class="bc-portada__titulo">{{ libro.titulo }}</h1>
+    {% if libro.subtitulo %}<p class="bc-portada__subtitulo">{{ libro.subtitulo }}</p>{% endif %}
+    <hr class="bc-portada__regla">
+    <p class="bc-portada__capitulo">
+      {% if libro.es_docente %}Edición docente · Obra completa{% else %}Obra completa · {{ capitulos | length }} módulos{% endif %}
+    </p>
+    <span class="bc-portada__equipo">
+      {% for c in capitulos %}{% if c.docente %}{{ c.docente }}<br>{% endif %}{% endfor %}
+    </span>
+  </div>
+
+  <div class="bc-portada__pie">
+    {% if libro.proyecto %}<span class="bc-portada__proyecto">{{ libro.proyecto }}</span><br>{% endif %}
+    <strong>{{ libro.editor }}</strong> &middot; {{ libro.edicion }} &middot; {{ libro.anio }}
+  </div>
+</section>
+
+{# ---------- Créditos ---------- #}
+<section class="bc-creditos bc-libro" id="creditos">
+  {% if marca.logo %}<img class="bc-creditos__marca" src="{{ marca.logo }}" alt="Tecnológico de Costa Rica">{% endif %}
+  <h2>Créditos de la edición</h2>
+  {% if libro.proyecto %}<p class="bc-creditos__proyecto">{{ libro.proyecto }}</p>{% endif %}
+  <dl>
+    <dt>Título</dt>
+    <dd>{{ libro.titulo }}{% if libro.subtitulo %}. {{ libro.subtitulo }}{% endif %}</dd>
+    {% if libro.es_docente %}<dt>Edición</dt><dd>Edición docente, con guion de clase y respuestas explicadas</dd>{% endif %}
+    {% for c in capitulos %}
+    <dt>Módulo {{ c.modulo }}</dt>
+    <dd>{{ c.titulo }}{% if c.docente %} — {{ c.docente }}{% else %} — <em>autoría por confirmar</em>{% endif %}</dd>
+    {% endfor %}
+    <dt>Edición</dt>
+    <dd>{{ libro.edicion }}, {{ libro.anio }}</dd>
+  </dl>
+  <p class="bc-creditos__legal">
+    {{ libro.nota_legal | default('Material didáctico elaborado en el marco del proyecto de extensión indicado.
+    Las dosis, cepas y cifras provienen del material aportado por cada docente; ante cualquier duda,
+    consultar siempre con el asesor técnico responsable del lote.') }}
+  </p>
+</section>
+
+{# ---------- Índice general ---------- #}
+<section class="bc-indice bc-indice-general bc-libro" id="indice">
+  <h1>Índice general</h1>
+  <ol>
+    {% for c in capitulos %}
+    <li class="bc-indice--mod">
+      <span class="bc-indice__num">{{ c.modulo }}</span>
+      <span class="bc-indice__texto">{{ c.titulo }}</span>
+      <span class="bc-indice__relleno"></span>
+      <span class="bc-indice__pag">{{ c.pagina | default('—') }}</span>
+    </li>
+    {% for it in c.indice %}{% if it.nivel == 2 %}
+    <li class="bc-indice--n2">
+      <span class="bc-indice__num">{{ it.numero }}</span>
+      <span class="bc-indice__texto">{{ it.titulo }}</span>
+      <span class="bc-indice__relleno"></span>
+      <span class="bc-indice__pag"></span>
+    </li>
+    {% endif %}{% endfor %}
+    {% endfor %}
+  </ol>
+</section>
+
+{# ---------- Módulos ---------- #}
+{% for c in capitulos %}
+<div class="bc-modulo {% if c.numeracion_propia %}bc-numeracion-propia{% endif %}"
+     style="counter-reset:capitulo {{ c.numero_int }}">
+
+  <main class="bc-libro">
+    <header class="bc-apertura" id="cap-{{ c.id }}">
+      <p class="bc-apertura__rotulo">Módulo</p>
+      <span class="bc-apertura__numero">{{ c.modulo }}</span>
+      <h1 class="bc-apertura__titulo">{{ c.titulo }}</h1>
+      {% if c.bajada %}<p class="bc-apertura__bajada">{{ c.bajada }}</p>{% endif %}
+      <p class="bc-apertura__meta">
+        {% if c.docente %}Material aportado por {{ c.docente }}{% endif %}
+        {%- if c.duracion %} &middot; {{ c.duracion }}{% endif %}
+      </p>
+    </header>
+
+    {{ c.cuerpo_html }}
+
+    {% if c.resumen %}
+    <section class="bc-resumen">
+      <h2 class="bc-resumen__titulo">Resumen del módulo</h2>
+      <ul>{% for p in c.resumen %}<li>{{ p }}</li>{% endfor %}</ul>
+    </section>
+    {% endif %}
+  </main>
+
+  {% if c.ejercicios %}
+  <section class="bc-ejercicios" id="ej-{{ c.id }}">
+    <div class="bc-ejercicios__cabecera">
+      <h1>Ejercicios del módulo {{ c.modulo }}</h1>
+      {% if c.instruccion %}<p class="bc-ejercicios__instruccion">{{ c.instruccion }}</p>{% endif %}
+    </div>
+    {% for e in c.ejercicios %}{{ e }}{% endfor %}
+  </section>
+  {% endif %}
+
+  {% if c.clave %}
+  <section class="bc-clave" id="clave-{{ c.id }}">
+    <h2>Clave de respuestas — módulo {{ c.modulo }}</h2>
+    <ol>{% for r in c.clave %}<li>{{ r }}</li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+</div>
+{% endfor %}
+
+</body>
+</html>

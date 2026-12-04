@@ -170,7 +170,7 @@ aplicó. No vio diferencia y dice que «el producto no sirve».
 
 Doña Marta va a comprar un biocontrolador para su lote de repollo. El vendedor
 le ofrece un producto en bolsa, sin número de registro, que solo dice
-«controlador biológico de hongos». Le dice que lo mezcle en el tanque junto con
+«controlador biológico a base de hongos». Le dice que lo mezcle en el tanque junto con
 el fungicida que ella ya usa y con cinco productos más «para ahorrar una
 pasada». Le aclara que lo produjeron en la zona la semana pasada, en arroz, y
 que lo puede guardar «tranquila, un mes».

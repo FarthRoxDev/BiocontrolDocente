@@ -130,7 +130,7 @@ que la diferencia entre en la mano, no solo en la vista.
 slide: 5
 pagina: 10
 seccion: donde-mirar-organo-por-organo
-titulo: "El envés es el órgano que nadie revisa"
+titulo: "El envés es el órgano que casi nadie revisa"
 layout: vinetas
 ---
 
@@ -242,7 +242,7 @@ preguntan, anotarlo para consultarlo con el docente.
 slide: 9
 pagina: 17
 seccion: trampas-amarillas-y-azules
-titulo: "Amarilla abre el panorama, azul afina trips"
+titulo: "La amarilla abre el panorama; la azul afina la lectura de trips"
 layout: tabla
 ---
 
@@ -396,7 +396,7 @@ se sabe si sirvió.
 ---
 slide: 14
 pagina: 25
-seccion: mip-por-niveles-empezar-por-abajo
+seccion: mip-por-niveles-empezar-por-lo-preventivo
 titulo: "Se empieza por arriba y se baja solo si hace falta"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-4.png"
@@ -454,8 +454,8 @@ acción, que viene en dos diapositivas.
 ---
 slide: 16
 pagina: 29
-seccion: resistencia-el-que-cambia-es-el-insecto
-titulo: "El que cambia es el insecto, no el producto"
+seccion: resistencia-la-que-cambia-es-la-poblacion
+titulo: "La que cambia es la población, no el producto"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-3.png"
 pie: "Figura 5 del libro, página 29: cómo se selecciona la resistencia."

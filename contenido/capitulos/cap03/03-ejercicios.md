@@ -117,7 +117,7 @@ Para saber si de verdad rotó, debe mirar:
 ## C. Relacionar columnas
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**9. Tipo de daño y grupo asociado** *(página 9)*
+**9. Lo que se ve y el tipo de daño** *(página 9)*
 
 Una la manifestación de la izquierda con el tipo de daño de la derecha.
 
@@ -199,7 +199,7 @@ resistencia.
 ## E. Cálculo sencillo
 
 :::ejercicio{tipo="calculo" renglones=8 recuadro=si}
-**14. Dejar la serie comparable** *(páginas 19 y 20)*
+**14. Mantener la serie comparable** *(páginas 19 y 20)*
 
 En su lote usted usa la unidad **adultos por trampa por siete días**, igual que la
 hoja de registro del libro.
