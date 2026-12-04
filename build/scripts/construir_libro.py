@@ -443,10 +443,10 @@ def plantilla_corrido(tokens: str, titulo_cap: str, titulo_libro: str, cual: str
         }
         .bc-corrido--encabezado{border-bottom:1px solid var(--bc-linea);padding-bottom:2px;}
         .bc-corrido--pie{border-top:1px solid var(--bc-linea);padding-top:2px;}
-        .bc-corrido__capitulo{color:var(--bc-verde-700);}
+        .bc-corrido__capitulo{color:var(--bc-tec-azul);}
         .bc-corrido__folio{
           font-family:var(--bc-font-titulo);font-size:var(--bc-t-pie);
-          color:var(--bc-verde-900);letter-spacing:0;
+          color:var(--bc-tec-azul);letter-spacing:0;
         }
         </style>"""
     )
