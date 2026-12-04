@@ -1,0 +1,51 @@
+{# ------------------------------------------------------------------
+   _ejercicios.html — macro ÚNICA para pintar ejercicios y clave.
+   La usan el libro por capítulo y el libro completo. Existe porque
+   cada plantilla tenía su propio bucle, y el del libro completo
+   imprimía el diccionario de Python crudo en vez del ejercicio:
+   con una sola definición, las dos salidas no pueden divergir.
+
+   ejercicios[]: {enunciado_html, tipo, renglones, opciones[], recuadro}
+   clave[]:      {numero, respuesta_html}
+   ------------------------------------------------------------------ #}
+
+{% macro bloque(titulo, ejercicios, clave, instruccion=None, ancla='ejercicios') %}
+<section class="bc-ejercicios bc-libro" id="{{ ancla }}">
+  <header class="bc-ejercicios__cabecera">
+    <h1>{{ titulo }}</h1>
+    <p class="bc-ejercicios__instruccion">
+      {{ instruccion or 'Resuelva los ejercicios con lápiz sobre las líneas punteadas. Si necesita más espacio, use el reverso de la hoja. Al final encontrará la clave de respuestas.' }}
+    </p>
+  </header>
+
+  {% for ej in ejercicios %}
+  <article class="bc-ejercicio">
+    {% if ej.tipo %}<span class="bc-ejercicio__tipo">{{ ej.tipo | replace('-', ' ') }}</span>{% endif %}
+    <div class="bc-ejercicio__enunciado">{{ ej.enunciado_html }}</div>
+
+    {% if ej.opciones %}
+    <ul class="bc-opciones">
+      {% for op in ej.opciones %}<li>{{ op }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if ej.recuadro %}
+    <div class="bc-recuadro-respuesta"></div>
+    {% elif (ej.renglones if ej.renglones is not none else 3) > 0 %}
+    <ul class="bc-renglones">
+      {% for _ in range(ej.renglones if ej.renglones is not none else 3) %}<li></li>{% endfor %}
+    </ul>
+    {% endif %}
+  </article>
+  {% endfor %}
+
+  {% if clave %}
+  <section class="bc-clave" id="{{ ancla }}-clave">
+    <h2>Clave de respuestas</h2>
+    <ol>
+      {% for r in clave %}<li>{{ r.respuesta_html }}</li>{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+</section>
+{% endmacro %}

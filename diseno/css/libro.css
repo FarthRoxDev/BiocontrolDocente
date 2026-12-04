@@ -638,8 +638,8 @@ tbody tr:nth-child(even) td{ background:var(--bc-papel-alt); }
 .bc-ejercicios__cabecera{
   margin-bottom:var(--bc-s6);
   padding:var(--bc-s4);
-  background:var(--bc-tierra-100);
-  border-left:var(--bc-s3) solid var(--bc-tierra-500);
+  background:var(--bc-tec-azul-20);
+  border-left:var(--bc-s3) solid var(--bc-tec-azul);
   border-radius:0 var(--bc-radio-lg) var(--bc-radio-lg) 0;
   break-after:avoid-page;
 }
@@ -678,8 +678,8 @@ tbody tr:nth-child(even) td{ background:var(--bc-papel-alt); }
   font-size:var(--bc-t-micro);
   letter-spacing:.14em;
   text-transform:uppercase;
-  color:var(--bc-tierra-700);
-  background:var(--bc-tierra-100);
+  color:var(--bc-tec-azul);
+  background:var(--bc-tec-azul-20);
   border-radius:var(--bc-radio);
 }
 /* Espacio en blanco con líneas punteadas para escribir a mano */
@@ -722,7 +722,7 @@ tbody tr:nth-child(even) td{ background:var(--bc-papel-alt); }
   page-break-before:always;
   font-size:var(--bc-t-pie);
 }
-.bc-clave h2{ background:var(--bc-papel-alt); border-left-color:var(--bc-tierra-500); }
+.bc-clave h2{ background:var(--bc-tec-azul-20); border-left-color:var(--bc-tec-azul); }
 
 /* ------------------------------------------------------------
    12. Utilidades de paginación

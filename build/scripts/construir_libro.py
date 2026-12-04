@@ -806,7 +806,9 @@ def main(argv=None) -> int:
                - leer_token_mm(tokens, "bc-margen-inf", 18.0))
 
     archivo_pdf = salida / f"{cap}.pdf"
-    titulo_cap = f"{capitulo['numero']} · {capitulo['titulo']}"
+    # El corrido muestra el numero de MODULO del temario, igual que la
+    # portada, el indice y los ejercicios; no el numero de carpeta.
+    titulo_cap = f"Módulo {capitulo['modulo'] or capitulo['numero']} · {capitulo['titulo']}"
     medicion = exportar(archivo_html, archivo_pdf, tokens, titulo_cap,
                         libro["titulo"], ancho_mm * MM_A_PX, alto_mm * MM_A_PX)
 
@@ -819,10 +821,10 @@ def main(argv=None) -> int:
             ("creditos", "Créditos de la edición"),
             ("apertura", capitulo["titulo"]),
             ("resumen", "Resumen del capítulo"),
-            ("ejercicios", f"Ejercicios del capítulo {capitulo['numero']}"),
+            ("ejercicios", f"Ejercicios del módulo {capitulo['modulo'] or capitulo['numero']}"),
             ("clave", "Clave de respuestas"),
             ("clave-respuestas", "Clave de respuestas"),
-            ("ejercicios-titulo", f"Ejercicios del capítulo {capitulo['numero']}"),
+            ("ejercicios-titulo", f"Ejercicios del módulo {capitulo['modulo'] or capitulo['numero']}"),
         ]
         exactas = paginas_por_texto(archivo_pdf, buscados,
                                     desde_marca="Índice del capítulo")

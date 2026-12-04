@@ -19,6 +19,7 @@
 </style>
 </head>
 <body>
+{% import '_ejercicios.html' as ej %}
 
 {# ---------- Portada general ---------- #}
 <section class="bc-portada" id="portada">
@@ -120,20 +121,8 @@
   </main>
 
   {% if c.ejercicios %}
-  <section class="bc-ejercicios" id="ej-{{ c.id }}">
-    <div class="bc-ejercicios__cabecera">
-      <h1>Ejercicios del módulo {{ c.modulo }}</h1>
-      {% if c.instruccion %}<p class="bc-ejercicios__instruccion">{{ c.instruccion }}</p>{% endif %}
-    </div>
-    {% for e in c.ejercicios %}{{ e }}{% endfor %}
-  </section>
-  {% endif %}
-
-  {% if c.clave %}
-  <section class="bc-clave" id="clave-{{ c.id }}">
-    <h2>Clave de respuestas — módulo {{ c.modulo }}</h2>
-    <ol>{% for r in c.clave %}<li>{{ r }}</li>{% endfor %}</ol>
-  </section>
+  {{ ej.bloque('Ejercicios del módulo ' ~ c.modulo, c.ejercicios, c.clave,
+               c.instruccion, 'ej-' ~ c.id) }}
   {% endif %}
 </div>
 {% endfor %}
