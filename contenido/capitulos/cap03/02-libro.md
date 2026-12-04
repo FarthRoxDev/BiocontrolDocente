@@ -50,8 +50,8 @@ Al terminar este capítulo, usted podrá:
 ## El proceso completo, de un vistazo
 
 El manejo de insectos es un proceso continuo, no una acción aislada de control.
-Cada etapa le aporta algo distinto, y saltarse una
-hace que la siguiente trabaje a ciegas.
+Cada etapa le aporta algo distinto, y saltarse una hace que la siguiente trabaje
+a ciegas.
 
 :::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-1.png" pie="Figura 1. La lógica general del manejo de insectos: seis pasos que se repiten durante todo el ciclo del cultivo."}
 :::
