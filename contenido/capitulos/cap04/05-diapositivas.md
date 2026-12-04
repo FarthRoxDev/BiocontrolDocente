@@ -167,7 +167,7 @@ suelo» no venía en el documento. **No improvisar el esquema.**
 slide: 7
 pagina: 10
 seccion: si-agrega-microorganismos-y-no-agrega-carbono-esta-botando-la-plata
-titulo: "Echar microorganismos sin carbono es botar la plata"
+titulo: "Microorganismos sin carbono: plata botada"
 layout: dato
 dato: "Primero el carbono"
 cita: "Agregar microorganismos al suelo tiene sentido solamente si, a la vez, se está mejorando la incorporación de materia orgánica y de carbono insoluble."

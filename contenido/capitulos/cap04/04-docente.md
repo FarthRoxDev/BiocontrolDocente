@@ -171,7 +171,7 @@ de las notas de `05-diapositivas.md`.
   dosis de un producto concreto. **Para la dosis, la etiqueta manda.**
 - **Dato pendiente:** la Figura 2.2 no venía en el documento.
 
-### 19–25 min · La página del capítulo — diapositiva 7 «Echar microorganismos sin carbono es botar la plata» · libro página 10
+### 19–25 min · La página del capítulo — diapositiva 7 «Microorganismos sin carbono: plata botada» · libro página 10
 
 - **Idea única:** agregar microorganismos solo tiene sentido si al mismo
   tiempo sube la materia orgánica y el carbono insoluble. Si no, es botar la
@@ -588,8 +588,8 @@ Orden de recorte, de lo primero que se saca a lo último:
 
 **No se recorta nunca:**
 
-- El tramo 19–25 min, diapositiva 7, página 10: microorganismos sin carbono
-  es botar la plata. Es el capítulo.
+- El tramo 19–25 min, diapositiva 7, página 10: echar microorganismos sin
+  carbono es botar la plata. Es el capítulo.
 - El dato de materia orgánica 3 a 5 % (página 8) y el de carbono insoluble
   100 a 200 años / 25 a 50 kg/ha (página 9).
 - La tabla de incompatibilidades (página 22) y los criterios mínimos de
