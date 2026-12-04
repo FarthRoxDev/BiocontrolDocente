@@ -298,9 +298,9 @@ El orden correcto es: **primero el carbono, después los microorganismos.** O la
 dos cosas a la vez. Nunca los microorganismos solos.
 :::
 
-Véalo así. Usted no mete ganado en un potrero pelado y espera que
-engorde. Primero hay pasto, después entra el animal. Con los microorganismos es
-igual: la materia orgánica es el pasto y el carbono insoluble es el corral.
+Véalo así. Usted no mete ganado en un potrero pelado y espera que engorde.
+Primero hay pasto, después entra el animal. Con los microorganismos es igual:
+la materia orgánica es el pasto y el carbono insoluble es el corral.
 
 :::glosario
 **Bioinsumo.** Insumo agrícola basado en organismos vivos o en productos derivados de su metabolismo.
@@ -326,8 +326,8 @@ la hizo lo que había en el suelo antes de que llegara.
 
 La cuarta estrategia no se compra. Los microorganismos que cuidan la relación de
 la planta con el suelo —los que hacen que las propiedades físicas y químicas
-lleguen de verdad a la planta— son **muy sensibles a las labores que
-hace el agricultor**.
+lleguen de verdad a la planta— son **muy sensibles a las labores que hace el
+agricultor**.
 
 Por eso hay que cuidar cada labor que toca el suelo, desde la preparación del
 terreno hasta la aplicación de insumos durante todo el desarrollo del cultivo.
@@ -536,11 +536,11 @@ de comparar dos productos de precio distinto, porque explica qué está pagando.
 
 **Nivel 1: artesanal.** Poco equipo y tecnología baja. Muchos productores
 locales de bioinsumos están acá. Generalmente los productos **no están
-formulados**, y su vida útil y su capacidad de almacenamiento son
-prácticamente inexistentes. Ejemplos: hongos producidos sobre cereales; concentrados de esporas
-lavados directamente en agua; bacterias producidas en estañones o en envases sin
-control de la fermentación, sin determinación de cinéticas y sin preservación
-posterior.
+formulados**, y su vida útil y su capacidad de almacenamiento son prácticamente
+inexistentes. Ejemplos: hongos producidos sobre cereales; concentrados de
+esporas lavados directamente en agua; bacterias producidas en estañones o en
+envases sin control de la fermentación, sin determinación de cinéticas y sin
+preservación posterior.
 
 **Nivel 2: una variante tecnológica.** Se aplicó al menos una mejora, en la
 fermentación o en la formulación. Por ejemplo, organismos producidos por
@@ -555,8 +555,9 @@ mezclados con elementos que alargan su conservación; los hongos deshidratados
 con protocolos estrictos, tamizados o separados usando las fuerzas del aire y el
 peso de las esporas, y luego formulados para preservar la espora, protegerla de
 los rayos ultravioleta y mejorar su adherencia a hojas y tallos; y los nematodos
-entomopatógenos formulados en soluciones preservantes. El país ya tiene empresas que
-ofrecen este tipo de insumo, pero la mayoría todavía viene de empresas
+entomopatógenos formulados en soluciones preservantes. El país ya tiene
+empresas que ofrecen este tipo de insumo, pero la mayoría todavía viene de
+empresas
 extranjeras que producen sobre todo en Europa y Estados Unidos.
 
 **Nivel 4: la generación nueva.** Procesos físicos y químicos de alta
@@ -788,8 +789,8 @@ no es el producto que usted compró el viernes.
 
 ## Con qué no se puede mezclar
 
-Esta media página vale plata. Una mezcla mal hecha no le rinde menos: no
-le rinde nada.
+Esta media página vale plata. Una mezcla mal hecha no le rinde menos: no le
+rinde nada.
 
 :::tabla{titulo="Compatibilidad de los insumos biológicos"}
 | Producto | Qué hacer |
