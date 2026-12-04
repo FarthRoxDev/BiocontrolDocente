@@ -85,7 +85,7 @@
       <span class="bc-indice__num">{{ it.numero }}</span>
       <span class="bc-indice__texto">{{ it.titulo }}</span>
       <span class="bc-indice__relleno"></span>
-      <span class="bc-indice__pag"></span>
+      <span class="bc-indice__pag">{{ it.pagina | default('') }}</span>
     </li>
     {% endif %}{% endfor %}
     {% endfor %}
@@ -95,7 +95,7 @@
 {# ---------- Módulos ---------- #}
 {% for c in capitulos %}
 <div class="bc-modulo {% if c.numeracion_propia %}bc-numeracion-propia{% endif %}"
-     style="counter-reset:capitulo {{ c.numero_int }}">
+     style="counter-reset:capitulo {{ c.numero_int }}; --bc-prefijo:'{{ c.modulo }}'">
 
   <main class="bc-libro">
     <header class="bc-apertura" id="cap-{{ c.id }}">

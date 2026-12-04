@@ -131,7 +131,7 @@ En la finca la palabra «semilla» se usa para cosas muy distintas, y eso trae
 problemas. El tipo de material cambia los riesgos, cambia cómo se transporta y
 cambia cómo se comprueba la calidad.
 
-:::tabla{titulo="Cuadro 1. Los cuatro tipos de material y qué vigilar en cada uno"}
+:::tabla{titulo="Los cuatro tipos de material y qué vigilar en cada uno"}
 | Tipo | Qué es | Qué vigilar |
 |---|---|---|
 | **Sexual** | Semillas producidas por la planta | Germinación, pureza, humedad y fecha |
@@ -165,7 +165,7 @@ El material élite no nace élite: se vuelve élite al recorrer una ruta en la q
 cada etapa conserva identidad, sanidad y registros. Si una etapa pierde el
 registro, las anteriores dejan de valer.
 
-:::tabla{titulo="Cuadro 2. Las cinco etapas de la ruta"}
+:::tabla{titulo="Las cinco etapas de la ruta"}
 | Etapa | Qué pasa ahí |
 |---|---|
 | 1. Planta madre | Identidad y desempeño conocidos |
@@ -196,7 +196,7 @@ entonces el problema se repite el año siguiente.
 en el campo. Su valor depende del protocolo, de la sanidad y, sobre todo, de lo
 que pase después de que la planta sale del laboratorio.
 
-:::tabla{titulo="Cuadro 3. Qué sí aporta el cultivo in vitro y qué no garantiza"}
+:::tabla{titulo="Qué sí aporta el cultivo in vitro y qué no garantiza"}
 | Sí puede aportar | No garantiza |
 |---|---|
 | Multiplicación rápida de material seleccionado | Que toda planta esté libre de todo problema |
@@ -226,7 +226,7 @@ ambiente real. Ese cambio tiene que ser **gradual**.
 :::figura{src="../../../diseno/assets/cap02/material-siembra-elite-d07-3.jpg" pie="De izquierda a derecha, la secuencia completa: plántulas en frasco, bandeja bajo domo con humedad alta y plantas ya firmes, listas para el campo."}
 :::
 
-:::tabla{titulo="Cuadro 4. Los cuatro pasos de la aclimatación"}
+:::tabla{titulo="Los cuatro pasos de la aclimatación"}
 | Paso | Qué se hace | Para qué |
 |---|---|---|
 | 1 | Sombra y humedad alta | Evitar que la planta pierda agua rápido |
@@ -269,7 +269,7 @@ manejo de su finca.
 :::figura{src="../../../diseno/assets/cap02/material-siembra-elite-d08-3.jpg" pie="La revisión se hace con el lote en la mano y antes de sembrar: plantas, raíces y etiqueta, bandeja por bandeja."}
 :::
 
-:::tabla{titulo="Cuadro 5. Las cinco preguntas al abrir el lote"}
+:::tabla{titulo="Las cinco preguntas al abrir el lote"}
 | # | Pregunta | Si la respuesta es no |
 |---|---|---|
 | 1 | ¿Corresponde a la variedad o clon solicitado? | No lo siembre: consulte al proveedor |
@@ -311,7 +311,7 @@ No espere a la cosecha para enterarse de que el lote perdió plantas o perdió
 uniformidad. La historia del establecimiento se escribe en el primer mes, y se
 escribe con números, no con impresiones.
 
-:::tabla{titulo="Cuadro 6. Qué anotar y cuándo"}
+:::tabla{titulo="Qué anotar y cuándo"}
 | Momento | Qué se registra |
 |---|---|
 | Día 0 | Lote, cantidad, sector y foto inicial |
@@ -377,7 +377,7 @@ del protocolo: no es igual en todos los cultivos.
 **Qué hay que exigirle antes de comprarla.** Cinco cosas, y conviene pedirlas por
 escrito:
 
-:::tabla{titulo="Cuadro 7. Lo que debe demostrarse en una semilla artificial"}
+:::tabla{titulo="Lo que debe demostrarse en una semilla artificial"}
 | Qué exigir | Por qué importa |
 |---|---|
 | Viabilidad | Que el propágulo esté vivo al momento de sembrarlo |
@@ -418,7 +418,7 @@ manejo.
 **Testigo.** Parte del lote que se deja sin tratar, en condiciones comparables, para poder saber si el tratamiento hizo alguna diferencia.
 :::
 
-:::tabla{titulo="Cuadro 8. Los cuatro pasos del material preinoculado"}
+:::tabla{titulo="Los cuatro pasos del material preinoculado"}
 | Paso | Qué se revisa |
 |---|---|
 | 1. Producto correcto | Cultivo, objetivo, lote y vencimiento |
@@ -462,7 +462,7 @@ Y después, el semáforo:
 :::figura{src="../../../diseno/assets/cap02/material-siembra-elite-d12-3.png" pie="El semáforo de la mezcla. Verde solo cuando las tres condiciones se cumplen; cualquier duda es amarillo; grumos, sedimento raro, mal olor o contradicción con la etiqueta es rojo."}
 :::
 
-:::tabla{titulo="Cuadro 9. Cómo se lee el semáforo"}
+:::tabla{titulo="Cómo se lee el semáforo"}
 | Luz | Qué vio | Qué hace |
 |---|---|---|
 | **Verde** | La etiqueta autoriza la mezcla, agua limpia y uso inmediato | Mezcle y aplique |
@@ -517,7 +517,7 @@ común de equivocarse. Lo que hay que comparar es el **margen bruto**.
 Donde el ingreso comercial es la producción vendida multiplicada por el precio
 recibido, y los costos directos incluyen al menos cuatro renglones:
 
-:::tabla{titulo="Cuadro 10. Los costos directos que hay que sumar"}
+:::tabla{titulo="Los costos directos que hay que sumar"}
 | Renglón | Qué entra |
 |---|---|
 | Material y transporte | Lo que cuesta el material puesto en la finca |
@@ -561,7 +561,7 @@ Estos ocho hábitos cubren el ciclo completo, de la compra a la evaluación. No
 hace falta adoptarlos todos de una vez: escoja **dos** para aplicar en su
 próxima compra o trasplante.
 
-:::tabla{titulo="Cuadro 11. Los ocho hábitos"}
+:::tabla{titulo="Los ocho hábitos"}
 | # | Hábito | En concreto |
 |---|---|---|
 | 1 | Defina lo que necesita | Cultivo, variedad, cantidad y fecha |
@@ -588,7 +588,7 @@ Para que esta tecnología funcione de verdad en la finca hay cinco desafíos por
 delante. No son motivos para descartarla: son las cosas que hay que resolver
 antes de escalar.
 
-:::tabla{titulo="Cuadro 12. Los cinco desafíos"}
+:::tabla{titulo="Los cinco desafíos"}
 | Desafío | Qué hay que lograr |
 |---|---|
 | Confianza y adopción | Demostrar sin exagerar y respetar el conocimiento local |

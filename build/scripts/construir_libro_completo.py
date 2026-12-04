@@ -72,12 +72,13 @@ def preparar_capitulo(cap: str, es_docente: bool) -> dict:
 
     # quitar el h1 propio: el titulo lo compone la apertura
     cuerpo_html = re.sub(r"<h1[^>]*>.*?</h1>", "", cuerpo_html, count=1, flags=re.DOTALL)
-    cuerpo_html, indice, numeracion_propia = cl.preparar_headings(cuerpo_html, n)
+    modulo = str(meta.get("modulo", n))
+    cuerpo_html, indice, numeracion_propia = cl.preparar_headings(cuerpo_html, modulo)
 
     return {
         "id": cap,
         "numero_int": n,
-        "modulo": str(meta.get("modulo", n)),
+        "modulo": modulo,
         "titulo": meta.get("titulo", cap),
         "bajada": meta.get("bajada") or meta.get("subtitulo", ""),
         "docente": meta.get("docente") or "",
@@ -179,13 +180,22 @@ def main(argv=None) -> int:
         # El indice general repite todos los titulos, asi que la busqueda
         # arranca despues de el; si no, cada modulo caeria en la pagina
         # del indice.
-        paginas = cl.paginas_por_texto(
-            archivo_pdf,
-            [(f'cap-{c["id"]}', c["titulo"]) for c in capitulos],
-            desde_marca="Indice general",
-            ordenado=True)
+        # Se buscan los modulos Y sus secciones, en el orden en que
+        # aparecen, para que el indice general lleve folio en cada linea
+        # y no solo en la cabecera de cada modulo.
+        buscados = []
+        for c in capitulos:
+            buscados.append((f'cap-{c["id"]}', c["titulo"]))
+            for it in c["indice"]:
+                if it["nivel"] == 2:
+                    buscados.append((f'sec-{c["id"]}-{it["slug"]}', it["titulo"]))
+        paginas = cl.paginas_por_texto(archivo_pdf, buscados,
+                                       desde_marca="Indice general", ordenado=True)
         for c in capitulos:
             c["pagina"] = paginas.get(f'cap-{c["id"]}')
+            for it in c["indice"]:
+                if it["nivel"] == 2:
+                    it["pagina"] = paginas.get(f'sec-{c["id"]}-{it["slug"]}')
         archivo_html.write_text(render(), encoding="utf-8")
 
     total = cl.paginas_del_pdf(archivo_pdf)

@@ -104,7 +104,7 @@ h2{
   counter-reset:subseccion;
 }
 h2::before{
-  content:counter(capitulo) "." counter(seccion) "  ";
+  content:var(--bc-prefijo,"1") "." counter(seccion) "  ";
   color:var(--bc-verde-400);
   font-variant-numeric:tabular-nums;
 }
@@ -115,7 +115,7 @@ h3{
   counter-increment:subseccion;
 }
 h3::before{
-  content:counter(capitulo) "." counter(seccion) "." counter(subseccion) "  ";
+  content:var(--bc-prefijo,"1") "." counter(seccion) "." counter(subseccion) "  ";
   color:var(--bc-tierra-500);
   font-variant-numeric:tabular-nums;
 }
@@ -534,7 +534,7 @@ blockquote{
   margin:0;
 }
 .bc-figura__pie::before{
-  content:"Figura " counter(capitulo) "." counter(figura) ". ";
+  content:"Figura " var(--bc-prefijo,"1") "." counter(figura) ". ";
   font-weight:700;
   color:var(--bc-tec-azul);
   font-variant-numeric:tabular-nums;
@@ -554,7 +554,7 @@ blockquote{
   text-align:left;
 }
 .bc-tabla__titulo::before{
-  content:"Tabla " counter(capitulo) "." counter(tabla) ". ";
+  content:"Tabla " var(--bc-prefijo,"1") "." counter(tabla) ". ";
   color:var(--bc-tierra-700);
   font-variant-numeric:tabular-nums;
 }

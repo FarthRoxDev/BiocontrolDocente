@@ -326,9 +326,13 @@ RE_ID = re.compile(r'id="([^"]+)"')
 RE_NUM_PROPIO = re.compile(r"^(\d+(?:\.\d+)*)[.)]?\s+")
 
 
-def preparar_headings(cuerpo_html: str, numero_cap: int) -> tuple[str, list[dict], bool]:
+def preparar_headings(cuerpo_html: str, numero_cap) -> tuple[str, list[dict], bool]:
     """Garantiza un id en cada h2/h3, construye el índice y numera las
-    secciones igual que los contadores CSS."""
+    secciones igual que los contadores CSS.
+
+    `numero_cap` es el ROTULO del modulo tal como se imprime ("1", "3.1"),
+    no el numero de carpeta: el temario numera dos modulos como 3.1 y 3.2
+    y el indice tiene que coincidir con lo que dice la pagina."""
     indice: list[dict] = []
     propios = 0
     n2 = 0
@@ -752,7 +756,8 @@ def main(argv=None) -> int:
             print(f"  aviso: no existe {ruta_docente}; la edicion docente "
                   "sale sin guia de clase", file=sys.stderr)
 
-    cuerpo_html, indice, numeracion_propia = preparar_headings(cuerpo_html, numero_int)
+    cuerpo_html, indice, numeracion_propia = preparar_headings(
+        cuerpo_html, capitulo["modulo"] or numero_int)
 
     resumen = aparte.get("resumen") or meta.get("resumen") or []
     ejercicios = aparte.get("ejercicios", [])

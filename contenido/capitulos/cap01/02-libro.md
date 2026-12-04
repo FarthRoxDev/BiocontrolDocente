@@ -301,7 +301,7 @@ cómo** se aplica.
 :::figura{src="../../../diseno/assets/cap01/fig-cuando-aplicar.svg" pie="Ventana de aplicación de cada grupo a lo largo del ciclo del cultivo."}
 :::
 
-:::tabla{titulo="Cuadro 1. Cuándo y cómo aplicar cada grupo"}
+:::tabla{titulo="Cuándo y cómo aplicar cada grupo"}
 | Grupo | Momento principal | Aplicaciones posteriores | Forma de aplicación |
 |---|---|---|---|
 | **Micorrizas (HMA)** | Siembra, trasplante o establecimiento temprano | Solo si el producto lo indica | Al suelo, pegado a la raíz; o tratando semilla o plántula |
@@ -363,7 +363,7 @@ cultivo como el suyo y en **condiciones parecidas** a las suyas.
 Si de este capítulo se lleva una sola página, que sea esta. Un biofertilizante
 mal mezclado no rinde menos: **no rinde nada**, y usted pagó por él igual.
 
-:::tabla{titulo="Cuadro 2. Compatibilidad con otros insumos"}
+:::tabla{titulo="Compatibilidad con otros insumos"}
 | Situación | Micorrizas | PGPR | Solubilizadores P | Fijadores N |
 |---|---|---|---|---|
 | Fertilizante N moderado | Compatible | Compatible | Compatible | Compatible |

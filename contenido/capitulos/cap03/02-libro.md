@@ -53,7 +53,7 @@ El manejo de insectos es un proceso continuo, no una acción aislada de control.
 Cada etapa le aporta algo distinto, y saltarse una hace que la siguiente trabaje
 a ciegas.
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-1.png" pie="Figura 1. La lógica general del manejo de insectos: seis pasos que se repiten durante todo el ciclo del cultivo."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-1.png" pie="La lógica general del manejo de insectos: seis pasos que se repiten durante todo el ciclo del cultivo."}
 :::
 
 - El **diagnóstico** le dice cuál puede ser la causa del problema.
@@ -139,7 +139,7 @@ Los tipos de daño que los insectos ocasionan se asocian con el tipo de aparato
 bucal que tienen, con su hábito de visita y establecimiento en la planta, y con
 comportamientos estacionales que dependen de su ciclo de vida.
 
-:::tabla{titulo="Cuadro 1. Principales tipos de daño por insectos (resumen no exhaustivo)"}
+:::tabla{titulo="Principales tipos de daño por insectos (resumen no exhaustivo)"}
 | Tipo de daño | Lo que usted ve | Grupos asociados con frecuencia |
 |---|---|---|
 | **Masticación** | Bordes consumidos, agujeros, pérdida de tejido | Larvas de lepidópteros, coleópteros y algunos ortópteros |
@@ -253,7 +253,7 @@ Cuando usted integra lo que sabe del ciclo del cultivo con lo que ve, puede
 establecer una secuencia de acciones que mejora el diagnóstico oportuno y le
 permite anticiparse al establecimiento y al crecimiento de la plaga.
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-6.png" pie="Figura 2. Secuencia práctica para el diagnóstico rápido en campo. Los pasos 1 a 5 son observación; del 6 al 10 es razonamiento."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-6.png" pie="Secuencia práctica para el diagnóstico rápido en campo. Los pasos 1 a 5 son observación; del 6 al 10 es razonamiento."}
 :::
 
 Fíjese en el orden. Los cinco primeros pasos son **mirar**: cultivo y etapa,
@@ -378,7 +378,7 @@ probable que le interesen más unas que otras, pero ya que está adentro, convie
 armar una guía corta de qué buscar por órgano y por tipo de daño, cuantificando
 todo lo que afecte el rendimiento del cultivo.
 
-:::tabla{titulo="Cuadro 2. Revisión por estructura de la planta"}
+:::tabla{titulo="Revisión por estructura de la planta"}
 | Estructura | Aspectos principales de revisión |
 |---|---|
 | **Brotes** | Deformaciones, por establecimiento de colonias, puestas de huevos y estados inmaduros alimentándose |
@@ -433,7 +433,7 @@ atraer de noche.
 **Semioquímico.** Sustancia que transmite un mensaje entre organismos. Las feromonas son semioquímicos; también lo son las moléculas de agregación que hacen que los insectos se junten.
 :::
 
-:::tabla{titulo="Cuadro 3. Trampas cromáticas más frecuentes en el mercado"}
+:::tabla{titulo="Trampas cromáticas más frecuentes en el mercado"}
 | Característica | Trampa amarilla | Trampa azul |
 |---|---|---|
 | **Uso principal** | Monitoreo general de insectos voladores | Monitoreo más dirigido, especialmente de trips |
@@ -512,7 +512,7 @@ El registro convierte las observaciones del monitoreo en información comparable
 Tiene que permitirle saber cuánto había, dónde, cuándo, cómo cambió la población,
 qué daño ocurrió, qué benéficos estaban, qué acción tomó y qué pasó después.
 
-:::tabla{titulo="Cuadro 4. Hoja de registro de monitoreo"}
+:::tabla{titulo="Hoja de registro de monitoreo"}
 | Fecha | Lote | Etapa | Plaga | Unidad | Conteo | Daño | Benéficos | Clima | Acción |
 |---|---|---|---|---|---|---|---|---|---|
 | 15/06 | A2 | Floración | Trips | adultos/trampa/7 días | 18 | Leve, reciente | Moderados | Seco | Aumentar monitoreo |
@@ -540,7 +540,7 @@ Además de la unidad, conserve en lo posible el método de observación, el tiem
 de exposición de las trampas y el número de unidades revisadas.
 
 :::actividad
-**Arme su hoja de registro.** Copie el Cuadro 4 en una hoja o en el celular, con
+**Arme su hoja de registro.** Copie el Tabla 3.1.4 en una hoja o en el celular, con
 las diez columnas. Llénelo con el recorrido que hizo en la actividad de la página
 anterior, aunque sea con una sola fila.
 
@@ -695,7 +695,7 @@ sobre la observación, la experiencia de los productores, lo que se sabe del
 comportamiento de las plagas y el sentido común agronómico, y se adapta a las
 condiciones de cada cultivo y cada finca.
 
-:::tabla{titulo="Cuadro 5. Interpretación y decisiones frecuentes derivadas del monitoreo"}
+:::tabla{titulo="Interpretación y decisiones frecuentes derivadas del monitoreo"}
 | Situación observada | Interpretación inicial | Respuesta |
 |---|---|---|
 | Población baja y estable + poco daño + benéficos presentes | Riesgo actual bajo | Continuar monitoreo |
@@ -711,7 +711,7 @@ en «considerar una medida». Las otras cinco terminan en seguir mirando, mirar 
 seguido o mirar mejor. Esa proporción es exactamente lo que diferencia el MIP del
 calendario.
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-5.png" pie="Figura 3. Del monitoreo a la decisión: el dato de hoy no se lee solo, se lee contra las fechas previas, el daño reciente, la etapa y los benéficos."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-5.png" pie="Del monitoreo a la decisión: el dato de hoy no se lee solo, se lee contra las fechas previas, el daño reciente, la etapa y los benéficos."}
 :::
 
 ### Registrar y evaluar la acción
@@ -737,7 +737,7 @@ productos. Y **no** significa aplicar distintos insecticidas de manera rutinaria
 Esas tres confusiones son las más caras del tema.
 :::
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-4.png" pie="Figura 4. El MIP organizado por niveles. Se empieza por arriba, por lo preventivo, y se baja al siguiente nivel solo cuando el anterior no alcanza."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-4.png" pie="El MIP organizado por niveles. Se empieza por arriba, por lo preventivo, y se baja al siguiente nivel solo cuando el anterior no alcanza."}
 :::
 
 El monitoreo y los criterios de decisión orientan el uso y la integración de
@@ -915,7 +915,7 @@ numerosas —por reproducción sexual o asexual— capaces de completar su ciclo
 con insecticidas de por medio, estableciendo a base de mutaciones mecanismos
 bioquímicos que les permiten tolerar bajas dosis del químico.
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-3.png" pie="Figura 5. Cómo se selecciona la resistencia. Nadie se la «pega» al insecto: la aplicación repetida va dejando vivos a los que la aguantan, y esos son los que se reproducen."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-3.png" pie="Cómo se selecciona la resistencia. Nadie se la «pega» al insecto: la aplicación repetida va dejando vivos a los que la aguantan, y esos son los que se reproducen."}
 :::
 
 :::glosario
@@ -936,7 +936,7 @@ de selección y conservar la eficacia de las herramientas que usted tiene.
 Antes de sospechar resistencia hay que descartar otras causas. Una falla de
 control es una **señal para investigar**, no una prueba automática de resistencia.
 
-:::tabla{titulo="Cuadro 6. Situaciones que se confunden con resistencia"}
+:::tabla{titulo="Situaciones que se confunden con resistencia"}
 | Situación | ¿Puede parecer resistencia? | Qué revisar |
 |---|---|---|
 | Mala cobertura | Sí | Equipo, volumen, penetración y ubicación de la plaga |
@@ -1022,7 +1022,7 @@ Dos o más productos con ingredientes activos distintos pueden pertenecer al mis
 grupo y ejercer una presión de selección semejante. Usted cree que roto; la
 población del insecto recibe tres veces el mismo golpe.
 
-:::tabla{titulo="Cuadro 7. Registro de aplicaciones para detectar repetición riesgosa"}
+:::tabla{titulo="Registro de aplicaciones para detectar repetición riesgosa"}
 | Fecha | Plaga | Producto | Ingrediente activo | Grupo IRAC | Dosis | Resultado |
 |---|---|---|---|---|---|---|
 | 01/05 | Mosca blanca | Producto A | Activo X | 4A | Según etiqueta | Control bueno |
@@ -1088,13 +1088,13 @@ tratamiento.
 
 ### El historial de aplicaciones
 
-Mantener el historial al día —como el Cuadro 7— le permite identificar
+Mantener el historial al día —como el Tabla 3.1.7— le permite identificar
 repeticiones inadvertidas del mismo grupo aunque haya usado marcas o ingredientes
 activos diferentes. Es la única forma práctica de ver el 4A tres veces seguidas
 antes de que el control se le caiga.
 
 :::actividad
-**Audite su temporada pasada.** Arme el Cuadro 7 con las aplicaciones de
+**Audite su temporada pasada.** Arme el Tabla 3.1.7 con las aplicaciones de
 insecticida que hizo en el último ciclo: fecha, plaga, producto, ingrediente
 activo, grupo IRAC, dosis y resultado.
 
@@ -1123,11 +1123,11 @@ plaga resistente se reproduzca hasta niveles fuera de manejo.
 Parte de la mitigación es usar otros tipos de control bajo el enfoque de MIP y,
 por supuesto, cambiar la estrategia de aplicaciones.
 
-:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-2.png" pie="Figura 6. Secuencia recomendada ante una sospecha de resistencia. Note que cambiar de modo de acción es el paso 7, no el primero: antes hay seis verificaciones."}
+:::figura{src="../../../diseno/assets/cap03/monitoreo-control-insectos-img-2.png" pie="Secuencia recomendada ante una sospecha de resistencia. Note que cambiar de modo de acción es el paso 7, no el primero: antes hay seis verificaciones."}
 :::
 
 Los pasos 3, 4 y 5 —dosis y calibración, cobertura y estado de desarrollo, clima
-y reinfestación— son justamente las situaciones del Cuadro 6 que **se confunden**
+y reinfestación— son justamente las situaciones del Tabla 3.1.6 que **se confunden**
 con resistencia. Descartarlas primero le ahorra cambiar de producto sin
 necesidad.
 

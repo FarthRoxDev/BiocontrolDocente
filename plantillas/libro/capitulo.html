@@ -7,7 +7,7 @@
 <style>{{ css_libro }}</style>
 </head>
 {# counter-reset en body: fija el número de capítulo para figuras, tablas y cintillos #}
-<body class="{% if numeracion_propia %}bc-numeracion-propia{% endif %}" style="counter-reset:capitulo {{ capitulo.numero_int }}">
+<body class="{% if numeracion_propia %}bc-numeracion-propia{% endif %}" style="counter-reset:capitulo {{ capitulo.numero_int }}; --bc-prefijo:'{{ capitulo.modulo | default(capitulo.numero_int) }}'">
 
 {% include 'portada.html' %}
 

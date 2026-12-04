@@ -64,7 +64,7 @@ sembrar sabiendo y sembrar a ver qué pasa.
 La recomendación del curso es revisar estas características **al menos una vez
 al año**. Este es el cuadro que conviene llevar al laboratorio.
 
-:::tabla{titulo="Cuadro 2.1 Propiedades del suelo que se deben analizar previo a la siembra"}
+:::tabla{titulo="Propiedades del suelo que se deben analizar previo a la siembra"}
 | Propiedades físicas | Propiedades químicas | Propiedades biológicas |
 |---|---|---|
 | Textura | Materia orgánica | Hongos totales |
@@ -127,7 +127,7 @@ Y acá está la relación entre las dos, que es lo que importa en la finca:
 Dicho de otro modo: la calidad no se decreta con una enmienda. Se construye
 cuidando la salud.
 
-:::figura{pie="Figura 2.1 Concepto de salud del suelo."}
+:::figura{pie="Concepto de salud del suelo."}
 <!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.1
      «Concepto de salud del suelo». El documento entregado la menciona en el
      texto pero el archivo no trae ninguna imagen incrustada. No reconstruirla
@@ -263,7 +263,7 @@ dosis de un producto en particular. Para la dosis exacta, **la etiqueta manda**:
 cada formulación trae la suya.
 :::
 
-:::figura{pie="Figura 2.2 Técnicas de protección del carbono del suelo."}
+:::figura{pie="Técnicas de protección del carbono del suelo."}
 <!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.2
      «Técnicas de protección del carbono del suelo». El texto la referencia pero
      el documento entregado no incluye la imagen. -->
@@ -471,7 +471,7 @@ controladores. Saber que todo eso es parte de una misma caja le ayuda a pregunta
 mejor: no «¿tiene un biológico?», sino «¿qué hace exactamente este producto?».
 :::
 
-:::figura{pie="Figura 2.3 El concepto de Bioprotección."}
+:::figura{pie="El concepto de Bioprotección."}
 <!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.3
      «El concepto de Bioprotección». El documento entregado la nombra en el
      texto pero no trae la imagen. -->
@@ -576,7 +576,7 @@ y tienen enorme potencial en aplicación, costos y efectividad.
 **Vida útil.** Tiempo que el producto se mantiene vivo y efectivo desde que se produce.
 :::
 
-:::figura{pie="Figura 2.4 Tipologías de los bioinsumos biológicos usados en América Latina."}
+:::figura{pie="Tipologías de los bioinsumos biológicos usados en América Latina."}
 <!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.4
      «Tipologías de los bioinsumos biológicos usados en América Latina». El
      documento entregado la cita pero no incluye la imagen. -->
@@ -937,7 +937,7 @@ Estado y vea si aparece.
 
 :::resumen
 1. La **calidad** del suelo dice si sirve para el cultivo que usted quiere sembrar; la **salud** dice cómo están hoy sus partes vivas. La calidad se construye cuidando la salud.
-2. Antes de sembrar, analice las propiedades físicas, químicas y biológicas del Cuadro 2.1, **al menos una vez al año**. La columna biológica es la que casi nadie pide y la que más dice sobre los bioinsumos.
+2. Antes de sembrar, analice las propiedades físicas, químicas y biológicas del Tabla 2.1, **al menos una vez al año**. La columna biológica es la que casi nadie pide y la que más dice sobre los bioinsumos.
 3. Hay cuatro formas de subir la salud del suelo: más carbono orgánico, más carbono insoluble, más microorganismos y mejores labores.
 4. En suelo tropical, la materia orgánica debe estar **entre 3 y 5 %**. Por debajo de 3 % el suelo es deficiente y la fertilización le va a costar mucho más.
 5. El **carbono insoluble** tarda de **100 a 200 años** en formarse y es la casa de los organismos del suelo. Hay enmiendas comerciales: se usan **25 a 50 kg/ha al voleo**.

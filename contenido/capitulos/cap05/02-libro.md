@@ -120,7 +120,7 @@ lleva dos días.
 Cuando aparece el problema, usted necesita una primera respuesta en minutos, no
 en días. Este cuadro y este árbol son para eso.
 
-:::tabla{titulo="Cuadro 1. Matriz de diagnóstico rápido poscosecha"}
+:::tabla{titulo="Matriz de diagnóstico rápido poscosecha"}
 | Observación principal | Causa probable | Verificación inmediata | Primera medida |
 |---|---|---|---|
 | Micelio, esporas o lesión que aumenta | Microorganismos | Separar piezas y revisar humedad, heridas y temperatura | Aislar lote afectado y sanear superficies |
@@ -130,7 +130,7 @@ en días. Este cuadro y este árbol son para eso.
 | Herida seguida de pudrición | Daño mixto | Buscar lesión primaria y evolución del síntoma | Corregir manipulación y sanidad |
 :::
 
-:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-1.png" pie="Figura 1. Árbol de decisión para el diagnóstico rápido. Arranque siempre por la pregunta de arriba; si duda, no adivine: aísle el lote y revise su historial."}
+:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-1.png" pie="Árbol de decisión para el diagnóstico rápido. Arranque siempre por la pregunta de arriba; si duda, no adivine: aísle el lote y revise su historial."}
 :::
 
 :::precaucion
@@ -180,10 +180,10 @@ El recorrido va desde que el fruto se retira de la planta hasta que se almacena
 para venderse o procesarse. En cada tramo hay manipulación, y donde hay
 manipulación hay riesgo.
 
-:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-4.png" pie="Figura 2. Flujo poscosecha y puntos de control. Seis etapas, seis oportunidades de perder el producto — y seis de salvarlo."}
+:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-4.png" pie="Flujo poscosecha y puntos de control. Seis etapas, seis oportunidades de perder el producto — y seis de salvarlo."}
 :::
 
-:::tabla{titulo="Cuadro 2. Puntos críticos, señales y controles"}
+:::tabla{titulo="Puntos críticos, señales y controles"}
 | Etapa | Riesgos prioritarios | Qué observar | Control básico |
 |---|---|---|---|
 | Cosecha | Madurez inadecuada, heridas, sol | Color y firmeza, temperatura, cortes, caídas | Criterio de madurez, herramientas y sombra |
@@ -291,7 +291,7 @@ reparte el problema a todo lo que entre después.
 **Infiltración.** Entrada de agua —y de lo que el agua lleve— hacia adentro del producto cuando se sumerge.
 :::
 
-:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-3.png" pie="Figura 3. Secuencia de control del agua de lavado. Son cinco pasos en orden; saltarse el segundo —medir— deja los otros cuatro sin sustento."}
+:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-3.png" pie="Secuencia de control del agua de lavado. Son cinco pasos en orden; saltarse el segundo —medir— deja los otros cuatro sin sustento."}
 :::
 
 :::precaucion
@@ -324,7 +324,7 @@ de su país y los requisitos de su cultivo.
      aplicables bajo normativa de Costa Rica y para los cultivos del curso. El
      material solo cita el rango general de la guía FDA. -->
 
-:::tabla{titulo="Cuadro 3. Registro mínimo del agua de lavado"}
+:::tabla{titulo="Registro mínimo del agua de lavado"}
 | Momento | Parámetro | Método o registro | Criterio de acción |
 |---|---|---|---|
 | Inicio | Fuente, apariencia, temperatura | Identificar fuente; termómetro; inspección | No iniciar si el agua o el equipo no cumplen |
@@ -410,7 +410,7 @@ ventilación o control de etileno.
      indica expresamente que los rangos numéricos se establecen por cultivo y
      mercado, y no los especifica. -->
 
-:::tabla{titulo="Cuadro 4. Lista de verificación para empaque, transporte y almacenamiento"}
+:::tabla{titulo="Lista de verificación para empaque, transporte y almacenamiento"}
 | Elemento | Cumple si… | Alerta observable | Respuesta |
 |---|---|---|---|
 | Envase | Está limpio, íntegro, liso y ventilado | Suciedad, puntas, deformación | Retirar, limpiar o reemplazar |
@@ -476,7 +476,7 @@ tiene alta demanda y poca oferta, porque da mejor precio; y hay productos que se
 venden con estándares estéticos muy estrictos, donde el valor cae por
 categorías. La decisión es suya, pero tómela con este cuadro al frente.
 
-:::tabla{titulo="Cuadro 5. Opciones de tratamiento según inversión y capacidad de control"}
+:::tabla{titulo="Opciones de tratamiento según inversión y capacidad de control"}
 | Nivel | Opciones | Condiciones para que funcione | Riesgo si se aplica mal |
 |---|---|---|---|
 | **Bajo costo** | Sombra, rapidez, selección, limpieza, recipientes apropiados, ventilación y FIFO | Disciplina operativa, responsables y registro | Variabilidad y falsa confianza sin seguimiento |
@@ -545,7 +545,7 @@ Cuando aparece un problema hay que hacer dos cosas a la vez: **detener la
 pérdida hoy** y **evitar que se repita**. Eso es el método 3 + 2: tres acciones
 inmediatas y dos mejoras de mediano plazo.
 
-:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-2.png" pie="Figura 4. Método de mejora 3 + 2. Los cinco pasos van en orden: sin definir el problema y localizar el punto crítico, las acciones son adivinanza."}
+:::figura{src="../../../diseno/assets/cap05/tratamientos-poscosecha-img-2.png" pie="Método de mejora 3 + 2. Los cinco pasos van en orden: sin definir el problema y localizar el punto crítico, las acciones son adivinanza."}
 :::
 
 **Paso 1.** Formule el problema con lote, magnitud, defecto, lugar y fecha. Por
@@ -563,7 +563,7 @@ estructural, con costo, responsable y fecha.
 **Paso 5.** Defina la meta y compare el mismo indicador, en condiciones
 equivalentes, durante varias semanas.
 
-:::tabla{titulo="Cuadro 6. Formato de plan de acción 3 + 2"}
+:::tabla{titulo="Formato de plan de acción 3 + 2"}
 | Elemento | Definición del caso | Responsable / fecha | Indicador |
 |---|---|---|---|
 | Problema | Lote, defecto, magnitud y punto de detección | Quién documenta / hoy | Línea base |
@@ -620,7 +620,7 @@ disposición.
 
 ## El tablero semanal
 
-:::tabla{titulo="Cuadro 7. Tablero semanal de registro de resultados"}
+:::tabla{titulo="Tablero semanal de registro de resultados"}
 | Semana / lote | % rechazo total y causa | Vida útil (días) | Reclamos | Pérdida física o económica | Acción y observación |
 |---|---|---|---|---|---|
 | Línea base | ___ %; causa: ___ | ___ | ___ | ___ kg / ₡ ___ | Condición inicial |
@@ -631,13 +631,13 @@ disposición.
 :::
 
 :::actividad
-**Arranque su tablero esta semana.** Copie el Cuadro 7 en una hoja y péguela
+**Arranque su tablero esta semana.** Copie el Tabla 3.2.7 en una hoja y péguela
 donde se recibe el producto. Luego:
 
 1. **Hoy:** llene la fila de línea base con el último lote que despachó. Si no
    tiene el dato exacto, escriba su mejor estimación y márquela como estimación.
 2. **Escoja una sola causa** para atacar — la que más le pesa en ese rechazo.
-3. **Defina una acción** de las de bajo costo (Cuadro 5) y anote quién la hace.
+3. **Defina una acción** de las de bajo costo (Tabla 3.2.5) y anote quién la hace.
 4. **Durante cuatro semanas**, llene una fila por semana. Siempre con lotes
    comparables.
 5. **En la semana 4**, decida: mantener o cambiar.
