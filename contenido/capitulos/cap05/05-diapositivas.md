@@ -18,8 +18,8 @@
 slide: 1
 pagina: 4
 titulo: "Tratamientos poscosecha"
-subtitulo: "Módulo 3.2 — Curso para productores agrícolas"
-meta: "Laboratorio de Biocontrol · CIB — TEC"
+subtitulo: "Módulo 3.2 — Biotecnología agrícola aplicada"
+meta: "Tecnológico de Costa Rica"
 layout: portada
 ---
 

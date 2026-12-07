@@ -566,10 +566,10 @@ def _pptx_nativo(prs, diap, s, tokens):
     ANCHO = W - 2 * MX
 
     fondos = {
-        "portada": ("--bc-verde-900", "--bc-papel"),
-        "cierre": ("--bc-verde-700", "--bc-papel"),
-        "dato": ("--bc-verde-100", "--bc-verde-900"),
-        "imagen": ("--bc-verde-900", "--bc-papel"),
+        "portada": ("--bc-tec-azul", "--bc-papel"),
+        "cierre": ("--bc-tec-azul", "--bc-papel"),
+        "dato": ("--bc-tec-azul-20", "--bc-tec-azul"),
+        "imagen": ("--bc-tec-azul", "--bc-papel"),
     }
     tk_fondo, tk_texto = fondos.get(s.layout, ("--bc-papel", "--bc-tinta"))
     fondo = diap.shapes.add_shape(MSO_SHAPE.RECTANGLE, 0, 0, W, H)
@@ -606,19 +606,19 @@ def _pptx_nativo(prs, diap, s, tokens):
              fuente="Bitter", espaciado=1.05)
         y += u(170)
         if s.subtitulo:
-            caja(MX, y, ANCHO, u(70), s.subtitulo, 28, "--bc-verde-100")
+            caja(MX, y, ANCHO, u(70), s.subtitulo, 28, "--bc-tec-azul-20")
             y += u(70)
         if s.meta:
-            caja(MX, H - u(90), ANCHO, u(36), s.meta, 20, "--bc-verde-400")
+            caja(MX, H - u(90), ANCHO, u(36), s.meta, 20, "--bc-tec-azul-80")
 
     elif s.layout == "dato":
         if s.dato:
-            caja(MX, y, ANCHO, u(140), s.dato, 110, "--bc-verde-700", True,
+            caja(MX, y, ANCHO, u(140), s.dato, 110, "--bc-tec-azul", True,
                  fuente="Bitter", espaciado=1.0)
             y += u(145)
         texto_cita = s.cita or s.titulo
         if texto_cita:
-            caja(MX, y, ANCHO, u(170), texto_cita, 44, "--bc-verde-900", False,
+            caja(MX, y, ANCHO, u(170), texto_cita, 44, "--bc-tec-azul", False,
                  fuente="Bitter", espaciado=1.24)
         if s.fuente:
             caja(MX, H - u(100), ANCHO, u(36), s.fuente, 20, "--bc-tinta-suave")
@@ -632,7 +632,7 @@ def _pptx_nativo(prs, diap, s, tokens):
             caja(MX, H - u(150), ANCHO - u(280), u(80), s.pie, 28, "--bc-papel")
 
     elif s.layout == "columnas":
-        caja(MX, y, ANCHO, u(60), s.titulo, 48, "--bc-verde-900", True, fuente="Bitter")
+        caja(MX, y, ANCHO, u(60), s.titulo, 48, "--bc-tec-azul", True, fuente="Bitter")
         y += u(86)
         if s.intro:
             intro = html_a_lineas(s.intro)
@@ -654,13 +654,13 @@ def _pptx_nativo(prs, diap, s, tokens):
 
     else:  # vinetas / tabla / cierre
         caja(MX, y, ANCHO, u(70), s.titulo, 48,
-             "--bc-papel" if s.layout == "cierre" else "--bc-verde-900",
+             "--bc-papel" if s.layout == "cierre" else "--bc-tec-azul",
              True, fuente="Bitter")
         y += u(100)
         cuerpo = html_a_lineas(s.html, vineta="\u2022 ")
         if cuerpo:
             caja(MX, y, ANCHO, H - y - u(80), cuerpo, 28,
-                 "--bc-verde-100" if s.layout == "cierre" else "--bc-tinta",
+                 "--bc-tec-azul-20" if s.layout == "cierre" else "--bc-tinta",
                  espaciado=1.35)
 
     # Indicador de pagina del libro (misma funcion que en el CSS)
@@ -670,7 +670,7 @@ def _pptx_nativo(prs, diap, s, tokens):
                                      W - MX - ancho, H - u(64), ancho, alto)
         chip.fill.solid()
         claro = s.layout in ("portada", "cierre", "imagen")
-        chip.fill.fore_color.rgb = rgb(tokens, "--bc-papel" if claro else "--bc-verde-700")
+        chip.fill.fore_color.rgb = rgb(tokens, "--bc-papel" if claro else "--bc-tec-azul")
         chip.line.fill.background()
         chip.shadow.inherit = False
         par = chip.text_frame.paragraphs[0]
@@ -680,7 +680,7 @@ def _pptx_nativo(prs, diap, s, tokens):
         run.font.size = pt(21)
         run.font.bold = True
         run.font.name = "Source Sans 3"
-        run.font.color.rgb = rgb(tokens, "--bc-verde-900" if claro else "--bc-papel")
+        run.font.color.rgb = rgb(tokens, "--bc-tec-azul" if claro else "--bc-papel")
 
 
 # ----------------------------------------------------------------------- CLI

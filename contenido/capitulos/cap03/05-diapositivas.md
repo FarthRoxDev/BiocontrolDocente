@@ -21,8 +21,8 @@ slide: 1
 pagina: 7
 seccion: lo-que-va-a-poder-hacer-al-terminar
 titulo: "Monitoreo y control de insectos"
-subtitulo: "Módulo 3.1 — Curso para productores agrícolas"
-meta: "Laboratorio de Biocontrol · CIB — TEC"
+subtitulo: "Módulo 3.1 — Biotecnología agrícola aplicada"
+meta: "Dr. Randall Chacón Cerdas · Tecnológico de Costa Rica"
 layout: portada
 ---
 

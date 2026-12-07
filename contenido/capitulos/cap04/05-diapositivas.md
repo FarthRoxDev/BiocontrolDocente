@@ -23,8 +23,8 @@
 slide: 1
 pagina: 4
 titulo: "Salud del suelo y biocontrol"
-subtitulo: "Módulo 2 — Curso para productores agrícolas"
-meta: "Laboratorio de Biocontrol · CIB — TEC · Material de William Rivera"
+subtitulo: "Módulo 2 — Biotecnología agrícola aplicada"
+meta: "Dr. William Rivera Méndez · Tecnológico de Costa Rica"
 layout: portada
 ---
 

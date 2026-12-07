@@ -16,8 +16,8 @@
 slide: 1
 pagina: 4
 titulo: "Biofertilización y micorrizas"
-subtitulo: "Módulo 4 — Curso para productores agrícolas"
-meta: "Laboratorio de Biocontrol · CIB — TEC"
+subtitulo: "Módulo 4 — Biotecnología agrícola aplicada"
+meta: "MSc. William Watson Guido · Tecnológico de Costa Rica"
 layout: portada
 ---
 
@@ -120,9 +120,9 @@ layout: tabla
 
 | Grupo | Qué hace |
 |---|---|
-| Micorrizas | Alargan el alcance de la raíz |
+| Micorrizas | Extienden el alcance de la raíz |
 | Fijadores de N | Toman nitrógeno del aire |
-| Solubilizadores de P | Abren el fósforo bloqueado |
+| Solubilizadores de P | Liberan el fósforo bloqueado |
 | PGPR | Mandan señales hormonales |
 
 :::notas

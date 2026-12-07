@@ -79,7 +79,7 @@ html,body{
 /* ---------- Tipografía base ---------- */
 .bc-slide h1,.bc-slide h2,.bc-slide .bc-portada__titulo,.bc-slide .bc-cierre__titulo{
   font-family:var(--bc-font-titulo);
-  color:var(--bc-verde-900);
+  color:var(--bc-tec-azul);
   margin:0;
   line-height:1.1;
   letter-spacing:-.01em;
@@ -93,13 +93,13 @@ html,body{
 .bc-slide{ font-size:var(--bc-p-t-cuerpo); line-height:var(--bc-p-lh); }
 .bc-slide p{ margin:0 0 var(--bc-p-s2); }
 .bc-slide p:last-child{ margin-bottom:0; }
-.bc-slide strong{ color:var(--bc-verde-700); }
+.bc-slide strong{ color:var(--bc-tec-azul); }
 .bc-slide em{ color:var(--bc-tierra-700); font-style:italic; }
 .bc-slide code{
   font-family:var(--bc-font-mono);
   font-size:.86em;
-  background:var(--bc-verde-100);
-  color:var(--bc-verde-900);
+  background:var(--bc-tec-azul-20);
+  color:var(--bc-tec-azul);
   padding:0 .22em; border-radius:var(--bc-radio);
 }
 .bc-slide a{ color:var(--bc-agua-700); text-decoration:none; }
@@ -128,7 +128,7 @@ html,body{
   bottom:26pt;
   display:flex; align-items:baseline; gap:.4em;
   padding:10pt 20pt;
-  background:var(--bc-verde-700);
+  background:var(--bc-tec-azul);
   color:var(--bc-papel);
   border-radius:var(--bc-radio-lg);
   font-size:var(--bc-p-t-indicador);
@@ -143,7 +143,7 @@ html,body{
 .bc-slide--cierre .bc-libro,
 .bc-slide--imagen .bc-libro{
   background:var(--bc-papel);
-  color:var(--bc-verde-900);
+  color:var(--bc-tec-azul);
 }
 
 /* Número de diapositiva */
@@ -156,7 +156,7 @@ html,body{
   font-variant-numeric:tabular-nums;
 }
 .bc-slide--portada .bc-folio,
-.bc-slide--cierre .bc-folio{ color:var(--bc-verde-100); }
+.bc-slide--cierre .bc-folio{ color:var(--bc-tec-azul-20); }
 .bc-slide--imagen .bc-folio{ color:var(--bc-papel); }
 
 /* Zona de contenido: deja aire para el pie fijo */
@@ -253,11 +253,11 @@ html,body{
   vertical-align:top;
 }
 .bc-slide th{
-  background:var(--bc-verde-100);
-  color:var(--bc-verde-900);
+  background:var(--bc-tec-azul-20);
+  color:var(--bc-tec-azul);
   font-family:var(--bc-font-titulo);
   font-size:var(--bc-p-t-cuerpo-min);
-  border-bottom:3pt solid var(--bc-verde-400);
+  border-bottom:3pt solid var(--bc-tec-azul-80);
 }
 .bc-slide tbody tr:nth-child(even) td{ background:var(--bc-papel-alt); }
 
@@ -267,8 +267,8 @@ html,body{
 
 /* ---------- LAYOUT: portada de módulo ---------- */
 .bc-slide--portada{
-  background:var(--bc-verde-900);
-  color:var(--bc-verde-100);
+  background:var(--bc-tec-azul);
+  color:var(--bc-tec-azul-20);
   justify-content:center;
 }
 .bc-slide--portada .bc-kicker{ color:var(--bc-tierra-500); }
@@ -277,14 +277,14 @@ html,body{
   color:var(--bc-papel);
   max-width:84%;
 }
-.bc-slide--portada .bc-regla{ background:var(--bc-tierra-500); width:170pt; }
+.bc-slide--portada .bc-regla{ background:var(--bc-tec-rojo); width:170pt; }
 .bc-bajada{ max-width:72%; }
 .bc-slide--portada .bc-portada__meta{
   margin-top:var(--bc-p-s4);
   font-size:var(--bc-p-t-pie);
   letter-spacing:.06em;
   text-transform:uppercase;
-  color:var(--bc-verde-400);
+  color:var(--bc-tec-azul-80);
 }
 
 /* ---------- LAYOUT: título + viñetas ---------- */
@@ -308,7 +308,7 @@ html,body{
 }
 
 /* ---------- LAYOUT: imagen a sangre con pie ---------- */
-.bc-slide--imagen{ padding:0; background:var(--bc-verde-900); }
+.bc-slide--imagen{ padding:0; background:var(--bc-tec-azul); }
 .bc-slide--imagen .bc-imagen{
   position:absolute; inset:0;
   width:100%; height:100%;
@@ -317,14 +317,14 @@ html,body{
 .bc-slide--imagen .bc-imagen--falta{
   position:absolute; inset:0;
   display:flex; align-items:center; justify-content:center;
-  background:var(--bc-verde-700);
-  color:var(--bc-verde-100);
+  background:var(--bc-tec-azul);
+  color:var(--bc-tec-azul-20);
   font-size:var(--bc-p-t-h2);
   font-family:var(--bc-font-titulo);
 }
 .bc-slide--imagen .bc-imagen__velo{
   position:absolute; left:0; right:0; bottom:0; height:46%;
-  background:linear-gradient(to top,var(--bc-verde-900),transparent);
+  background:linear-gradient(to top,var(--bc-tec-azul),transparent);
 }
 .bc-slide--imagen .bc-imagen__pie{
   font-size:var(--bc-p-t-cuerpo);
@@ -343,20 +343,20 @@ html,body{
 .bc-slide--imagen .bc-imagen__titulo h1{ color:var(--bc-papel); }
 
 /* ---------- LAYOUT: cita / dato grande ---------- */
-.bc-slide--dato{ background:var(--bc-verde-100); justify-content:center; }
+.bc-slide--dato{ background:var(--bc-tec-azul-20); justify-content:center; }
 .bc-slide--dato .bc-cuerpo{ display:flex; flex-direction:column; justify-content:center; }
 .bc-dato__cifra{
   font-family:var(--bc-font-titulo);
   font-size:var(--bc-p-t-dato);
   line-height:1;
-  color:var(--bc-verde-700);
+  color:var(--bc-tec-azul);
   margin:0 0 var(--bc-p-s2);
 }
 .bc-dato__cita{
   font-family:var(--bc-font-titulo);
   font-size:var(--bc-p-t-cita);
   line-height:1.24;
-  color:var(--bc-verde-900);
+  color:var(--bc-tec-azul);
   margin:0;
   max-width:88%;
 }
@@ -374,8 +374,8 @@ html,body{
 
 /* ---------- LAYOUT: cierre de sección ---------- */
 .bc-slide--cierre{
-  background:var(--bc-verde-700);
-  color:var(--bc-verde-100);
+  background:var(--bc-tec-azul);
+  color:var(--bc-tec-azul-20);
   justify-content:center;
 }
 .bc-slide--cierre .bc-kicker{ color:var(--bc-tierra-100); }

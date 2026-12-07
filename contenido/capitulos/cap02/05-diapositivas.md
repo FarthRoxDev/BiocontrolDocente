@@ -24,8 +24,8 @@
 slide: 1
 pagina: 4
 titulo: "Material de siembra élite y semilla artificial"
-subtitulo: "Módulo 1 — Curso para productores agrícolas"
-meta: "Laboratorio de Biocontrol · CIB — TEC"
+subtitulo: "Módulo 1 — Biotecnología agrícola aplicada"
+meta: "MSc. Luis Barboza Fallas · Tecnológico de Costa Rica"
 layout: portada
 ---
 
