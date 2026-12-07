@@ -14,8 +14,8 @@
   padding:var(--bc-s2) var(--bc-s4);
 }
 
-/* La clave de respuestas deja de ser material aparte: aquí se lee */
-.bc-clave{ break-before:auto; }
+/* La clave conserva su salto de página, igual que en el libro del
+   productor: la edición docente tiene que paginar idéntico hasta la guía. */
 
 /* --- Guía del docente --------------------------------------- */
 .bc-docente{

@@ -27,6 +27,7 @@ historial de git.
 | 4 dic | Ejercicios titulados «Ejercicios del módulo N»; encabezado de página con el número de módulo |
 | 7 dic | Presentaciones en azul TEC, con el verde solo en la viñeta de las listas; regla roja en la portada |
 | 7 dic | Portadas de diapositivas: «Módulo N — Biotecnología agrícola aplicada» y el docente |
+| 7 dic | **Edición docente idéntica al libro del productor hasta la guía.** Antes, los títulos de la guía de clase entraban al índice (41 entradas de más en un solo módulo) y la guía se insertaba entre el cuerpo y los ejercicios; todo se corría y las páginas que cita el guion no coincidían con el ejemplar del docente. Ahora la guía va al final de cada módulo, fuera del índice, y la clave conserva su salto de página |
 
 ---
 
@@ -140,6 +141,19 @@ enviada por el docente (7 dic): presentaciones comerciales.
 | 7 dic | Presentaciones disponibles en Costa Rica por grupo (HMA, solubilizadores de P, fijadores de N, PGPR), con las salvedades del docente | Misma sección |
 
 Con esto el módulo queda **sin ningún dato pendiente** en el libro.
+
+Cómo quedó (7 dic): sección nueva *Presentaciones comerciales* entre PGPR y
+«Cuándo aplicar», con las dos tablas, un glosario (polvo mojable, polvo
+soluble, granulado, drench, fertirriego, deriva, rizobios) y una precaución
+con los cuatro errores caros (calor en la líquida, filtros tapados con polvo
+mojable, granulado por el inyector, refrigeración de rizobios). Ejercicio 14
+nuevo, un caso de campo sobre el inyector de riego; diapositiva 12 nueva; el
+guion docente cubre el tramo sin pasar de 90 minutos, recortando de secciones
+con holgura y sin tocar la página de compatibilidad. El libro pasa de 23 a 26
+páginas y el mazo de 18 a 19 diapositivas.
+
+El FALTA anterior mencionaba también el *peletizado*; el docente no lo
+incluyó y no se agregó por nuestra cuenta.
 
 **Correcciones de redacción (26 nov)**
 

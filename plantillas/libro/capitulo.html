@@ -57,5 +57,8 @@
 
 {% if ejercicios %}{% include 'ejercicios.html' %}{% endif %}
 
+{# Edicion docente: la guia va al final para no alterar la paginacion del libro. #}
+{% if guia_docente %}{{ guia_docente }}{% endif %}
+
 </body>
 </html>

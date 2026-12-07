@@ -8,12 +8,15 @@ duracion_min: 90
 
 # Edición docente — Capítulo 1
 
-> **Aviso de datos pendientes.** `meta.yaml` tiene `datos_pendientes: true`.
-> Antes de dictar, buscar en los cinco archivos del capítulo los marcadores
-> `<!-- FALTA: confirmar con el docente -->`. Mientras existan, **no dar
-> ninguna dosis, concentración ni nombre comercial de viva voz**: decir «la
-> dosis la manda la etiqueta» y pasar al criterio. Un productor puede
-> aplicar sobre una cifra equivocada; ese es el riesgo más serio del curso.
+> **Sin huecos de contenido.** `meta.yaml` tiene `datos_pendientes: false`:
+> el libro, los ejercicios y el mazo ya no llevan marcadores
+> `<!-- FALTA: confirmar con el docente -->`. El último, presentaciones
+> comerciales, lo cerró el aporte de William Watson. Las consultas que
+> siguen abiertas están al final, en «Para la próxima versión». Aun así,
+> **no dar ninguna dosis, concentración ni nombre comercial de viva voz**: la
+> fuente no las trae. Decir «la dosis la manda la etiqueta» y pasar al
+> criterio. Un productor puede aplicar sobre una cifra equivocada; ese es el
+> riesgo más serio del curso.
 
 ---
 
@@ -22,27 +25,26 @@ duracion_min: 90
 | | |
 |---|---|
 | **Duración** | 90 min (55 exposición · 25 ejercicios · 10 cierre) |
-| **Páginas del libro** | 4–15 (cuerpo) · 16–21 (ejercicios y clave) |
-| **Diapositivas** | 1–16, en `05-diapositivas.md` |
-| **Ejercicios** | 13, en `03-ejercicios.md` |
+| **Páginas del libro** | 4–19 (cuerpo) · 20–26 (ejercicios y clave) |
+| **Diapositivas** | 1–19, en `05-diapositivas.md` |
+| **Ejercicios** | 14, en `03-ejercicios.md` |
 | **Módulo del temario** | 4 — Biofertilización y micorrizas |
 
 ### Revisar con 48 horas de antelación
 
-1. **Barrer los marcadores `FALTA`.** Buscarlos en `01-fuente.md`,
-   `02-libro.md`, `03-ejercicios.md` y `05-diapositivas.md`. El que más
-   pesa está en la página 13–14: el temario pide «presentaciones
-   comerciales» y el material no las desarrolla. Decidir de antemano qué se
-   va a contestar si alguien pregunta: «eso lo vemos con el docente del
-   módulo, hoy nos quedamos en matriz sólida / suspensión acuosa para
-   micorriza y líquido / granulado para fijadores, que es lo que el
-   material respalda».
+1. **Barrer los marcadores `FALTA`.** Buscarlos en `02-libro.md`,
+   `03-ejercicios.md` y `05-diapositivas.md`: a la fecha no queda ninguno.
+   Si reaparece alguno tras una edición, decidir de antemano qué se va a
+   contestar. Repasar además las páginas 11–12, presentaciones comerciales:
+   la Tabla 4.5 dice qué se consigue en Costa Rica y lleva salvedades del
+   docente («por confirmar», «requieren verificación local»). Se leen tal
+   cual; no se completan con marcas ni productos.
 2. **Averiguar los cultivos del grupo.** Este capítulo se vuelve concreto o
    abstracto según los ejemplos. Si el grupo es de hortalizas, hablar de
    bandeja y trasplante; si es de granos, de tratamiento de semilla y de
    *Rhizobium* en frijol; si es de pastos y forrajes, de *Azospirillum*. La
-   tabla de la página 10 se explica distinto en cada caso.
-3. **Leer de corrido las páginas 12 y 13.** Son las dos páginas que deciden
+   Tabla 4.6 de la página 13 se explica distinto en cada caso.
+3. **Leer de corrido las páginas 15 y 16.** Son las dos páginas que deciden
    si el productor recupera la plata. Hay que poder dictarlas sin el libro.
 4. **Repasar la clave de `03-ejercicios.md`** contra las respuestas
    explicadas de más abajo. Las dos coinciden a la fecha; si se edita una,
@@ -68,7 +70,7 @@ capítulo se enseña con objetos en la mano, no con diapositivas.
       mezcla de tanque del caso 11: se arma delante del grupo y se pregunta
       qué le pasó al producto. No se mezcla ningún agroquímico real.
 - [ ] **Calculadora o celular** para el ejercicio de cálculo que resulte de
-      la actividad de la página 13 (contar casillas vacías de la etiqueta).
+      la actividad de la página 17 (contar casillas vacías de la etiqueta).
 - [ ] Marcador y pizarra o papelógrafo. Se usa en casi todos los tramos.
 
 ### Riesgo pedagógico del capítulo
@@ -79,8 +81,8 @@ resultado, y otro que lo defiende. No discutirle a ninguno de los dos.
 
 Hacer esto: anotar en la pizarra, al minuto 3, dos o tres de esos casos en
 una línea cada uno. Volver a ellos en el tramo 48–55 min. En la práctica,
-casi todos se explican con la página 12 (se mezcló con fungicida, con cobre
-o con fósforo alto) o con la página 10 (se aplicó tarde). Eso convierte al
+casi todos se explican con la página 15 (se mezcló con fungicida, con cobre
+o con fósforo alto) o con la página 13 (se aplicó tarde). Eso convierte al
 escéptico en el mejor aliado de la clase y evita la discusión de marcas.
 
 El segundo riesgo es **el optimismo con los porcentajes de la página 5**.
@@ -117,9 +119,9 @@ sin desarrollarlos — se desarrollan solos durante la clase.
 **Pregunta de discusión:** ¿qué esperaba usted que hiciera ese producto que
 no le funcionó?
 
-### 05–12 min · Qué es un biofertilizante
+### 05–11 min · Qué es un biofertilizante
 
-**Diapositiva 2 («No aporta el nutriente: lo pone disponible»). Libro: página 4.**
+**Diapositiva 2 («No aporta el nutriente: lo pone a disposición»). Libro: página 4.**
 
 **Idea única:** un fertilizante **aporta** el nutriente; un biofertilizante
 **no lo aporta, lo pone a disposición**. Es un organismo vivo, no un abono.
@@ -136,7 +138,7 @@ los otros dos términos se entienden del texto.
 **Pregunta de discusión:** si el producto no trae el nutriente, ¿de dónde
 sale el nutriente que la planta termina usando?
 
-### 12–17 min · Por qué se está usando cada vez más
+### 11–16 min · Por qué se está usando cada vez más
 
 **Diapositivas 3–4 (las tres razones; «son techos reportados, no promesas»). Libro: página 5.**
 
@@ -156,7 +158,7 @@ la palabra «hasta» en un círculo.
 **Pregunta de discusión:** ¿qué tendría que pasar en su finca para que un
 biofertilizante llegue a ese techo, y qué le falta hoy para eso?
 
-### 17–22 min · Los cuatro grupos
+### 16–21 min · Los cuatro grupos
 
 **Diapositiva 5 (cuatro grupos, cuatro trabajos distintos). Libro: página 6.**
 
@@ -173,9 +175,9 @@ sabe qué se está comprando.
 **Pregunta de discusión:** de los cuatro, ¿cuál cree que le hace más falta a
 su suelo, y por qué?
 
-### 22–31 min · Micorrizas
+### 21–28 min · Micorrizas
 
-**Diapositivas 6–8 (el hongo llega donde la raíz no llega; sin raíz viva se muere; qué especie trae la etiqueta). Libro: página 7.**
+**Diapositivas 6–8 (el hongo llega donde la raíz no llega; sin raíz viva, la micorriza se muere; la etiqueta dice qué especie trae). Libro: páginas 7–8.**
 
 **Idea única:** la micorriza es un **biotrofo obligado**: sin raíz viva se
 muere. Por eso va a la siembra, al trasplante o al establecimiento
@@ -193,7 +195,7 @@ es de un fijador, no de una micorriza: decirlo explícitamente, porque si no
 el grupo los confunde el resto del curso. Lo que el nódulo demuestra es que
 en la raíz vive algo y que se puede ver.
 
-Cerrar con los géneros de la página 7 sin pedir que los memoricen, solo
+Cerrar con los géneros de la página 8 sin pedir que los memoricen, solo
 *Claroideoglomus* (colonización) y *Rhizophagus* / *Funneliformis*
 (rendimiento), que es lo que se evalúa en el ejercicio 10.
 
@@ -201,9 +203,9 @@ Cerrar con los géneros de la página 7 sin pedir que los memoricen, solo
 semana de siembra o trasplante podría aplicar la micorriza sin dar un viaje
 extra al lote?
 
-### 31–36 min · Fijadores de nitrógeno
+### 28–32 min · Fijadores de nitrógeno
 
-**Diapositiva 9 (el nitrógeno del aire, convertido en amonio). Libro: página 8.**
+**Diapositiva 9 (el nitrógeno del aire, convertido en amonio). Libro: página 9.**
 
 **Idea única:** toman el nitrógeno del aire y lo convierten en amonio; el
 momento de aplicación depende de si son **simbióticos** (nódulo) o de vida
@@ -224,7 +226,7 @@ de granos, que no lo descarte.
 **Pregunta de discusión:** ¿alguien ha visto nódulos en las raíces de su
 frijol o de alguna leguminosa del lote? ¿Cómo eran por dentro?
 
-### 36–40 min · Solubilizadores de fósforo
+### 32–36 min · Solubilizadores de fósforo
 
 **Diapositiva 10 (el fósforo ya está ahí, pero bajo llave). Libro: página 9.**
 
@@ -242,7 +244,7 @@ ejercicio 6.4.
 **Pregunta de discusión:** ¿cuántos de ustedes tienen análisis de suelo del
 lote? ¿Qué decía del fósforo?
 
-### 40–44 min · PGPR
+### 36–40 min · PGPR
 
 **Diapositiva 11 (las PGPR no dan comida: mandan señales). Libro: página 10.**
 
@@ -260,20 +262,53 @@ cultivo.
 **Pregunta de discusión:** ¿qué estrés es el que más le pega a su cultivo
 —sequía, calor, plaga— y qué hace hoy contra él?
 
+### 40–44 min · Presentaciones comerciales
+
+**Diapositiva 12 («La presentación cambia cómo se aplica»). Libro: páginas 11–12.**
+
+**Idea única:** la misma bacteria en líquido o en granulado se aplica, se
+guarda y se le muere distinto. Antes de comprar hay que saber con qué se va
+a aplicar y dónde se va a guardar.
+
+Cómo explicarla: preguntar primero con qué aplica cada uno —bomba, inyector
+de riego, a mano en el hoyo—. Proyectar la diapositiva (cuatro de las siete
+presentaciones) y mandar al grupo a la Tabla 4.4 de la página 11 para ver
+las siete. No leerla fila por fila: señalar la última columna, donde casi
+todas piden lo mismo, fresco, seco y sin sol. Después los cuatro errores de
+la precaución, uno por línea: la líquida es sensible al calor y puede
+perder viabilidad guardada; el polvo mojable puede asentarse, hacer grumos
+y tapar filtros; el granulado en general no sirve para inyectores de riego;
+muchas formulaciones de rizobios requieren refrigeración. El glosario de la
+página 11 define WP, SP, GR, drench y fertirriego: leer solo drench y
+fertirriego, que vuelven en el tramo siguiente.
+
+Cerrar con la Tabla 4.5 de la página 12, qué se consigue en Costa Rica:
+salvo las micorrizas, casi todo es líquido, y por eso el cuidado del calor
+vale para casi todo lo que hay en el mostrador. Lo que dice «por confirmar»
+o «requieren verificación local» se lee **textual**: no completarlo con
+marcas ni con productos que alguien del grupo conozca.
+
+**En pizarra:** tres columnas —bomba / inyector / a mano— y debajo de cada
+una qué presentación le sirve según la Tabla 4.4.
+
+**Pregunta de discusión:** ¿dónde guarda hoy el producto biológico, y
+cuánto calor hace ahí a las dos de la tarde?
+
 ### 44–48 min · Cuándo aplicar cada grupo
 
-**Diapositivas 12–13 (los cuatro se aplican temprano; cada grupo tiene su condición). Libro: páginas 10–11.**
+**Diapositivas 13–14 (los cuatro se aplican temprano; cada grupo tiene su condición). Libro: páginas 13–14.**
 
 **Idea única:** los cuatro grupos se aplican **temprano**. Si el cultivo ya
 va por media cosecha y nunca se inoculó, el momento se pasó para tres de
 los cuatro.
 
-Cómo explicarla: proyectar el Cuadro 1 de la página 10 y recorrerlo por
+Cómo explicarla: proyectar la Tabla 4.6 de la página 13 y recorrerla por
 columnas, no por filas: primero la columna «momento principal» de los
 cuatro grupos —y que el grupo note que dice lo mismo cuatro veces—, después
 la columna de aplicaciones posteriores, donde solo las PGPR repiten.
-Explicar **drench** y **fertirriego** con el glosario de esa misma página.
-Luego la página 11, una condición por grupo, en una línea cada una.
+Recordar **drench** y **fertirriego**, que se definieron en el glosario de
+la página 11. Luego la página 14, una condición por grupo, en una línea
+cada una.
 
 **En pizarra:** una línea horizontal con «siembra · trasplante ·
 establecimiento · crecimiento · cosecha» y las cuatro etiquetas de grupo
@@ -284,14 +319,14 @@ lote con la primera aplicación, y le cabe ahí el biofertilizante?
 
 ### 48–55 min · Con qué no se puede mezclar
 
-**Diapositivas 14–15 (fungicida, bactericida y cobre matan el biofertilizante; compatible, espaciar o no mezclar). Libro: página 12.**
+**Diapositivas 15–16 (fungicida, bactericida y cobre matan el biofertilizante; compatible, espaciar o no mezclar). Libro: página 15.**
 
 **Idea única:** **fungicida químico, bactericida químico y cobre matan
 cualquier biofertilizante.** Y el fósforo alto no lo envenena: hace que la
 planta deje de necesitar la micorriza y corte la sociedad.
 
 Cómo explicarla: es el tramo más importante del capítulo y el único que no
-se recorta nunca. Proyectar el Cuadro 2 y enseñar primero **cómo se lee**:
+se recorta nunca. Proyectar la Tabla 4.7 y enseñar primero **cómo se lee**:
 compatible, espaciar, no mezclar. Después ir directo a las tres filas rojas
 de las cuatro columnas y dar el razonamiento, que es de sentido común y por
 eso se recuerda: las micorrizas son hongos y un fungicida mata hongos; los
@@ -313,14 +348,14 @@ cuál de esas cosas tendría que salir?
 
 ### 55–63 min · Leer una etiqueta de verdad
 
-**Diapositivas 16–17 (cuatro datos o no se puede verificar nada; pregunte en qué cultivo se probó). Libro: página 13.**
+**Diapositivas 17–18 (cuatro datos o no se puede verificar nada; pregunte en qué cultivo se probó). Libro: páginas 16–17.**
 
 **Idea única:** un producto de calidad declara **género y especie, lote,
 concentración, viabilidad y fecha de vencimiento**. Si falta alguno, no se
 puede verificar nada.
 
 Cómo explicarla: pasar los envases reales por las parejas y hacer la
-actividad de la página 13 con la tabla de casillas. Cada pareja cuenta
+actividad de la página 17 con la tabla de casillas. Cada pareja cuenta
 cuántas casillas quedaron vacías y lo dice en voz alta. Esa cuenta es la
 calidad de la información que le están vendiendo, y es la cifra que se usa
 —no una dosis— para el ejercicio de cálculo.
@@ -328,16 +363,16 @@ calidad de la información que le están vendiendo, y es la cifra que se usa
 Explicar la diferencia entre **concentración** y **viabilidad** con el
 glosario: un producto puede declarar mucha carga y tener la mitad muerta.
 
-Si alguien pregunta por presentaciones comerciales más allá de matriz
-sólida / suspensión acuosa y líquido / granulado, **no improvisar**: el
-material entregado no las desarrolla. Decirlo así y dejarlo anotado.
+Si con el envase en la mano alguien pregunta por la presentación, volver a
+las Tablas 4.4 y 4.5 de las páginas 11–12. Lo que no está ahí, **no se
+improvisa**.
 
 **Pregunta de discusión:** ¿qué le va a preguntar la próxima vez al de la
 agroveterinaria, antes de pagar?
 
 ### 63–72 min · Ejercicios en parejas
 
-**Libro: páginas 16 y siguientes (ejercicios). Clave en la página 21.**
+**Libro: páginas 20 y siguientes (ejercicios). Clave en la página 26.**
 
 Trabajar en parejas, sin la clave. Asignar los ejercicios **1 a 5** de
 selección única y los **6 y 7** de falso o verdadero. Pasar entre las
@@ -347,14 +382,17 @@ Revisar en plenaria solo tres: el **1** (aporta vs. pone a disposición), el
 **2** (raíz viva) y el **7.1** (fungicida a dosis baja). Son los tres que
 más se tranca el grupo. El resto se revisa con la clave impresa.
 
+Las parejas que terminen primero resuelven el **caso 14** (el inyector y la
+bodega). Si no da el tiempo, queda de tarea con la clave.
+
 **Pregunta de discusión:** en el 7.1, ¿por qué «bajar la dosis» suena
 razonable y no lo es?
 
 ### 72–80 min · Casos de campo 11 y 13
 
-**Libro: páginas 12 y 10–11 (los casos remiten ahí).**
+**Libro: páginas 15 y 13–14 (los casos remiten ahí).**
 
-En plenaria, con el libro abierto en la página 12.
+En plenaria, con el libro abierto en la página 15.
 
 - **Caso 11, el tanque.** Pedir las **dos** razones distintas por separado
   antes de dar la respuesta: el grupo casi siempre da una sola.
@@ -367,7 +405,7 @@ pasada «ahorrada»?
 
 ### 80–86 min · Caso 12, la compra
 
-**Libro: página 13.**
+**Libro: páginas 16–17.**
 
 Dos productos al mismo precio. Pedir que levanten la mano por A o por B
 antes de discutir, para que quede el contraste. Luego pedir tres cosas que
@@ -377,14 +415,14 @@ el otro no.
 
 ### 86–90 min · Cierre
 
-**Diapositiva 18 (lo que se lleva al campo). Libro: página 15.**
+**Diapositiva 19 (lo que se lleva al campo). Libro: página 19.**
 
-Leer los diez puntos del resumen de la página 15 en voz alta, rápido, sin
+Leer los diez puntos del resumen de la página 19 en voz alta, rápido, sin
 comentarlos. Al llegar al punto 8 (fungicida, bactericida, cobre, fósforo
 alto), hacer una pausa y señalar la pizarra.
 
-Cerrar con el punto 10, textual: **para dosis, almacenamiento y
-vencimiento, la etiqueta manda.** Es la última frase que conviene que se
+Cerrar con el punto 10, que junta presentación y etiqueta. Su última frase,
+textual: **para dosis, almacenamiento y vencimiento, la etiqueta manda.** Es la última frase que conviene que se
 lleven.
 
 ---
@@ -394,19 +432,20 @@ lleven.
 | Error | Cómo se ve en campo | Cómo corregirlo en clase |
 |---|---|---|
 | Creer que el biofertilizante es un abono | Lo compara por precio contra un saco de fertilizante y concluye que es caro; o lo aplica esperando ver respuesta en una semana, como con una urea | Página 4. Las dos frases en la pizarra toda la clase: el fertilizante **aporta**, el biofertilizante **pone a disposición**. Preguntar qué nutriente trae el producto; la respuesta es ninguno |
-| Mezclarlo con fungicida en la misma pasada | Una sola entrada al lote con «todo junto» para ahorrar jornal; el biofertilizante no muestra efecto y se culpa a la marca | Página 12. Las micorrizas son hongos: el fungicida las mata. Es la primera razón del caso 11, y no se arregla bajando la dosis |
-| Mezclarlo con bactericida o con cobre | Programa de cobre preventivo que corre en paralelo a la inoculación | Página 12. Tres grupos de los cuatro son bacterias; el cobre no perdona a ninguno de los cuatro. Si hay cobre en el programa, hay que espaciar según el fabricante |
+| Mezclarlo con fungicida en la misma pasada | Una sola entrada al lote con «todo junto» para ahorrar jornal; el biofertilizante no muestra efecto y se culpa a la marca | Página 15. Las micorrizas son hongos: el fungicida las mata. Es la primera razón del caso 11, y no se arregla bajando la dosis |
+| Mezclarlo con bactericida o con cobre | Programa de cobre preventivo que corre en paralelo a la inoculación | Página 15. Tres grupos de los cuatro son bacterias; el cobre no perdona a ninguno de los cuatro. Si hay cobre en el programa, hay que espaciar según el fabricante |
 | Aplicar micorriza en suelo desnudo, antes de que haya cultivo | La aplica en la preparación del terreno, con la rastra, porque «ya que está entrando» | Página 7. Biotrofo obligado: sin raíz viva se muere. Es dinero botado, no una aplicación débil |
-| Aplicar micorriza tarde, con el cultivo ya hecho | Consigue el inoculante a mitad de ciclo y lo aplica igual para no perderlo | Páginas 10–11. Caso 13. Los cuatro grupos van temprano; hay que conseguir el producto **antes** del trasplante |
-| Subir el fósforo «para ayudarle» a la micorriza | Fertilizante foliar o edáfico alto en fósforo junto con la inoculación | Página 12. Con fósforo servido la planta deja de necesitar al hongo y corta la sociedad. Es la segunda razón del caso 11, y la que casi nadie da |
-| Confiar en etiquetas sin especie declarada | Compra «consorcio de microorganismos benéficos para todo cultivo» porque el vendedor lo recomendó | Página 13 y caso 12. Sin género y especie no se puede buscar si ese organismo hace lo que promete ni con qué es compatible. Contar casillas vacías en un envase real |
-| Confundir concentración con viabilidad | Compara dos productos solo por la carga declarada y escoge el número más grande | Página 13. Un producto puede declarar mucha carga y tener la mitad muerta. Son dos datos distintos y los dos tienen que estar |
+| Aplicar micorriza tarde, con el cultivo ya hecho | Consigue el inoculante a mitad de ciclo y lo aplica igual para no perderlo | Páginas 13–14. Caso 13. Los cuatro grupos van temprano; hay que conseguir el producto **antes** del trasplante |
+| Subir el fósforo «para ayudarle» a la micorriza | Fertilizante foliar o edáfico alto en fósforo junto con la inoculación | Página 15. Con fósforo servido la planta deja de necesitar al hongo y corta la sociedad. Es la segunda razón del caso 11, y la que casi nadie da |
+| Confiar en etiquetas sin especie declarada | Compra «consorcio de microorganismos benéficos para todo cultivo» porque el vendedor lo recomendó | Página 16 y caso 12. Sin género y especie no se puede buscar si ese organismo hace lo que promete ni con qué es compatible. Contar casillas vacías en un envase real |
+| Confundir concentración con viabilidad | Compara dos productos solo por la carga declarada y escoge el número más grande | Página 16. Un producto puede declarar mucha carga y tener la mitad muerta. Son dos datos distintos y los dos tienen que estar |
 | Esperar los porcentajes de la investigación como promesa | Planifica la temporada contando con bajar la mitad del nitrógeno | Página 5. Son techos reportados, dependen de cultivo, suelo, clima y de aplicarlo bien. Encerrar la palabra «hasta» en la pizarra |
-| Guardar el producto al sol o pasado de fecha | El envase vive en la cajuela de la camioneta o en la bodega caliente, y se usa el del año pasado | Páginas 13 y 15. Está vivo y se vence: la fecha de caducidad y la vida de anaquel son parte de la calidad, no letra chica |
-| Pedir «la dosis» al instructor en vez de leer la etiqueta | En clase pregunta cuántos gramos por planta; en campo aplica lo que le dijo el vecino | Página 15, punto 10. No dar cifras de viva voz. Respuesta fija: la etiqueta manda, y lo que se enseña acá es el criterio |
-| Confundir nódulo con micorriza | Ve nódulos en el frijol y cree que ya tiene micorriza; o espera ver nódulos después de inocular micorriza | Página 7–8. El nódulo es de un fijador simbiótico. Al cortar el nódulo frente al grupo, decirlo explícitamente |
+| Guardar el producto al sol o pasado de fecha | El envase vive en la cajuela de la camioneta o en la bodega caliente, y se usa el del año pasado | Páginas 11–12 y 16. Está vivo y se vence. La líquida es sensible al calor y puede perder viabilidad guardada; casi todas las presentaciones piden lugar fresco, seco y sin sol. La fecha de caducidad y la vida de anaquel son parte de la calidad, no letra chica |
+| Pasar cualquier presentación por el inyector de riego | Echa el granulado o un polvo mojable al inyector del goteo «para no dar otra pasada» | Páginas 11–12 y caso 14. El granulado en general no sirve para inyectores: va al surco, al hoyo o al sustrato. El polvo mojable puede asentarse, hacer grumos y tapar filtros |
+| Pedir «la dosis» al instructor en vez de leer la etiqueta | En clase pregunta cuántos gramos por planta; en campo aplica lo que le dijo el vecino | Página 19, punto 10. No dar cifras de viva voz. Respuesta fija: la etiqueta manda, y lo que se enseña acá es el criterio |
+| Confundir nódulo con micorriza | Ve nódulos en el frijol y cree que ya tiene micorriza; o espera ver nódulos después de inocular micorriza | Páginas 7 y 9. El nódulo es de un fijador simbiótico. Al cortar el nódulo frente al grupo, decirlo explícitamente |
 | Tratar «un biofertilizante» como una sola cosa | Pide «un biofertilizante» sin saber de qué grupo, y lo aplica con el criterio de otro grupo | Página 6. Cuatro grupos, cuatro momentos, cuatro compatibilidades. Preguntarle siempre al vendedor de cuál de los cuatro habla |
-| Dar por perdido el biológico porque «ya lo probé» | Un fracaso anterior cierra el tema | Tramo 48–55 min. Revisar el caso anotado en la pizarra contra la página 12 y la página 10: casi siempre hay una mezcla o un momento que lo explican |
+| Dar por perdido el biológico porque «ya lo probé» | Un fracaso anterior cierra el tema | Tramo 48–55 min. Revisar el caso anotado en la pizarra contra la página 15 y la página 13: casi siempre hay una mezcla o un momento que lo explican |
 
 ---
 
@@ -475,14 +514,14 @@ Es la consecuencia directa de ser **biotrofo obligado**: el hongo no
 completa su ciclo sin estar asociado a una raíz viva.
 
 - **a)** «Se pueden aplicar en cualquier momento» — contradice toda la
-  página 10. Revela al productor que aplica cuando le queda cómodo el
+  página 13. Revela al productor que aplica cuando le queda cómodo el
   viaje al lote.
 - **c)** «Solo funcionan en invernadero» — las micorrizas se asocian con más
   del 80 % de las plantas terrestres; nada en el material limita su uso al
   invernadero.
 - **d)** «Aplicarlas con un fungicida para protegerlas» — es exactamente al
-  revés, y es el error que mata el producto (página 12). Si alguien marca
-  d), no pasar de largo: adelantar la fila roja del Cuadro 2.
+  revés, y es el error que mata el producto (página 15). Si alguien marca
+  d), no pasar de largo: adelantar la fila roja de la Tabla 4.7.
 
 **Donde se tranca el grupo:** en la palabra «biotrofo». Traducirla una vez:
 no puede vivir solo.
@@ -504,7 +543,7 @@ uno de los mayores limitantes aun cuando el análisis muestra que hay.
   creencia que el capítulo corrige: hay fósforo, está bajo llave.
 
 **Donde se tranca el grupo:** aquí casi nunca. Si la mayoría acierta, pasar
-rápido y recuperar el minuto para la página 12.
+rápido y recuperar el minuto para la página 15.
 
 ### 4. Qué hacen las PGPR · página 10
 
@@ -527,7 +566,7 @@ químicas (auxinas, citoquininas, etileno, ácido abscísico).
 **Donde se tranca el grupo:** entre b) y d). La pregunta que desempata es
 «¿sobre qué actúa: sobre el suelo o sobre la planta?».
 
-### 5. Repetición de aplicaciones · páginas 10–11
+### 5. Repetición de aplicaciones · páginas 10 y 13
 
 **Respuesta: c)** Las PGPR.
 
@@ -543,9 +582,9 @@ inicio.
   los cuatro grupos como una sola cosa.
 
 **Donde se tranca el grupo:** entre b) y c). Volver a la columna
-«aplicaciones posteriores» del Cuadro 1, página 10.
+«aplicaciones posteriores» de la Tabla 4.6, página 13.
 
-### 6. Sobre los cuatro grupos (falso o verdadero) · páginas 6–10
+### 6. Sobre los cuatro grupos (falso o verdadero) · páginas 4–10
 
 | # | Respuesta | Por qué |
 |---|---|---|
@@ -559,11 +598,11 @@ inicio.
 género esté en tres listas. Decir que no lo es, y que es la razón comercial
 de su popularidad.
 
-### 7. Sobre compatibilidad (falso o verdadero) · página 12
+### 7. Sobre compatibilidad (falso o verdadero) · página 15
 
 | # | Respuesta | Por qué |
 |---|---|---|
-| **7.1** | **F** | Fungicida y micorriza no van juntos **a ninguna dosis**. El Cuadro 2 dice «no mezclar», no «espaciar». «Bajar la dosis» es el razonamiento del productor que quiere ahorrarse la pasada: no aplica acá |
+| **7.1** | **F** | Fungicida y micorriza no van juntos **a ninguna dosis**. La Tabla 4.7 dice «no mezclar», no «espaciar». «Bajar la dosis» es el razonamiento del productor que quiere ahorrarse la pasada: no aplica acá |
 | **7.2** | **V** | El cobre es «no mezclar» en las cuatro columnas. Es la única fila roja de las cuatro, junto con fungicida y bactericida |
 | **7.3** | **V** | Materia orgánica y ácidos húmicos son compatibles con los cuatro grupos. Vale señalarlo: no todo es prohibición |
 | **7.4** | **F** | El fósforo alto sí afecta a la micorriza, y por un mecanismo distinto: la planta deja de necesitarla y corta la sociedad. No la envenena, la vuelve innecesaria |
@@ -589,7 +628,7 @@ asocia la micorriza con el fósforo, porque es verdad que le consigue
 fósforo. La diferencia es el mecanismo: la micorriza **alcanza** el fósforo,
 el solubilizador lo **desbloquea**. Dibujarlo en la pizarra si pasa.
 
-### 9. Formas de aplicar · página 10
+### 9. Formas de aplicar · páginas 4, 11 y 16
 
 **Respuesta:** Drench **B** · Fertirriego **A** · Inoculante **D** ·
 Viabilidad **C**.
@@ -606,7 +645,7 @@ diferencia práctica es la ruta: el drench se vierte planta por planta; el
 fertirriego va en el sistema de riego. Preguntar quién tiene riego instalado
 y quién no — ahí se entiende de una vez.
 
-### 10. Géneros de micorriza y su aporte · página 7
+### 10. Géneros de micorriza y su aporte · página 8
 
 **Respuesta:** *Claroideoglomus* **B** (colonización de la raíz) ·
 *Rhizophagus* **A** (mejora del rendimiento).
@@ -619,17 +658,17 @@ El error aquí no es grave, pero revela algo útil: si lo fallan, el grupo no
 va a poder leer una etiqueta que declara especies. Reforzar antes del tramo
 55–63 min.
 
-### 11. El tanque (caso) · página 12
+### 11. El tanque (caso) · página 15
 
 **Respuesta esperada:** el biofertilizante **no rinde nada** —y se pagó
 igual—, por **dos razones distintas**:
 
 1. **El fungicida químico mata el hongo micorrícico.** La micorriza es un
-   hongo; el fungicida está hecho para matar hongos. En el Cuadro 2 es «no
+   hongo; el fungicida está hecho para matar hongos. En la Tabla 4.7 es «no
    mezclar» para los cuatro grupos.
 2. **El fertilizante foliar alto en fósforo corta la sociedad.** Con fósforo
    servido, la planta deja de necesitar a la micorriza y no establece la
-   asociación. En el Cuadro 2 es la única celda «no mezclar» de la columna
+   asociación. En la Tabla 4.7 es la única celda «no mezclar» de la columna
    de micorrizas que no es un biocida.
 
 **Reorganización:** aplicar la micorriza al trasplante, sola y en contacto
@@ -644,7 +683,7 @@ y bajar el fósforo mientras se busca la colonización.
   mecanismo fino.
 - Dice que **«rinde menos»** en vez de «no rinde»: sigue pensando en el
   biológico como un abono que se diluye. Corregir con la frase de la página
-  12: no rinde menos, no rinde nada.
+  15: no rinde menos, no rinde nada.
 - Propone **bajar la dosis del fungicida**: es el 7.1 otra vez.
 - Dice que **se ahorró la pasada**: preguntar cuánto costó el envase que
   acaba de botar.
@@ -652,7 +691,7 @@ y bajar el fósforo mientras se busca la colonización.
 **Donde se tranca el grupo:** en dar las dos razones. Pedirlas por separado y
 numeradas, antes de dar la respuesta.
 
-### 12. La compra (caso) · páginas 13–14
+### 12. La compra (caso) · páginas 16–17
 
 **Respuesta esperada:** el **producto B**. A igual precio no son el mismo
 producto, porque B se puede verificar y A no.
@@ -677,14 +716,14 @@ Lo que el **producto A no permite verificar** —basta nombrar tres—:
 - Elige **A porque el vendedor lo recomienda**: sustituye el criterio propio
   por el del vendedor. Es el error que este capítulo quiere desarmar.
 - Elige **B pero solo nombra «la fecha»**: se queda en lo más visible.
-  Pedirle los otros dos y volver a los cuatro puntos de la página 13.
+  Pedirle los otros dos y volver a los cuatro puntos de la página 16.
 - **Confunde concentración con viabilidad**: tratarlas como un solo dato.
   Son dos, y los dos tienen que estar.
 
 **Donde se tranca el grupo:** en aceptar que a igual precio B es mejor
 compra. Pedir la mano levantada antes de discutir hace visible la duda.
 
-### 13. El momento (caso) · páginas 10–11
+### 13. El momento (caso) · páginas 13–14
 
 **Respuesta esperada:** **no le conviene.** Las micorrizas se aplican a la
 siembra, al trasplante o al establecimiento temprano, para que colonicen
@@ -702,13 +741,46 @@ y aplicarlo en contacto con la raíz, en la siembra o el trasplante mismo.
 - **«Aplíquelo y además suba el fósforo para ayudarle»** — suma el error del
   caso 11.
 - **«Mejor espere y lo aplica en la cosecha»** — no entendió la línea de
-  tiempo de la página 10.
+  tiempo de la página 13.
 - Confunde micorriza con **PGPR** y dice que se puede repetir cada 15–30
-  días: revisar que la distinción de la página 10 quedó clara.
+  días: revisar que la distinción de las páginas 10 y 13 quedó clara.
 
 **Lo que hay que rescatar:** el valor del caso no está en el «no», está en la
 segunda parte. Si el grupo solo contesta «no le conviene», la respuesta está
 incompleta: falta qué va a hacer distinto.
+
+### 14. El inyector y la bodega (caso) · páginas 11–12
+
+**Respuesta esperada:**
+
+- **a)** El que no debería ir por el inyector es el **granulado**: en general
+  no sirve para inyectores de riego y se reparte menos parejo. Va al surco,
+  al hoyo de siembra, al trasplante o mezclado con sustrato. El líquido sí
+  puede ir por el riego: es fácil de dosificar con agua y útil en
+  fertirriego.
+- **b)** La líquida es **sensible al calor** y puede perder viabilidad
+  mientras está guardada: parte de los microorganismos se muere antes de
+  llegar al lote. Va en un lugar fresco, seco y sin exposición al sol, en
+  empaque hermético. La bodega caliente con sol de la tarde es justo lo
+  contrario.
+
+**Qué revela cada respuesta equivocada:**
+
+- Dice que **los dos pueden ir por el inyector** «si se disuelven bien»:
+  trata el granulado como un fertilizante soluble. Volver a la columna de
+  limitaciones de la Tabla 4.4.
+- Dice que **el líquido no puede ir por riego**: confunde la líquida con el
+  polvo mojable, que es el que puede asentarse y tapar filtros.
+- En b) contesta **«se vence»**: es verdad a medias. El vencimiento lo dice
+  la etiqueta; lo que el caso pregunta es que el calor le baja la viabilidad
+  aunque no haya llegado la fecha.
+- Propone **meterlo en la refrigeradora** sin leer la etiqueta: para muchas
+  formulaciones de rizobios en soporte orgánico es lo indicado, pero la
+  regla general de la Tabla 4.4 es fresco, seco y sin sol. Lo que manda es
+  la etiqueta.
+
+**Donde se tranca el grupo:** en separar «se aplica con agua» de «va por el
+inyector». Preguntar quién tiene goteo y qué le pasa a un filtro tapado.
 
 ---
 
@@ -724,29 +796,33 @@ tiempo:
    todos hacen lo mismo, por eso la etiqueta tiene que declarar especie» y
    seguir. Recupera 4–5 minutos. Avisar que el ejercicio 10 se responde con
    la clave.
-3. **El tramo 36–40 min, solubilizadores de fósforo.** Dejarlo en una frase:
+3. **El tramo 32–36 min, solubilizadores de fósforo.** Dejarlo en una frase:
    el 90 % del fósforo del suelo está bloqueado y estas bacterias lo abren.
    Recupera 3 minutos.
-4. **El tramo 12–17 min, por qué se está usando cada vez más.** Reducir a las
+4. **El tramo 40–44 min, presentaciones comerciales.** Dejar solo la
+   precaución de los cuatro errores (calor, filtros, inyector,
+   refrigeración) y mandar a leer las Tablas 4.4 y 4.5 en casa. Recupera 2
+   minutos. El caso 14 pasa a tarea.
+5. **El tramo 11–16 min, por qué se está usando cada vez más.** Reducir a las
    tres razones en una línea cada una, **pero no quitar la precaución de los
    techos de investigación**: sin ella el grupo sale con expectativas falsas.
    Recupera 3 minutos.
-5. **Los ejercicios 1–5 y 6–7 en parejas** (tramo 63–72 min). Pasan a tarea
+6. **Los ejercicios 1–5 y 6–7 en parejas** (tramo 63–72 min). Pasan a tarea
    con la clave impresa. Recupera hasta 9 minutos. Es el recorte más grande
    y el que menos duele, porque son los ejercicios que el productor puede
    hacer solo.
-6. **El caso 12 y el cierre** (tramos 80–90 min) se comprimen en 4 minutos:
-   leer los diez puntos del resumen de la página 15 y dejar el caso 12 como
+7. **El caso 12 y el cierre** (tramos 80–90 min) se comprimen en 4 minutos:
+   leer los diez puntos del resumen de la página 19 y dejar el caso 12 como
    tarea.
 
 ### Lo que no se recorta nunca
 
-- **El tramo 48–55 min y la página 12, compatibilidad.** Es la página donde
+- **El tramo 48–55 min y la página 15, compatibilidad.** Es la página donde
   el productor recupera o pierde la plata. Si hay que elegir entre explicar
   los cuatro grupos y explicar con qué no se mezclan, se explica con qué no
   se mezclan. Si el tiempo se cae por completo, dar esta página y el resumen
-  de la página 15, y nada más.
-- **El caso 11** (tramo 72–80 min), que es la página 12 puesta en campo. Si
+  de la página 19, y nada más.
+- **El caso 11** (tramo 72–80 min), que es la página 15 puesta en campo. Si
   no hay tiempo de discutirlo, al menos leer el enunciado y dar las dos
   razones en voz alta.
 - **La precaución de la página 5** sobre los techos de investigación.
@@ -757,34 +833,32 @@ tiempo:
 
 ## Para la próxima versión
 
-- [ ] **Presentaciones comerciales (tema del temario, sin desarrollar).** El
-      módulo 4 del temario oficial incluye «presentaciones comerciales», y el
-      material entregado no lo desarrolla: solo dice que las micorrizas
-      vienen sobre todo en matriz sólida y menos en suspensión acuosa, y los
-      fijadores de nitrógeno sobre todo en líquido y menos en granulado.
-      Falta polvo, granulado, turba y peletizado: ventajas de cada forma,
-      cómo se almacena y cómo cambia la forma de aplicar.
-      <!-- FALTA: confirmar con el docente -->
-- [ ] **Atribución del capítulo.** `meta.yaml` tiene `docente: null` y
-      `docente_revisor: null`. Confirmar quién entregó
-      `biofertilizantes-micorrizas.docx` entre William Watson, William
-      Rivera, Randall Sequeira y Luis Barbosa.
-      <!-- FALTA: confirmar con el docente -->
+- [x] **Presentaciones comerciales (punto 4.2 del temario).** Resuelto: lo
+      aportó **William Watson** en `info-faltante-watson.docx`, ya ingerido
+      en `01-fuente.md`. Entró como sección 4.9 del libro (páginas 11–12):
+      Tabla 4.4 con las siete presentaciones (ventajas, limitaciones, uso más
+      apropiado y almacenamiento), Tabla 4.5 con lo que hay en Costa Rica
+      por grupo, precaución y glosario. Se sumaron la diapositiva 12, el
+      caso 14 y el tramo 40–44 min del guion. El peletizado que se había
+      anotado como posible tema no figura en el documento del docente y no
+      se agregó.
+- [x] **Atribución del capítulo.** Confirmada: MSc. William Watson Guido.
+      Queda pendiente solo `docente_revisor`, si el proyecto lo usa.
 - [ ] **Dosis y rangos de aplicación.** El capítulo no da ni una cifra de
       dosis, a propósito: la fuente no las trae. Mientras siga así, la
       respuesta en clase es «la etiqueta manda». Si el docente puede aportar
-      rangos de referencia por grupo y por cultivo, entran en la página 10.
+      rangos de referencia por grupo y por cultivo, entran en la página 13.
       <!-- FALTA: confirmar con el docente -->
-- [ ] **Cuánto espaciar.** El Cuadro 2 de la página 12 dice «espaciar» en
+- [ ] **Cuánto espaciar.** La Tabla 4.7 de la página 15 dice «espaciar» en
       varias celdas y remite al fabricante. Preguntar si existe un criterio
       general por tipo de producto (días entre un biocida y la inoculación).
       <!-- FALTA: confirmar con el docente -->
 - [ ] **Compatibilidad con *Trichoderma* y con *Bacillus*.** La fuente trae
       las filas de *Trichoderma*, *Bacillus* y «consorcio microbiano»; el
       libro solo recoge *Trichoderma*. Confirmar si conviene incluir las
-      otras dos filas en el Cuadro 2.
+      otras dos filas en la Tabla 4.7.
       <!-- FALTA: confirmar con el docente -->
-- [ ] **Microorganismos autóctonos.** La nota de la página 11 dice que lo
+- [ ] **Microorganismos autóctonos.** La nota de la página 14 dice que lo
       ideal sería usarlos y que aislarlos es difícil y caro. Preguntar si el
       Laboratorio de Biocontrol del CIB ofrece algún servicio en esa línea
       que se pueda mencionar al grupo.
@@ -794,7 +868,8 @@ tiempo:
       incrustar. Pedir al docente una versión en PNG o una captura, y decidir
       en qué página del libro entra.
 - [x] **Números de diapositiva.** Verificados tramo por tramo contra el mazo
-      de 18 diapositivas de `05-diapositivas.md`. Si el mazo cambia de
+      de 19 diapositivas de `05-diapositivas.md` (la 12, presentaciones
+      comerciales, se sumó con el aporte de William Watson). Si el mazo cambia de
       longitud, hay que reajustar los rótulos de cada tramo: el guion cita
       también el título de cada diapositiva, así que un desfase se recupera
       leyendo el título, no el número.

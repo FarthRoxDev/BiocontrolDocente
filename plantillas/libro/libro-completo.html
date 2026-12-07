@@ -124,6 +124,9 @@
   {{ ej.bloque('Ejercicios del módulo ' ~ c.modulo, c.ejercicios, c.clave,
                c.instruccion, 'ej-' ~ c.id) }}
   {% endif %}
+
+  {# Edición docente: la guía del módulo va después de sus ejercicios. #}
+  {% if c.guia_html %}{{ c.guia_html }}{% endif %}
 </div>
 {% endfor %}
 

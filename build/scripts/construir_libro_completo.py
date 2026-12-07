@@ -59,16 +59,20 @@ def preparar_capitulo(cap: str, es_docente: bool) -> dict:
         _, extra = cl.partir_frontmatter(ejercicios_md.read_text(encoding="utf-8"))
         cl.render_nodos(cl.parsear_bloques(extra), ejercicios_md.parent, aparte)
 
+    # La guia docente se arma aparte y se imprime despues de los ejercicios
+    # del modulo, fuera del indice: la edicion docente tiene que paginar el
+    # libro del productor igual hasta donde empieza la guia.
+    guia_html = ""
     if es_docente:
         doc_md = dir_cap / "04-docente.md"
         if doc_md.exists():
             _, cuerpo_doc = cl.partir_frontmatter(doc_md.read_text(encoding="utf-8"))
             cuerpo_doc = re.sub(r"(?m)^#\s+.*$", "", cuerpo_doc, count=1)
             html_doc = cl.render_nodos(cl.parsear_bloques(cuerpo_doc), doc_md.parent, {})
-            cuerpo_html += ('<section class="bc-docente">'
-                            '<p class="bc-docente__rotulo">Solo para el docente</p>'
-                            '<h1>Guia de clase y respuestas explicadas</h1>'
-                            + html_doc + '</section>')
+            guia_html = ('<section class="bc-docente bc-libro">'
+                         '<p class="bc-docente__rotulo">Solo para el docente</p>'
+                         '<h1>Guía de clase y respuestas explicadas</h1>'
+                         + html_doc + '</section>')
 
     # quitar el h1 propio: el titulo lo compone la apertura
     cuerpo_html = re.sub(r"<h1[^>]*>.*?</h1>", "", cuerpo_html, count=1, flags=re.DOTALL)
@@ -90,6 +94,7 @@ def preparar_capitulo(cap: str, es_docente: bool) -> dict:
         "ejercicios": aparte.get("ejercicios", []),
         "clave": aparte.get("clave", []),
         "instruccion": meta.get("instruccion_ejercicios"),
+        "guia_html": Markup(guia_html),
         "meta": meta,
     }
 

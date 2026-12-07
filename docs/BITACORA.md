@@ -91,6 +91,11 @@ rutas de imágenes): el número que se imprime sale de `modulo:` en cada
 - William Watson responde con las presentaciones comerciales, el único hueco
   de su módulo. Se incorpora.
 - Se detecta que el material de poscosecha probablemente es de Randall Chacón.
+- **La edición docente no paginaba igual que el libro del productor.** Los
+  títulos de la guía de clase entraban al índice y la guía se insertaba antes
+  de los ejercicios: cada «libro, página N» del guion apuntaba a otra página en
+  el ejemplar del docente. Ahora la guía va al final de cada módulo y las dos
+  ediciones coinciden página por página hasta donde empieza la guía.
 
 ---
 
@@ -108,6 +113,7 @@ Se documentan porque se repiten fácil, sobre todo con trabajo en paralelo.
 | Número de figura impreso dos veces (43 casos) | revisión del usuario | pies y títulos sin número a mano |
 | Ejercicios del libro completo impresos como código | revisión del usuario | una sola macro de ejercicios para las dos salidas |
 | Presentaciones en verde tras el cambio a azul | verificación pedida por el usuario | mismo criterio de color en libro y diapositivas |
+| Edición docente con 2 páginas de corrimiento y ejercicios ~18 páginas más atrás | lo señaló un agente al integrar un módulo | guía al final y fuera del índice; se verifica que las dos ediciones coincidan |
 
 **Lección general:** las piezas que se referencian entre sí (libro, mazo, guion,
 índice) se desfasan cuando se generan por separado. Los verificadores

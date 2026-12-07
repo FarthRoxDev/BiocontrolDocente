@@ -689,7 +689,8 @@ el tablero.
 ## 7. Para la próxima versión
 
 - [ ] **Confirmar el docente que entregó `tratamientos-poscosecha.docx`.**
-      `meta.yaml` tiene `docente: null` y así se queda hasta que se confirme. No
+      `meta.yaml` tiene `docente: null` y así se queda hasta que se confirme.
+      Todo indica que es del Dr. Randall Chacón Cerdas; se le consultó. No
       atribuir el material por suposición.
 - [ ] **Resolver el `FALTA` de la página 12 — concentración, pH y tiempo de
       contacto.** Es el más urgente de los tres: el material solo cita el rango

@@ -739,6 +739,14 @@ def main(argv=None) -> int:
     cuerpo_html = re.sub(r"<h1[^>]*>.*?</h1>", "", cuerpo_html, count=1, flags=re.DOTALL)
 
     # --- guia del docente ----------------------------------------------
+    # La guia se arma APARTE y se imprime DESPUES de los ejercicios y la
+    # clave, no dentro del cuerpo. Asi la edicion docente reproduce el libro
+    # del productor pagina por pagina y solo agrega paginas al final: cada
+    # "libro, pagina N" que cita el guion vale igual en los dos ejemplares.
+    # Antes la guia iba entre el cuerpo y los ejercicios, y ademas sus
+    # titulos entraban al indice (41 entradas de mas en cap01): el indice
+    # crecia dos paginas y todo lo que seguia se corria.
+    guia_docente_html = ""
     if es_docente:
         ruta_docente = dir_cap / "04-docente.md"
         if ruta_docente.exists():
@@ -746,10 +754,10 @@ def main(argv=None) -> int:
             # El h1 propio del archivo se reemplaza por el rotulo de la seccion.
             cuerpo_doc = re.sub(r"(?m)^#\s+.*$", "", cuerpo_doc, count=1)
             html_doc = render_nodos(parsear_bloques(cuerpo_doc), ruta_docente.parent, {})
-            cuerpo_html += (
-                '<section class="bc-docente">'
+            guia_docente_html = (
+                '<section class="bc-docente bc-libro" id="guia-docente">'
                 '<p class="bc-docente__rotulo">Solo para el docente</p>'
-                '<h1>Guia de clase y respuestas explicadas</h1>'
+                '<h1>Guía de clase y respuestas explicadas</h1>'
                 + html_doc + '</section>'
             )
         else:
@@ -788,6 +796,7 @@ def main(argv=None) -> int:
             clave=clave,
             instruccion=meta.get("instruccion_ejercicios"),
             numeracion_propia=numeracion_propia,
+            guia_docente=Markup(guia_docente_html),
         )
 
     archivo_html = salida / f"{cap}.html"

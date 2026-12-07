@@ -71,7 +71,9 @@ Correo listo para enviar.
       «3.1» y «3.2» o renumera de 1 a 5.
 - [ ] **Edición docente:** la franja lateral de respuestas y el minutaje al
       margen descritos en `plantillas/docente/README.md` no están implementados.
-      Hoy la guía docente va al final de cada módulo.
+      Hoy la guía docente va al final de cada módulo, a propósito: así la
+      edición docente pagina igual que la del productor y las páginas que cita
+      el guion valen en los dos ejemplares.
 - [ ] **PaperBanana + Three.js** (plan en `PLAN-paperbanana.md`): diferido.
       Sería un entregable aparte para el expositor, no parte del libro impreso.
 - [ ] **Montaje local** en la computadora del usuario (`montar.bat`). Claude

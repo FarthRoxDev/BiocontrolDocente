@@ -18,9 +18,8 @@ duracion_min: 90
 > productor puede actuar sobre una cifra equivocada; ese es el riesgo más
 > serio del curso.
 
-> **Atribución.** No se sabe quién entregó `material-siembra-elite.pptx`.
-> `meta.yaml` tiene `docente: null` y así debe quedarse hasta que se
-> confirme. No atribuir el capítulo a nadie en clase.
+> **Atribución.** Material de MSc. Luis Barboza Fallas: presentación y guía
+> en Word.
 
 ---
 
@@ -499,7 +498,7 @@ Marcadores `FALTA` abiertos en el capítulo, en orden de importancia:
 
 Otros pendientes:
 
-- [ ] **Atribución del capítulo.** No se sabe quién entregó `material-siembra-elite.pptx`. `meta.yaml` mantiene `docente: null`. Confirmar antes de publicar; no adivinar.
+- [x] **Atribución del capítulo.** Confirmada: MSc. Luis Barboza Fallas.
 - [ ] **Recursos educativos de la última diapositiva del material original** (MAG, INIA, FAO). Están citados por nombre en `01-fuente.md` pero no se incorporaron al libro. Decidir si van como anexo de referencias.
 - [ ] **Tips para extensionistas** (diapositiva 16 del material original). Son ocho criterios dirigidos a extensión, no al productor, y por eso no entraron en el libro. Decidir si se convierten en un anexo de la edición docente.
 - [ ] **Fotos propias del CIB.** Las seis imágenes usadas vienen de la presentación del docente. Confirmar que se pueden publicar o sustituirlas por fotos de campo del laboratorio.

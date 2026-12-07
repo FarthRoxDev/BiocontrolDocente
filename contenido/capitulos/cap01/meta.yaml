@@ -16,6 +16,7 @@ es_muestra: false
 # Completar con el docente que entregó el material.
 docente: "MSc. William Watson Guido"
 fuente_original: "biofertilizantes-micorrizas.docx"
+fuente_complementaria: "info-faltante-watson.docx"   # presentaciones comerciales (punto 4.2 del temario)
 docente_revisor: null    # <!-- FALTA: confirmar con el docente -->
 fuente_material: null    # archivo PPTX/DOCX/PDF de origen
 fecha_material: null
@@ -37,7 +38,7 @@ duracion_detalle:
 # 05-diapositivas.md apuntan a estas mismas páginas. Si el texto cambia de
 # largo, regenerar el libro y reajustar las marcas y los `pagina:`.
 pagina_inicio: 4
-paginas_total: 18
+paginas_total: 16       # cuerpo 4–19; ejercicios y clave 20–26
 
 # --- Objetivos de aprendizaje -----------------------------------------
 objetivos:
@@ -73,10 +74,14 @@ archivos:
 
 # --- Control de datos faltantes ---------------------------------------
 # Todo dato numérico técnico (dosis, concentraciones, precios, cepas
-# comerciales) quedó marcado en el texto con:
+# comerciales) que falte se marca en el texto con:
 #   <!-- FALTA: confirmar con el docente -->
-# Buscar esos marcadores antes de aprobar el capítulo.
-datos_pendientes: true
+# Desde el aporte de W. Watson (info-faltante-watson.docx), que cubrió
+# presentaciones comerciales, 02-libro.md, 03-ejercicios.md y
+# 05-diapositivas.md no tienen ningún marcador. Las consultas abiertas al
+# docente (dosis, cuánto espaciar, filas extra de compatibilidad) están en
+# 04-docente.md, «Para la próxima versión»: no son huecos del libro.
+datos_pendientes: false
 
 # --- Identidad de la obra ---------------------------------------------
 coleccion: "Capacitación para el sector hortícola"
