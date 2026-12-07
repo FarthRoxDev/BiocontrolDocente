@@ -1,0 +1,128 @@
+# Bitácora del proyecto
+
+Qué se hizo, en qué orden y por qué. Para el detalle de cada cambio en el
+contenido, ver `REGISTRO-DE-CAMBIOS.md`; para lo que falta, `PENDIENTES.md`.
+
+**Proyecto de Extensión:** Fortalecimiento de las capacidades productivas del
+sector hortícola mediante la formación en biotecnología agrícola aplicada a la
+producción agropecuaria sostenible para agricultores y extensionistas.
+Tecnológico de Costa Rica.
+
+**Obra:** *Biotecnología agrícola aplicada. Guía para agricultores y
+extensionistas.* Cinco módulos, cada uno en tres entregables: libro del
+productor, presentación y edición docente.
+
+---
+
+## Equipo docente
+
+| Módulo | Tema | Carpeta | Docente |
+|---|---|---|---|
+| 1 | Material de siembra élite y semilla artificial | cap02 | MSc. Luis Barboza Fallas |
+| 2 | Salud del suelo y biocontrol de enfermedades y plagas | cap04 | Dr. William Rivera Méndez |
+| 3.1 | Monitoreo y control de insectos | cap03 | Dr. Randall Chacón Cerdas |
+| 3.2 | Tratamientos poscosecha | cap05 | *probablemente* Dr. Randall Chacón Cerdas — **por confirmar** |
+| 4 | Biofertilización y micorrizas | cap01 | MSc. William Watson Guido |
+
+Las carpetas `capNN` no siguen el orden del temario porque nacieron del orden
+en que se pidió el primer demo. No se renombran (rompería el historial y las
+rutas de imágenes): el número que se imprime sale de `modulo:` en cada
+`meta.yaml`, y el libro completo ordena los módulos por ese campo.
+
+---
+
+## Cronología
+
+### 10 de noviembre — el sistema
+- El repositorio estaba vacío y el material de los docentes no era accesible
+  desde la sesión (vivía en OneDrive). Se construyó todo el sistema con un
+  capítulo de **muestra**, marcado `[MUESTRA]`, para probar el formato.
+- Motores: ingesta del material (PPTX/DOCX/PDF → markdown, con extracción de
+  imágenes), libro A4 en PDF, edición docente, presentación 16:9 en PDF y PPTX.
+- **Sincronía libro ↔ presentación:** cada diapositiva declara la página del
+  libro que acompaña y la muestra en pantalla («Libro pág. N»);
+  `verificar_sync.py` comprueba que ese número sea verdad.
+- Se descartó LaTeX: el libro necesita cajas de color y figuras a sangre, y
+  HTML + CSS paginado comparte la hoja de estilo con la presentación.
+
+### 11 de noviembre — el material real
+- Llegan cuatro de los cinco materiales. Se ingieren; el `.pptx` de siembra
+  élite traía 74 imágenes de las que solo 8 eran distintas (el resto, adornos
+  de plantilla, se descartan por hash).
+- Se descubre que la numeración del temario no coincide con las carpetas.
+- **Biofertilización se reescribe desde el material real** y el usuario valida
+  el tono: lenguaje de finca, frases cortas, «usted», sin perder lo técnico.
+  Ejemplo del criterio: «biotrofos obligados» pasa a «sin raíz viva se mueren».
+- Fondo blanco por defecto (antes crema).
+- **Figuras:** se intentó generarlas con IA. Llegaron a 200×133 px (inservible
+  para imprimir) y sin el mecanismo pedido. Se dibujaron como SVG vectorial; la
+  de la micorriza se genera por ramificación recursiva con semilla fija.
+- Agentes en paralelo producen siembra élite, insectos y poscosecha.
+- Las fotos del material venían como PNG: el libro de siembra élite pesaba
+  15 MB. Se escribió un optimizador que lo dejó en 2 MB.
+- Llega la guía en Word de siembra élite (5 041 palabras, un 51 % más que la
+  presentación) y se incorpora a su fuente.
+
+### 26 de noviembre — el módulo que faltaba
+- William Rivera entrega salud del suelo. El documento no traía ninguna
+  imagen, aunque el texto cita cuatro figuras; las citas quedaron vacías y una
+  dirección web aparece como «XXXXXXXXXXXXX».
+- Se confirma la autoría de cuatro módulos.
+- **Identidad TEC:** el logotipo se extrae del Manual de Identidad como SVG
+  vectorial; portada en azul PANTONE 295C (#002855); nombre del proyecto en
+  portada y créditos.
+- El título provisional «Biocontrol en el lote», inventado al principio y
+  repetido en el encabezado de cada página, se reemplaza por el definitivo.
+- La presentación pasa a entregarse **editable** (cajas de texto nativas de
+  PowerPoint) en vez de una imagen por diapositiva.
+
+### 4 de diciembre — consistencia y libro completo
+- El azul pasa de la portada a **toda la estructura**: títulos, cintillos,
+  índice, tablas, resumen, numeración. El verde queda en las cajas didácticas,
+  donde es código de color y no decoración.
+- **Revisión de redacción** de los cinco módulos. Más de 40 correcciones; las
+  importantes son metáforas que describían mal el mecanismo (ver registro).
+- **Libro completo:** los cinco módulos en un solo PDF, con paginación
+  continua, portada general e índice general, en el orden del temario.
+
+### 7 de diciembre — segunda ronda
+- Las presentaciones seguían en verde: el cambio de color no se había llevado
+  a la hoja de las diapositivas ni al constructor del `.pptx`. Corregido.
+- William Watson responde con las presentaciones comerciales, el único hueco
+  de su módulo. Se incorpora.
+- Se detecta que el material de poscosecha probablemente es de Randall Chacón.
+
+---
+
+## Errores propios encontrados y corregidos
+
+Se documentan porque se repiten fácil, sobre todo con trabajo en paralelo.
+
+| Error | Cómo se detectó | Arreglo |
+|---|---|---|
+| Marcas de página corridas una página | `verificar_sync` | `realinear_paginas.py`, que corrige solas las referencias |
+| Guion docente citando 16 diapositivas cuando el mazo tenía 18 | revisión manual | el guion cita número **y** título de cada diapositiva |
+| Aviso HTML antes del front-matter, que corría el capítulo una página | `verificar_sync` (el PDF se veía bien) | el front-matter va siempre primero |
+| Numeración por carpeta (módulo 1 con tablas «2.x») | revisión del usuario | el prefijo sale del módulo; admite «3.1» |
+| Índice general sin folios en las secciones | revisión del usuario | se miden todas contra el PDF |
+| Número de figura impreso dos veces (43 casos) | revisión del usuario | pies y títulos sin número a mano |
+| Ejercicios del libro completo impresos como código | revisión del usuario | una sola macro de ejercicios para las dos salidas |
+| Presentaciones en verde tras el cambio a azul | verificación pedida por el usuario | mismo criterio de color en libro y diapositivas |
+
+**Lección general:** las piezas que se referencian entre sí (libro, mazo, guion,
+índice) se desfasan cuando se generan por separado. Los verificadores
+automáticos atraparon las mismas fallas que no se veían a simple vista.
+
+---
+
+## Reglas que gobiernan el contenido
+
+1. **No se inventa ningún dato técnico.** Dosis, concentraciones, umbrales,
+   cepas y precios solo salen del material del docente. Donde falta, va
+   `<!-- FALTA: confirmar con el docente -->`.
+2. **No se adivina la autoría.** Si no está confirmada, `docente: null`.
+3. **Las metáforas tienen que describir bien el mecanismo.** Una frase linda
+   que dice algo falso es peor que una plana.
+4. Los colores institucionales viven solo en `diseno/css/tokens.css`.
+5. Los originales de los docentes no se versionan; sí su transcripción
+   (`01-fuente.md`) y las imágenes extraídas.

@@ -14,7 +14,7 @@ es_muestra: false
 
 # --- Atribución --------------------------------------------------------
 # Completar con el docente que entregó el material.
-docente: null            # FALTA: confirmar quién entregó el material de poscosecha
+docente: null            # probablemente Dr. Randall Chacón Cerdas — POR CONFIRMAR, no imprimir hasta que responda
 fuente_original: "tratamientos-poscosecha.docx"
 fecha_material: "2026-08"  # "Versión técnica | Agosto de 2026", según la portada del material
 

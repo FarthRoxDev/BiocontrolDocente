@@ -9,7 +9,9 @@ ninguna**, porque un productor puede actuar sobre un número equivocado.
 - MSc. William Watson Guido (Biofertilización y micorrizas): **respondió.**
   Envió el desarrollo de presentaciones comerciales, que era el único
   pendiente de su módulo. No necesita correo nuevo.
-- Los demás siguen pendientes; abajo va un correo por módulo.
+- Los demás siguen pendientes; abajo va un correo por docente.
+- El material de poscosecha llegó sin autor. Todo indica que es del
+  Dr. Randall Chacón Cerdas, así que va en el mismo correo que insectos.
 
 Proyecto: *Fortalecimiento de las capacidades productivas del sector hortícola
 mediante la formación en biotecnología agrícola aplicada a la producción
@@ -115,20 +117,29 @@ agropecuaria sostenible para agricultores y extensionistas.*
 
 ---
 
-## Módulo 3.1 — Monitoreo y control de insectos en la agricultura
+## Módulos 3.1 y 3.2 — Monitoreo de insectos y Tratamientos poscosecha
 **Para:** Dr. Randall Chacón Cerdas
 
-> **Asunto:** Libro del curso — cuatro datos pendientes del módulo de monitoreo de insectos
+*Un solo correo para los dos módulos: todo indica que el material de
+poscosecha también es suyo, y así recibe una consulta en vez de dos.*
+
+> **Asunto:** Libro del curso — autoría de poscosecha y datos pendientes de sus módulos
 >
 > Estimado Dr. Chacón:
 >
 > Le escribo por el libro de texto del proyecto de extensión. Su módulo de
 > *Monitoreo y control de insectos* ya está armado como libro para el
 > productor, presentación y edición docente. Fue el material más completo de
-> todos: cubre los cinco puntos del temario y casi no tuvimos que pedir nada.
+> todos: cubre los cinco puntos del temario.
 >
-> Quedaron cuatro datos pendientes, y los cuatro dependen de **qué cultivos y
-> qué plagas** va a tener el grupo que recibe la capacitación:
+> **Primero, una consulta de autoría.** Entre los materiales recibimos un
+> documento de *Tratamientos poscosecha* que llegó sin nombre, y todo indica
+> que es suyo. ¿Nos lo puede confirmar? Es el único módulo que todavía sale
+> sin autor en los créditos, y preferimos preguntarlo antes que suponerlo.
+> Ese módulo también ya está armado y cubre los nueve puntos del temario.
+>
+> **Datos pendientes de Monitoreo de insectos.** Los cuatro dependen de qué
+> cultivos y qué plagas tendrá el grupo que recibe la capacitación:
 >
 > 1. **Umbrales de acción** validados para las plagas y los cultivos del
 >    curso: plaga, cultivo, unidad de medida y valor. Es el dato que le
@@ -146,46 +157,28 @@ agropecuaria sostenible para agricultores y extensionistas.*
 > *Raíces*, «larvas con períodos de incubación en el suelo». ¿Las dejamos
 > así o prefiere ajustarlas?
 >
-> Si nos indica los tres o cuatro cultivos principales de los productores que
-> van a asistir, podemos poner los ejemplos del capítulo en esos cultivos.
+> **Datos pendientes de Tratamientos poscosecha.** El primero es el más
+> urgente, porque es el que alguien puede aplicar al día siguiente de la
+> capacitación:
 >
-> Muchas gracias.
-
----
-
-## Módulo 3.2 — Tratamientos poscosecha
-**Para:** *(confirmar quién elaboró este material)*
-
-> **Asunto:** Libro del curso — autoría y tres datos pendientes del módulo de poscosecha
->
-> Buen día:
->
-> Le escribo por el libro de texto del proyecto de extensión. El módulo de
-> *Tratamientos poscosecha* ya está armado como libro para el productor,
-> presentación y edición docente, y cubre los nueve puntos del temario.
->
-> Primero, una consulta para los créditos: **¿quién elaboró este material?**
-> Es el único módulo del libro que todavía sale sin autoría, y preferimos
-> preguntarlo antes que suponerlo.
->
-> Quedaron además tres datos pendientes. El primero es el más urgente,
-> porque es el que alguien puede aplicar al día siguiente de la capacitación:
->
-> 1. **Agua de lavado: concentración de desinfectante, pH y tiempo de
+> 5. **Agua de lavado: concentración de desinfectante, pH y tiempo de
 >    contacto aplicables bajo la normativa de Costa Rica**, para los cultivos
 >    del curso. El documento cita el rango general de la guía de la FDA
 >    (50–200 ppm de cloro total, pH 6,0–7,5, 1–2 minutos) y él mismo aclara
 >    que no es una receta universal. Como se trata de alimento que se vende,
 >    no quisimos dejar ese rango como si fuera la recomendación.
-> 2. **Índices de madurez** por cultivo: color, firmeza, °Brix o días desde
+> 6. **Índices de madurez** por cultivo: color, firmeza, °Brix o días desde
 >    floración.
-> 3. **Temperaturas, humedades relativas y tiempos máximos de
+> 7. **Temperaturas, humedades relativas y tiempos máximos de
 >    almacenamiento** por cultivo. El material indica que se establecen según
 >    cultivo y mercado, pero no los da.
 >
-> Una sugerencia: el material habla en general de productos hortofrutícolas y
-> no nombra ningún cultivo. Si nos indica los tres o cuatro cultivos de los
-> productores que van a asistir, el capítulo mejora mucho, porque podemos
-> poner los ejemplos en lo que ellos cosechan.
+> Por último, para los dos módulos: si nos indica los tres o cuatro cultivos
+> principales de los productores que van a asistir, podemos poner los
+> ejemplos en lo que ellos siembran y cosechan. El documento de poscosecha,
+> en particular, no nombra ningún cultivo.
+>
+> Si algún dato no tiene un valor único y depende del cultivo, basta con
+> indicárnoslo así y lo redactamos de esa forma.
 >
 > Muchas gracias.

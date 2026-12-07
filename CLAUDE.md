@@ -44,6 +44,28 @@ python3 build/scripts/construir_presentacion.py --capitulo cap01
 python3 build/scripts/verificar_sync.py --capitulo cap01     # libro ↔ presentación
 ```
 
+## Documentación del proyecto
+
+| Archivo | Para qué |
+|---|---|
+| `docs/BITACORA.md` | Qué se hizo, en qué orden y por qué; errores encontrados y cómo se corrigieron |
+| `docs/REGISTRO-DE-CAMBIOS.md` | Cada cambio en el contenido y el diseño, por módulo. **Base de la versión final** |
+| `docs/PENDIENTES.md` | Lo que falta, agrupado por quién lo resuelve |
+| `docs/CONSULTAS-A-DOCENTES.md` | Los correos para pedirle a cada docente lo que falta |
+
+**Toda corrección, dato incorporado o cambio de diseño se anota en
+`docs/REGISTRO-DE-CAMBIOS.md` en el momento en que se hace**, y lo que se
+resuelve se tacha en `docs/PENDIENTES.md`. Sin eso no se puede armar la
+versión final ni mostrarle a cada docente qué se tocó de su texto.
+
+## Libro completo
+
+```bash
+python3 build/scripts/construir_libro_completo.py                     # los 5 módulos, productor
+python3 build/scripts/construir_libro_completo.py --edicion docente   # los 5 módulos, docente
+python3 build/scripts/empaquetar.py --todos                           # un zip por módulo
+```
+
 ## Reglas del proyecto
 
 - **Colores, tipografía y espaciado viven solo en `diseno/css/tokens.css`.** Usar `var(--bc-*)`;
@@ -69,12 +91,14 @@ se imprime sale de `modulo:` en cada `meta.yaml`.
 
 | Carpeta | Módulo del temario | Tema | Fuente ingerida | Docente |
 |---|---|---|---|---|
-| cap01 | 4 | Biofertilización y micorrizas | sí | *(por asignar)* |
-| cap02 | 1 | Material de siembra élite y semilla artificial | sí | *(por asignar)* |
-| cap03 | 3.1 | Monitoreo y control de insectos | sí | *(por asignar)* |
-| cap04 | 2 | Salud del suelo y biocontrol de enfermedades y plagas | sí | **William Rivera** |
-| cap05 | 3.2 | Tratamientos poscosecha | sí | *(por asignar)* |
+| cap01 | 4 | Biofertilización y micorrizas | sí | MSc. William Watson Guido |
+| cap02 | 1 | Material de siembra élite y semilla artificial | sí | MSc. Luis Barboza Fallas |
+| cap03 | 3.1 | Monitoreo y control de insectos | sí | Dr. Randall Chacón Cerdas |
+| cap04 | 2 | Salud del suelo y biocontrol de enfermedades y plagas | sí | Dr. William Rivera Méndez |
+| cap05 | 3.2 | Tratamientos poscosecha | sí | *probablemente Randall Chacón — por confirmar* |
 
 El temario completo está en `referencias/temario-capacitaciones.docx`.
 
-Aportan material: William Watson, William Rivera, Randall Sequeira, Luis Barbosa.
+Proyecto de Extensión: *Fortalecimiento de las capacidades productivas del sector hortícola
+mediante la formación en biotecnología agrícola aplicada a la producción agropecuaria sostenible
+para agricultores y extensionistas*. Tecnológico de Costa Rica.
