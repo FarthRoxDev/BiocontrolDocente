@@ -1,8 +1,8 @@
 # Fuente — cap01
 
-- **Docente:** <completar>
-- **Ingerido:** 2026-11-11
-- **Archivos:** biofertilizantes-micorrizas.docx
+- **Docente:** MSc. William Watson Guido
+- **Ingerido:** 2026-12-07
+- **Archivos:** biofertilizantes-micorrizas.docx, info-faltante-watson.docx
 
 > Transcripcion fiel del material entregado. No editar para estilo: la redaccion didactica se hace en `02-libro.md`.
 >
@@ -210,3 +210,41 @@ Consorcio microbiano | 🟢 | 🟢 | 🟢 | 🟢
 
 
 ![](../../../diseno/assets/cap01/biofertilizantes-micorrizas-img-1.x-emf)  <!-- formato .x-emf no se incrusta en el PDF; reexportar a PNG -->
+
+---
+
+# Archivo: info-faltante-watson.docx
+
+1. Comparación de las principales presentaciones
+
+Cuadro resumen de presentaciones de biofertilizantes disponibles en Costa Rica
+
+
+
+Presentación | Ventajas prácticas | Limitaciones | Aplicación más apropiada | Almacenamiento recomendado
+
+Líquida (suspensión o concentrado) | Fácil dosificación y distribución mediante agua; útil en fertirriego | Sensibilidad al calor; la viabilidad puede disminuir durante almacenamiento | Drench, riego localizado, tratamiento de semilla cuando esté autorizado | Lugar fresco, seco, sin exposición solar; empaque hermético
+
+Polvo mojable (WP) | Menor peso de transporte que una formulación acuosa; permite preparar suspensiones | Puede sedimentar, formar grumos y obstruir filtros | Suspensión en agua, tratamiento de semillas, drench | Lugar fresco, seco, sin exposición solar; empaque hermético
+
+Polvo soluble (SP) | Dosificación y preparación sencillas cuando los ingredientes realmente se disuelven | Las células y esporas no necesariamente se disuelven; requiere verificar la formulación | Aplicación en agua conforme a la etiqueta | Lugar fresco, seco, sin exposición solar; empaque hermético
+
+Granulado (GR) | Buena manipulación y aplicación localizada; menor exposición a deriva | Distribución menos homogénea; generalmente no apto para inyectores de riego | Surco, hoyo de siembra, trasplante y mezclas con sustrato | Bodega fresca y seca, preferiblemente en envase original cerrado
+
+Sustrato sólido inoculado | Puede contener esporas, fragmentos de raíces colonizadas e hifas de HMA | Voluminoso; difícil aplicación mecanizada y dosificación uniforme | Contacto directo con raíces en vivero o trasplante | Proteger del calor y de extremos de humedad; seguir las condiciones del fabricante
+
+Gel o pasta inoculante | Buena adherencia a raíces o semillas y menor desprendimiento | Manejo más laborioso; estabilidad variable | Recubrimiento de raíces y semillas | Según el estabilizante y los microorganismos, con temperatura controlada
+
+Soporte orgánico inoculado (turba, compost, fibra) | Facilita mezcla con sustratos; puede proteger el inóculo | Variabilidad de humedad, contaminación y concentración microbiana | Semillas, almácigos, viveros y suelo | Condiciones frescas; muchas formulaciones de rizobios requieren refrigeración
+
+
+
+Grupo de biofertilizante | Presentaciones identificadas en Costa Rica | Disponibilidad documentada en COsta Rica
+
+Hongos micorrízicos arbusculares (HMA) | Polvo, granulado, sustrato sólido inoculado y líquido | Sustrato sólido en comercio local; polvo y granulado mediante importadores; líquido mediante oferta de importación
+
+Solubilizadores de fósforo (P) | Principalmente líquido; otras formulaciones requieren verificación local | Formulaciones líquidas identificadas.
+
+Fijadores de nitrógeno (N) | Principalmente líquido | Oferta comercial e institucional costarricense documentada
+
+Rizobacterias promotoras del crecimiento vegetal (PGPR) | Principalmente líquido; formulaciones sólidas por confirmar | Productos microbiológicos identificados.
