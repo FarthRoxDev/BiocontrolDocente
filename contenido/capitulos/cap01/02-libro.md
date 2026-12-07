@@ -30,6 +30,7 @@ Al terminar este capítulo, usted podrá:
 
 - Explicar con sus palabras qué es un biofertilizante y en qué se diferencia de un fertilizante químico.
 - Distinguir los cuatro grupos principales: micorrizas, fijadores de nitrógeno, solubilizadores de fósforo y promotores del crecimiento.
+- Reconocer las presentaciones comerciales y cómo se aplica y se guarda cada una.
 - Decidir en qué momento del cultivo conviene aplicar cada grupo.
 - Saber qué productos **no** se pueden mezclar con un biofertilizante.
 - Leer la etiqueta de un biofertilizante y detectar si vale lo que cuesta.
@@ -292,6 +293,84 @@ tres se aplican sobre todo al inicio.
 
 <!-- pagina: 11 -->
 
+## Presentaciones comerciales
+
+La misma bacteria puede venir en un envase líquido o en un saco de granulado.
+No es un detalle de empaque. Cada presentación se aplica con un equipo
+distinto, se guarda distinto y se le muere por razones distintas. Antes de
+comprar, piense con qué la va a aplicar —bomba, inyector de riego, a mano en
+el hoyo— y dónde la va a guardar.
+
+:::glosario
+**Polvo mojable (WP).** Polvo que se mezcla con agua y queda suspendido en ella, sin disolverse. Si se deja quieto, se asienta.
+
+**Polvo soluble (SP).** Polvo hecho para disolverse en agua. Lo que se disuelve son los ingredientes; las células y las esporas, no necesariamente.
+
+**Granulado (GR).** Producto en granos sólidos que se pone directo en el surco, en el hoyo o en el sustrato.
+
+**Drench.** Aplicación de un producto diluido en agua, vertido directamente al suelo en la base de la planta, de modo que moje la zona de raíces.
+
+**Fertirriego.** Aplicar el producto disuelto en el agua de riego.
+
+**Deriva.** La parte del producto que se va fuera del sitio donde se quería poner, por ejemplo con el viento.
+
+**Rizobios.** Bacterias fijadoras de nitrógeno como *Rhizobium*, las que forman nódulos en la raíz.
+:::
+
+:::tabla{titulo="Presentaciones de biofertilizantes disponibles en Costa Rica"}
+| Presentación | Ventajas | Limitaciones | Uso más apropiado | Cómo guardarla |
+|---|---|---|---|---|
+| **Líquida** (suspensión o concentrado) | Fácil de dosificar y repartir con agua; útil en fertirriego | Sensible al calor; puede perder viabilidad mientras está guardada | Drench, riego localizado; semilla cuando esté autorizado | Fresco, seco, sin sol; empaque hermético |
+| **Polvo mojable (WP)** | Pesa menos que una líquida para transportarla; se prepara en suspensión | Puede asentarse, hacer grumos y tapar filtros | Suspensión en agua, tratamiento de semilla, drench | Fresco, seco, sin sol; empaque hermético |
+| **Polvo soluble (SP)** | Fácil de preparar y dosificar, si los ingredientes de verdad se disuelven | Células y esporas no necesariamente se disuelven: hay que verificar la formulación | En agua, como diga la etiqueta | Fresco, seco, sin sol; empaque hermético |
+| **Granulado (GR)** | Fácil de manipular; aplicación localizada; menos deriva | Se reparte menos parejo; en general no sirve para inyectores de riego | Surco, hoyo de siembra, trasplante, mezcla con sustrato | Bodega fresca y seca; mejor en el envase original cerrado |
+| **Sustrato sólido inoculado** | Puede traer esporas, trozos de raíz colonizada e hilos (hifas) de HMA | Voluminoso; difícil de aplicar con máquina y de dosificar parejo | Contacto directo con la raíz en vivero o trasplante | Lejos del calor y de extremos de humedad; como indique el fabricante |
+| **Gel o pasta** | Se pega bien a raíces o semillas y se desprende menos | Más trabajo para manejarlo; estabilidad variable | Recubrir raíces y semillas | Según el estabilizante y el microorganismo; temperatura controlada |
+| **Soporte orgánico inoculado** (turba, compost, fibra) | Se mezcla fácil con sustratos; puede proteger al microorganismo | Humedad, contaminación y concentración variables | Semillas, almácigos, viveros y suelo | Fresco; muchas formulaciones de rizobios requieren refrigeración |
+:::
+
+Fíjese en la última columna: casi todas piden lo mismo, **fresco, seco y sin
+sol**. Y fíjese en el polvo soluble: que diga «soluble» no garantiza que las
+células o las esporas se disuelvan. Revise la formulación antes de echarlo al
+tanque.
+
+:::precaucion
+Cuatro errores con la presentación que se pagan caro:
+
+- **La líquida al calor.** Es sensible al calor y puede perder viabilidad
+  mientras está guardada. En la cajuela de la camioneta o en una bodega
+  caliente, el producto se le puede morir.
+- **El polvo mojable en el riego.** Puede asentarse, hacer grumos y tapar los
+  filtros.
+- **El granulado por el inyector.** En general no sirve para inyectores de
+  riego. Va al surco, al hoyo de siembra, al trasplante o mezclado con
+  sustrato.
+- **Los rizobios fuera de la refrigeradora.** Muchas formulaciones de rizobios
+  requieren refrigeración. Si la etiqueta lo pide, se cumple.
+:::
+
+**¿Qué se consigue en Costa Rica?** Según el material del docente, esto es lo
+que hay identificado para cada grupo:
+
+:::tabla{titulo="Qué presentaciones hay en Costa Rica para cada grupo"}
+| Grupo | Presentaciones identificadas | Disponibilidad documentada |
+|---|---|---|
+| **Micorrizas (HMA)** | Polvo, granulado, sustrato sólido inoculado y líquido | Sustrato sólido en el comercio local; polvo y granulado por medio de importadores; líquido por oferta de importación |
+| **Solubilizadores de P** | Principalmente líquido; otras formulaciones requieren verificación local | Formulaciones líquidas identificadas |
+| **Fijadores de N** | Principalmente líquido | Oferta comercial e institucional costarricense documentada |
+| **PGPR** | Principalmente líquido; formulaciones sólidas por confirmar | Productos microbiológicos identificados |
+:::
+
+Donde el cuadro dice «por confirmar» o «requieren verificación local», tómelo
+al pie de la letra: no hay confirmación de que esa presentación se consiga
+aquí. Pregunte en la agroveterinaria antes de planear con ella.
+
+Note el patrón: salvo las micorrizas, **casi todo lo que se consigue aquí es
+líquido**. Por eso el cuidado del calor no es un detalle: vale para casi
+todo lo que usted va a encontrar en el mostrador.
+
+<!-- pagina: 13 -->
+
 ## Cuándo aplicar cada grupo
 
 Acá está la tabla que conviene que lleve al campo. El éxito de la
@@ -310,16 +389,10 @@ cómo** se aplica.
 | **Fijadores de N** | Semilla, trasplante o establecimiento temprano | Repeticiones en algunos sistemas, según el fabricante | Semilla, raíz, suelo o fertirriego |
 :::
 
-:::glosario
-**Drench.** Aplicación de un producto diluido en agua, vertido directamente al suelo en la base de la planta, de modo que moje la zona de raíces.
-
-**Fertirriego.** Aplicar el producto disuelto en el agua de riego.
-:::
-
 Note el patrón: **los cuatro grupos se aplican temprano.** Si ya va por media
 cosecha y nunca inoculó, el momento se pasó para tres de los cuatro.
 
-<!-- pagina: 12 -->
+<!-- pagina: 14 -->
 
 ## Consideraciones por grupo
 
@@ -356,7 +429,7 @@ no los invalida: lo que hay que buscar es evidencia de que funcionaron en un
 cultivo como el suyo y en **condiciones parecidas** a las suyas.
 :::
 
-<!-- pagina: 13 -->
+<!-- pagina: 15 -->
 
 ## Con qué no se puede mezclar
 
@@ -396,7 +469,7 @@ Y una que sorprende: **fósforo alto mata la micorriza**. No porque la envenene,
 sino porque la planta deja de necesitarla y corta la sociedad.
 :::
 
-<!-- pagina: 14 -->
+<!-- pagina: 16 -->
 
 ## Cómo reconocer un producto de buena calidad
 
@@ -437,7 +510,7 @@ y cuánto le queda de vida. El primero no le permite verificar nada. Al mismo
 precio, no son el mismo producto.
 :::
 
-<!-- pagina: 15 -->
+<!-- pagina: 17 -->
 
 ## Antes de comprar
 
@@ -464,18 +537,7 @@ Cuente cuántas casillas quedaron vacías. Esa cuenta es la calidad de la
 información que le están vendiendo.
 :::
 
-:::nota
-**Presentaciones comerciales.** El temario del curso incluye este tema, pero el
-material entregado no lo desarrolla más allá de lo ya visto: las micorrizas
-vienen sobre todo en matriz sólida y menos en suspensión acuosa, y los fijadores
-de nitrógeno sobre todo en líquido y menos en granulado.
-
-<!-- FALTA: confirmar con el docente — desarrollar presentaciones comerciales
-     (polvo, granulado, líquido, turba, peletizado): ventajas de cada una,
-     cómo se almacena y cómo cambia la forma de aplicar. -->
-:::
-
-<!-- pagina: 17 -->
+<!-- pagina: 19 -->
 
 ## Resumen del capítulo
 
@@ -489,5 +551,5 @@ de nitrógeno sobre todo en líquido y menos en granulado.
 7. Los cuatro grupos se aplican temprano: siembra, trasplante o establecimiento. Solo las PGPR se repiten cada 15 a 30 días.
 8. Fungicida, bactericida y cobre matan cualquier biofertilizante. El fósforo alto corta la sociedad con la micorriza.
 9. Un producto de calidad declara género, especie, lote, concentración, viabilidad y fecha de vencimiento. Si falta alguno, no se puede verificar nada.
-10. Para dosis, almacenamiento y vencimiento, **la etiqueta manda**.
+10. La presentación decide cómo se aplica y cómo se guarda: la líquida no aguanta calor y el granulado no va por el inyector. Para dosis, almacenamiento y vencimiento, **la etiqueta manda**.
 :::

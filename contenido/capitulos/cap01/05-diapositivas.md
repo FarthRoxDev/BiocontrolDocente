@@ -1,15 +1,17 @@
 <!-- ============================================================
-     Capítulo 1 — Presentación (18 diapositivas)
+     Capítulo 1 — Presentación (19 diapositivas)
      Redactada desde 02-libro.md, que a su vez sale del material real
      del docente (01-fuente.md). Contenido real: no es muestra.
 
      Cada diapositiva declara `pagina:` = página GLOBAL del libro que el
      productor tiene abierta, y `seccion:` = slug de la sección en
      salidas/libro/cap01-paginas.json (así verificar_sync.py empareja
-     una por una). El capítulo ocupa las páginas 4–15 del libro.
+     una por una). El capítulo ocupa las páginas 4–19 del libro.
 
-     Dato pendiente que arrastra este mazo: el desarrollo de las
-     presentaciones comerciales (diapositiva 17). No improvisarlo.
+     Los minutos de cada nota siguen el guion de 04-docente.md.
+     Presentaciones comerciales (diapositiva 12) sale del documento
+     complementario de W. Watson (info-faltante-watson.docx); el mazo ya
+     no arrastra datos pendientes.
      ============================================================ -->
 
 ---
@@ -22,7 +24,7 @@ layout: portada
 ---
 
 :::notas
-**0–04 min · Apertura.** Pregunta a mano alzada: «¿Quién compró alguna vez
+**0–05 min · Apertura.** Pregunta a mano alzada: «¿Quién compró alguna vez
 un producto biológico que no le dio resultado?». Contar las manos y anotar
 dos o tres casos en la pizarra, una línea cada uno. Decir: «volvemos a
 estos cuando lleguemos a la compatibilidad». Mandarlos a abrir el libro en
@@ -41,7 +43,7 @@ fuente: "Libro, página 4"
 ---
 
 :::notas
-**04–08 min.** Es la distinción que sostiene todo el capítulo. Escribir en
+**05–11 min.** Es la distinción que sostiene todo el capítulo. Escribir en
 la pizarra dos columnas: APORTA / PONE A DISPOSICIÓN. Insistir en la
 consecuencia práctica: si es un ser vivo, **se muere en el tanque, se vence
 y hay un momento para aplicarlo**.
@@ -69,7 +71,7 @@ layout: vinetas
 - **El rendimiento.** La investigación reporta mejoras.
 
 :::notas
-**08–11 min.** Pedirles que digan en voz alta cuánto les subió el saco de
+**11–14 min.** Pedirles que digan en voz alta cuánto les subió el saco de
 fertilizante en los últimos tres años; anotar dos cifras en la pizarra sin
 discutirlas. Esa es la primera razón y la sienten en la mano.
 
@@ -97,7 +99,7 @@ layout: tabla
 Dependen del cultivo, del suelo y del clima.
 
 :::notas
-**11–14 min.** Leer la cifra y **bajarla de inmediato**: son techos
+**14–16 min.** Leer la cifra y **bajarla de inmediato**: son techos
 reportados en investigación, no una promesa para su finca. Es el momento de
 decir la frase que más les va a servir en la agroveterinaria: «si un
 vendedor se lo garantiza, desconfíe».
@@ -126,7 +128,7 @@ layout: tabla
 | PGPR | Mandan señales hormonales |
 
 :::notas
-**14–18 min.** Dibujar en la pizarra una raíz y colocar los cuatro grupos
+**16–21 min.** Dibujar en la pizarra una raíz y colocar los cuatro grupos
 alrededor: tres trabajan sobre el nutriente, el cuarto sobre la planta.
 
 Decirlo claro: cuando un vendedor ofrece «un biofertilizante» sin decir de
@@ -151,7 +153,7 @@ layout: vinetas
 - La planta micorrizada aguanta mejor el estrés
 
 :::notas
-**18–22 min.** Si se consiguieron raíces frescas con y sin inoculación,
+**21–24 min.** Si se consiguieron raíces frescas con y sin inoculación,
 este es el momento: pasarlas por el grupo y que las toquen. Si no hay,
 dibujar la raíz y el micelio extendiéndose más allá de ella.
 
@@ -174,7 +176,7 @@ fuente: "Libro, página 7"
 ---
 
 :::notas
-**22–25 min.** La consecuencia práctica más importante de las micorrizas.
+**24–26 min.** La consecuencia práctica más importante de las micorrizas.
 Preguntar primero, antes de dar la respuesta: «¿se puede aplicar micorriza
 en el suelo preparado, una semana antes de sembrar?». Dejar que contesten y
 que se equivoquen; recién entonces explicar el biotrofo obligado.
@@ -204,11 +206,11 @@ Rhizophagus, Funneliformis, Claroideoglomus, Glomus, Gigaspora
 Sobre todo matriz sólida; menos común, suspensión acuosa
 
 :::notas
-**25–29 min.** Pasar uno de los envases reales y que lean en voz alta qué
+**26–28 min.** Pasar uno de los envases reales y que lean en voz alta qué
 géneros declara. Si el envase solo dice «micorrizas», ese es el hallazgo.
 
 Criterio de compra concreto: entre dos productos de precio parecido, el que
-declara **varias especies** tiene mejor respaldo. Libro, **página 7**.
+declara **varias especies** tiene mejor respaldo. Libro, **página 8**.
 
 No atribuir efectos por género más allá de la tabla del libro
 (colonización / rendimiento / uso general): el material no dice más.
@@ -229,7 +231,7 @@ layout: vinetas
 - Simbióticos: al establecimiento. Vida libre: al trasplante
 
 :::notas
-**29–33 min.** Empezar con la pregunta: «el aire es casi todo nitrógeno,
+**28–32 min.** Empezar con la pregunta: «el aire es casi todo nitrógeno,
 ¿por qué la planta no lo usa?». De ahí sale la función del grupo.
 
 Lo accionable: antes de comprar hay que saber si es **simbiótico** (forma
@@ -237,7 +239,7 @@ nódulo) o de vida libre, porque cambia el momento de aplicación. Si la
 etiqueta no lo dice, preguntar en la agroveterinaria.
 
 Para los frijoleros del grupo: si sacan la planta y no hay nódulos, la
-inoculación no ocurrió. Libro, **página 8**.
+inoculación no ocurrió. Libro, **página 9**.
 :::
 
 ---
@@ -252,7 +254,7 @@ fuente: "Libro, página 9"
 ---
 
 :::notas
-**33–36 min.** La diapositiva que más sorprende. Preguntar: «¿a quién le
+**32–36 min.** La diapositiva que más sorprende. Preguntar: «¿a quién le
 ha dicho el análisis de suelo que hay fósforo, y aun así el cultivo responde
 a la fertilización fosforada?». Esa es la paradoja que explica el 90 %.
 
@@ -278,7 +280,7 @@ layout: vinetas
 - Único grupo con aplicaciones repetidas: cada 15 a 30 días
 
 :::notas
-**36–39 min.** No entrar en bioquímica: lo que el productor necesita saber
+**36–40 min.** No entrar en bioquímica: lo que el productor necesita saber
 es que este grupo **cambia la fisiología**, no alimenta.
 
 Dato operativo que sí cambia su calendario: es el único de los cuatro que se
@@ -291,6 +293,42 @@ Géneros: Bacillus, Paenibacillus, Pseudomonas. Libro, **página 10**.
 ---
 slide: 12
 pagina: 11
+seccion: presentaciones-comerciales
+titulo: "La presentación cambia cómo se aplica"
+layout: tabla
+---
+
+# La presentación cambia cómo se aplica
+
+| Presentación | Va bien en |
+|---|---|
+| Líquida | Drench, riego localizado |
+| Polvo mojable | Suspensión, semilla, drench |
+| Granulado | Surco, hoyo, trasplante |
+| Gel o pasta | Raíces y semillas |
+
+Líquida: lejos del calor. Granulado: no va por el inyector.
+
+:::notas
+**40–44 min.** Abrir con la pregunta: «¿con qué aplica usted hoy: bomba,
+inyector de riego o a mano en el hoyo?». La respuesta decide qué
+presentación le sirve. Libro, **página 11**, Tabla 4.4: son siete
+presentaciones; en la diapositiva van solo cuatro.
+
+Los cuatro errores caros, de la precaución: la líquida es sensible al calor y
+puede perder viabilidad guardada; el polvo mojable puede asentarse y tapar filtros;
+el granulado en general no sirve para inyectores; muchas formulaciones de
+rizobios requieren refrigeración.
+
+Después la Tabla 4.5, **página 12**: salvo las micorrizas, casi todo lo que
+hay en Costa Rica es líquido. Leer textual lo que dice «por confirmar» o
+«requieren verificación local»: **no completar con marcas ni con productos
+que no están en el cuadro.**
+:::
+
+---
+slide: 13
+pagina: 13
 seccion: cuando-aplicar-cada-grupo
 titulo: "Los cuatro se aplican temprano"
 layout: tabla
@@ -306,10 +344,10 @@ layout: tabla
 | Fijadores N | Semilla o trasplante | Según fabricante |
 
 :::notas
-**39–43 min.** Esta es la tabla que se llevan al campo: Cuadro 1,
-**página 10** del libro. Decirles que la marquen.
+**44–46 min.** Esta es la tabla que se llevan al campo: Tabla 4.6,
+**página 13** del libro. Decirles que la marquen.
 
-Hacer la actividad de la página 11: que cada uno dibuje la línea del ciclo
+Hacer la actividad de la página 14: que cada uno dibuje la línea del ciclo
 de su cultivo principal y ubique los cuatro grupos. Si se le apretan todos
 en las primeras semanas, está bien: así es.
 
@@ -318,8 +356,8 @@ cuatro grupos, el momento ya pasó.
 :::
 
 ---
-slide: 13
-pagina: 12
+slide: 14
+pagina: 14
 seccion: consideraciones-por-grupo
 titulo: "Cada grupo tiene su condición"
 layout: columnas
@@ -336,7 +374,7 @@ PGPR: mantener humedad. No aplicar tras un bactericida.
 Micorrizas y solubilizadores: trabajan mejor con fósforo poco disponible.
 
 :::notas
-**43–46 min.** Las dos condiciones que más se incumplen en campo.
+**46–48 min.** Las dos condiciones que más se incumplen en campo.
 
 Adelantar media frase de lo que viene: si usted le da a la planta el fósforo
 servido, el microorganismo no tiene trabajo que hacer. Eso prepara la
@@ -345,22 +383,22 @@ diapositiva siguiente.
 Mencionar el tema de los microorganismos **autóctonos**: lo ideal sería
 usar los de la propia zona, pero aislarlos es caro, así que casi todos los
 productos traen cepas de otras latitudes. Lo que hay que buscar es evidencia
-en un cultivo y condiciones parecidas a las suyas. Libro, **página 11**.
+en un cultivo y condiciones parecidas a las suyas. Libro, **página 14**.
 :::
 
 ---
-slide: 14
-pagina: 13
+slide: 15
+pagina: 15
 seccion: con-que-no-se-puede-mezclar
 titulo: "Fungicida, bactericida y cobre matan el biofertilizante"
 layout: dato
 dato: "No mezclar"
 cita: "Fungicida, bactericida y cobre matan cualquier biofertilizante. Y el fósforo alto corta la micorriza: la planta deja de necesitarla."
-fuente: "Cuadro 2, página 12 del libro"
+fuente: "Tabla 4.7, página 15 del libro"
 ---
 
 :::notas
-**46–51 min · el bloque más importante del capítulo.** Si de los 90 minutos
+**48–53 min · el bloque más importante del capítulo.** Si de los 90 minutos
 se llevan una sola cosa, es esta. Bajar el ritmo y repetirlo.
 
 El razonamiento, en la pizarra: las micorrizas **son hongos** → el fungicida
@@ -379,8 +417,8 @@ fabricante. **No improvisar ese número.**
 :::
 
 ---
-slide: 15
-pagina: 13
+slide: 16
+pagina: 15
 seccion: con-que-no-se-puede-mezclar
 titulo: "Compatible, espaciar o no mezclar"
 layout: tabla
@@ -397,7 +435,7 @@ layout: tabla
 Cuánto espaciar lo dice el fabricante.
 
 :::notas
-**51–53 min.** Enseñarles a leer el Cuadro 2 de la **página 12**, columna
+**53–55 min.** Enseñarles a leer la Tabla 4.7 de la **página 15**, columna
 por columna, con su propio cultivo en mente.
 
 Pedir tres ejemplos al grupo de lo que suelen echar al mismo tanque y
@@ -409,8 +447,8 @@ un número de horas ni de días.
 :::
 
 ---
-slide: 16
-pagina: 14
+slide: 17
+pagina: 16
 seccion: como-reconocer-un-producto-de-buena-calidad
 titulo: "Cuatro datos o no se puede verificar nada"
 layout: vinetas
@@ -424,11 +462,11 @@ layout: vinetas
 - **Estabilidad:** fecha de caducidad
 
 :::notas
-**53–55 min.** Separar bien concentración de viabilidad: un producto puede
+**55–59 min.** Separar bien concentración de viabilidad: un producto puede
 declarar mucha carga y tener la mitad muerta. Son dos datos distintos y los
 dos tienen que estar.
 
-Contar el ejemplo de los dos productos al mismo precio (**página 13**): uno
+Contar el ejemplo de los dos productos al mismo precio (**página 16**): uno
 dice «a base de micorrizas», el otro declara especies, lote, vencimiento y
 cultivos en que se probó. Al mismo precio no son el mismo producto.
 
@@ -436,8 +474,8 @@ Pregunta: «¿quién sabe el lote del producto que tiene en la bodega?».
 :::
 
 ---
-slide: 17
-pagina: 15
+slide: 18
+pagina: 17
 seccion: antes-de-comprar
 titulo: "Pregunte en qué cultivo se probó"
 layout: vinetas
@@ -449,28 +487,24 @@ layout: vinetas
 - Qué problema pretende resolver
 - Recomendaciones de compatibilidad
 
-<!-- FALTA: confirmar con el docente -->
-
 :::notas
-**55–80 min · ejercicios.** Repartir los envases reales y hacer la
-actividad de la **página 13**: la tabla de casillas de la etiqueta. Cada
+**59–80 min · actividad y ejercicios.** Repartir los envases reales y hacer la
+actividad de la **página 17**: la tabla de casillas de la etiqueta. Cada
 participante cuenta cuántas casillas quedaron vacías; esa cuenta es la
 calidad de la información que le están vendiendo.
 
-Después, el bloque de ejercicios del libro (páginas 16 en adelante). No
+Después, el bloque de ejercicios del libro (páginas 20 en adelante). No
 proyectar respuestas antes de que el grupo las resuelva.
 
-**Dato pendiente:** las presentaciones comerciales (polvo, granulado,
-líquido, turba, peletizado) no están desarrolladas en el material
-entregado. El libro solo dice que las micorrizas vienen sobre todo en
-matriz sólida y los fijadores sobre todo en líquido. Si preguntan por
-ventajas de cada presentación o por almacenamiento,
-**decir que está pendiente de confirmar con el docente. No improvisar.**
+Si preguntan por presentaciones —líquido, polvo, granulado—, remitir a la
+Tabla 4.4 de la **página 11** y a la Tabla 4.5 de la **página 12**, que dice
+qué se consigue en Costa Rica. Lo que ahí figura «por confirmar» no se
+completa de viva voz.
 :::
 
 ---
-slide: 18
-pagina: 17
+slide: 19
+pagina: 19
 seccion: resumen-del-capitulo
 titulo: "Lo que se lleva al campo"
 layout: cierre
@@ -484,7 +518,7 @@ layout: cierre
 - La etiqueta manda para dosis y vencimiento
 
 :::notas
-**80–90 min · cierre.** Repasar el resumen de la **página 15**, los diez
+**80–90 min · cierre.** Repasar el resumen de la **página 19**, los diez
 puntos, en voz alta y rápido.
 
 Volver una última vez a los casos de la apertura y preguntar qué harían

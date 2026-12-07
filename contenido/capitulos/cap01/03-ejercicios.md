@@ -2,13 +2,13 @@
 capitulo: 1
 titulo: "Ejercicios — Biofertilización y micorrizas"
 estado: borrador
-ejercicios_total: 13
+ejercicios_total: 14
 instruccion_ejercicios: "Trabaje primero sin ver la clave. Al lado de cada ejercicio está la página del libro que lo responde."
 ---
 
 # Ejercicios — Capítulo 1
 
-**13 ejercicios.** La clave de respuestas está al final. Trabaje primero sin
+**14 ejercicios.** La clave de respuestas está al final. Trabaje primero sin
 verla. El razonamiento ampliado de cada uno está en la edición docente.
 
 ---
@@ -60,7 +60,7 @@ Las bacterias promotoras del crecimiento vegetal actúan principalmente:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**5. Repetición de aplicaciones** *(páginas 10–11)*
+**5. Repetición de aplicaciones** *(páginas 10 y 13)*
 
 De los cuatro grupos, el que lleva aplicaciones repetidas cada 15 a 30 días es:
 
@@ -75,7 +75,7 @@ De los cuatro grupos, el que lleva aplicaciones repetidas cada 15 a 30 días es:
 ## B. Falso o verdadero
 
 :::ejercicio{tipo="falso-verdadero" renglones=2}
-**6. Sobre los cuatro grupos** *(páginas 6–10)*
+**6. Sobre los cuatro grupos** *(páginas 4–10)*
 
 Marque F o V. En los falsos, escriba en una línea por qué.
 
@@ -89,7 +89,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 :::
 
 :::ejercicio{tipo="falso-verdadero" renglones=2}
-**7. Sobre compatibilidad** *(página 12)*
+**7. Sobre compatibilidad** *(página 15)*
 
 | # | Afirmación | F / V |
 |---|---|---|
@@ -116,7 +116,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=1}
-**9. Formas de aplicar** *(página 10)*
+**9. Formas de aplicar** *(páginas 4, 11 y 16)*
 
 | | Término | | Significado |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=1}
-**10. Géneros de micorriza y su aporte** *(página 7)*
+**10. Géneros de micorriza y su aporte** *(página 8)*
 
 | | Género | | Aporte reportado |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 ## D. Casos de campo
 
 :::ejercicio{tipo="caso" renglones=6}
-**11. El tanque** *(página 12)*
+**11. El tanque** *(página 15)*
 
 Un productor va a aplicar en una misma pasada: un biofertilizante con
 micorrizas, un fungicida químico preventivo y un fertilizante foliar alto en
@@ -151,7 +151,7 @@ las que esa mezcla le sale mal, y proponga cómo reorganizar las aplicaciones.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**12. La compra** *(páginas 13–14)*
+**12. La compra** *(páginas 16–17)*
 
 En la agroveterinaria le ofrecen dos biofertilizantes al mismo precio.
 
@@ -163,13 +163,25 @@ permite verificar.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**13. El momento** *(páginas 10–11)*
+**13. El momento** *(páginas 13–14)*
 
 Un productor de tomate lleva ocho semanas de trasplantado el cultivo y recién
 ahora consigue un inoculante de micorrizas. Quiere aplicarlo de una vez.
 
 ¿Le conviene? Justifique a partir de cuándo se aplica cada grupo, y diga qué
 haría usted en su lugar para el próximo ciclo.
+:::
+:::ejercicio{tipo="caso" renglones=6}
+**14. El inyector y la bodega** *(páginas 11–12)*
+
+Un productor de chile con riego por goteo compró dos biofertilizantes: uno
+granulado y uno líquido. Piensa pasar los dos por el inyector de riego. El
+líquido lo guarda en la bodega de la finca, donde hace calor y pega el sol de
+la tarde.
+
+a) ¿Cuál de los dos no debería ir por el inyector, y dónde lo aplicaría en
+cambio? b) ¿Qué riesgo corre el líquido en esa bodega, y cómo debería
+guardarlo?
 :::
 
 ---
@@ -188,4 +200,5 @@ haría usted en su lugar para el próximo ciclo.
 - **11.** El biofertilizante no rinde. Dos razones distintas: el fungicida mata el hongo micorrícico, y el fósforo alto hace que la planta deje de necesitar la micorriza y corte la asociación. Reorganizar: aplicar la micorriza al trasplante, sola y en contacto con la raíz; el fungicida, espaciado según el fabricante; y bajar el fósforo mientras se busca la colonización.
 - **12.** El producto B. El A no permite verificar: qué organismo es y si sirve para ese cultivo, cuánta carga viva trae para calcular dosis, cuánto le queda de vida útil, ni en qué condiciones se probó.
 - **13.** No le conviene: las micorrizas se aplican a la siembra, al trasplante o al establecimiento temprano, para que colonicen antes del período de alta demanda. A las ocho semanas el momento ya pasó. Para el próximo ciclo: conseguir el inoculante **antes** del trasplante y aplicarlo en contacto con la raíz.
+- **14.** a) El granulado: en general no sirve para inyectores de riego y se reparte menos parejo. Va al surco, al hoyo de siembra, al trasplante o mezclado con sustrato. El líquido sí puede ir por el riego. b) La líquida es sensible al calor y puede perder viabilidad mientras está guardada: parte de los microorganismos se muere. Guardarla en un lugar fresco, seco y sin sol, en empaque hermético.
 :::
