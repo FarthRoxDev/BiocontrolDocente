@@ -66,6 +66,13 @@ Correo listo para enviar.
       de recepción en finca, prueba de compatibilidad en frasco, material sexual
       frente a vegetativo, recepción y transporte, cómo leer una plántula.
       **Conviene hacerlo junto con la respuesta de Barboza**, para no tocarlo dos veces.
+- [ ] **¿Qué libro usa el productor en clase?** Las diapositivas («Libro pág. N»)
+      y el guion docente citan las páginas del **libro de cada módulo**, donde el
+      contenido empieza en la página 4. En el **libro completo** ese mismo módulo
+      arranca más adelante (el módulo 2 en la página ~30, por ejemplo), así que
+      esas referencias no coinciden con el libro completo. Si en clase se reparte
+      el libro completo, hay que recalcular las referencias contra su paginación;
+      si se reparte el folleto de cada módulo, está bien como está.
 - [ ] **Orden y numeración de los módulos.** El temario numera 1, 2, 3.1, 3.2 y 4.
       El libro completo sigue ese orden. Decidir si la versión final conserva
       «3.1» y «3.2» o renumera de 1 a 5.
