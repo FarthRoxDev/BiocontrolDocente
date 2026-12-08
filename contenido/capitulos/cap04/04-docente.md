@@ -6,17 +6,17 @@ estado: borrador
 duracion_min: 90
 ---
 
-# Edición docente — Capítulo 4
+# Edición docente — Módulo 4
 
 > **Aviso de datos pendientes.** `meta.yaml` tiene `datos_pendientes: true`.
-> Antes de dictar, buscar en los cinco archivos del capítulo los marcadores
+> Antes de dictar, buscar en los cinco archivos del módulo los marcadores
 > `<!-- FALTA: confirmar con el docente -->`. Mientras existan, **no dar
 > ninguna dosis, concentración, dirección web ni nombre comercial de viva
 > voz**: decir «eso lo manda la etiqueta» o «esa dirección está pendiente de
 > confirmar» y pasar al criterio. Un productor puede aplicar sobre una cifra
 > equivocada; ese es el riesgo más serio del curso.
 
-> **Atribución.** El material de este capítulo lo aportó **William Rivera**
+> **Atribución.** El material de este módulo lo aportó **William Rivera**
 > (`salud-suelo-control-biologico.docx`). Nombrarlo al abrir la clase.
 
 ---
@@ -26,7 +26,7 @@ duracion_min: 90
 | | |
 |---|---|
 | **Duración** | 90 min (55 exposición · 25 ejercicios · 10 cierre) |
-| **Páginas del libro** | 4–27 (cuerpo) · 28–34 (ejercicios y clave) |
+| **Páginas del libro** | 34–57 (cuerpo) · 58–64 (ejercicios y clave) |
 | **Diapositivas** | 1–18, en `05-diapositivas.md` |
 | **Ejercicios** | 14, en `03-ejercicios.md` |
 | **Módulo del temario** | 2 — Salud del suelo y biocontrol de enfermedades y plagas |
@@ -35,32 +35,32 @@ duracion_min: 90
 ### Revisar con 48 horas de antelación
 
 1. **Barrer los marcadores `FALTA`.** Son siete y están en `02-libro.md`
-   (páginas 6, 9, 14, 16, 18 y 19 —dos en la 19—) y repetidos en las notas de las
+   (páginas 36, 39, 44, 46, 48 y 49 —dos en la 49—) y repetidos en las notas de las
    diapositivas 3, 6, 10, 11, 12 y 13. Cuatro son las figuras que el
    documento original citaba y no traía; uno es la vida útil del cuarto
    nivel tecnológico; el último, y el más grave para el productor, es la
    dirección de la plataforma de consulta de registros, que en el original
    quedó como «XXXXXXXXXXXXX». Decidir de antemano la respuesta: «la base
-   del Servicio Fitosanitario del Estado que está en la página 19 sí
+   del Servicio Fitosanitario del Estado que está en la página 49 sí
    funciona; la otra plataforma la confirmamos con el docente».
 2. **Pedir al grupo que traiga un análisis de suelo.** Mandar el recado con
    dos días de antelación. Sin un análisis en la mano, los tramos de las
-   páginas 8 y 10 se vuelven abstractos y el capítulo pierde la mitad de su
+   páginas 38 y 40 se vuelven abstractos y el módulo pierde la mitad de su
    fuerza. Llevar dos análisis de ejemplo para quien no traiga.
-3. **Leer de corrido las páginas 9, 10 y 25.** Son las tres que deciden si
-   el productor recupera la plata. La página 10 hay que poder dictarla sin
+3. **Leer de corrido las páginas 39, 40 y 55.** Son las tres que deciden si
+   el productor recupera la plata. La página 40 hay que poder dictarla sin
    el libro.
 4. **Repasar la clave de `03-ejercicios.md`** contra las respuestas
    explicadas de la sección 5. Hoy coinciden; si se edita una,
    corregir la otra en la misma sesión.
 5. **Revisar si el Manual de bioinsumos registrados en Costa Rica está
-   impreso** o disponible en pantalla. El tramo de la página 19 se enseña
+   impreso** o disponible en pantalla. El tramo de la página 49 se enseña
    con el manual abierto, no de palabra.
 
 ### Materiales de clase
 
 Sacados de `meta.yaml: materiales_clase`. Conseguirlos físicamente: este
-capítulo se enseña con objetos en la mano.
+módulo se enseña con objetos en la mano.
 
 - [ ] **Un análisis de suelo real** con el porcentaje de materia orgánica
       visible. Es el material de los tramos 12–15 y 19–25 min.
@@ -68,7 +68,7 @@ capítulo se enseña con objetos en la mano.
       distinto nivel tecnológico si se puede: uno artesanal (hongo sobre
       cereal, bacteria en agua) y uno formulado con registro. Son el
       material de las diapositivas 11, 12 y 14 y de la actividad de la
-      página 25.
+      página 55.
 - [ ] **Acceso a internet o capturas** de la base de consultas del Servicio
       Fitosanitario del Estado. Si no hay señal en el salón, llevar las
       capturas impresas: la búsqueda en vivo es el momento más convincente
@@ -78,23 +78,23 @@ capítulo se enseña con objetos en la mano.
 - [ ] **Calculadora o celular** para el ejercicio 14.
 - [ ] Marcador y pizarra o papelógrafo. Se usa en casi todos los tramos.
 
-### Riesgo pedagógico del capítulo
+### Riesgo pedagógico del módulo
 
 **El grupo llega convencido de que los bioinsumos «no funcionan».** Es casi
 seguro que haya participantes que compraron uno, no vieron resultado y
-cerraron el tema. Si el capítulo se dicta como una defensa de los
+cerraron el tema. Si el módulo se dicta como una defensa de los
 bioinsumos, se pierde al grupo en los primeros diez minutos.
 
 Hacer esto: al minuto 1, anotar dos o tres de esos casos en la pizarra, una
 línea cada uno, sin juzgarlos. Dejarlos escritos toda la clase. Volver a
-ellos en el tramo 19–25 min (diapositiva 7, página 10) y preguntar por cada
+ellos en el tramo 19–25 min (diapositiva 7, página 40) y preguntar por cada
 caso cuánta materia orgánica tenía ese lote. Casi siempre la respuesta es
-«no sé». Ahí el capítulo se gana solo: no se le discutió a nadie, se les dio
+«no sé». Ahí el módulo se gana solo: no se le discutió a nadie, se les dio
 una explicación que los deja bien parados.
 
 **El segundo riesgo es el opuesto:** que alguien se entusiasme y quiera
-comprar algo el sábado. Para eso están las páginas 20 a 25 y los criterios
-mínimos de calidad. No dejar la clase sin llegar a la página 25.
+comprar algo el sábado. Para eso están las páginas 50 a 55 y los criterios
+mínimos de calidad. No dejar la clase sin llegar a la página 55.
 
 ---
 
@@ -103,18 +103,18 @@ mínimos de calidad. No dejar la clase sin llegar a la página 25.
 Los tramos suman los 90 minutos de `meta.yaml` y coinciden con los tiempos
 de las notas de `05-diapositivas.md`.
 
-### 0–02 min · Apertura — diapositiva 1 «Salud del suelo y biocontrol» · libro página 4
+### 0–02 min · Apertura — diapositiva 1 «Salud del suelo y biocontrol» · libro página 34
 
 - **Idea única:** la respuesta a «por qué no me funcionó» casi nunca está en
   el envase.
 - **Pizarra:** pregunta a mano alzada —«¿quién compró un bioinsumo que no le
   dio resultado?»—, contar las manos y anotar dos casos en una línea cada
-  uno. Decir: «volvemos a estos en la página 10».
+  uno. Decir: «volvemos a estos en la página 40».
 - **Nombrar al docente del material:** William Rivera.
-- Mandarlos a abrir el libro en la página 4 y leer los objetivos sin
+- Mandarlos a abrir el libro en la página 34 y leer los objetivos sin
   desarrollarlos.
 
-### 02–06 min · El suelo y el Cuadro 2.1 — diapositiva 2 «Al suelo se le miran tres columnas, no una» · libro página 4
+### 02–06 min · El suelo y el Cuadro 2.1 — diapositiva 2 «Al suelo se le miran tres columnas, no una» · libro página 34
 
 - **Idea única:** al suelo se le miran tres columnas —físicas, químicas y
   biológicas— al menos una vez al año.
@@ -125,7 +125,7 @@ de las notas de `05-diapositivas.md`.
 - Dejar sentado que la columna biológica es la que dice si el suelo está en
   condiciones de recibir un bioinsumo.
 
-### 06–10 min · Calidad y salud — diapositiva 3 «Calidad es para qué sirve; salud es cómo está hoy» · libro página 6
+### 06–10 min · Calidad y salud — diapositiva 3 «Calidad es para qué sirve; salud es cómo está hoy» · libro página 36
 
 - **Idea única:** calidad es para qué sirve este suelo; salud es cómo está
   hoy. La calidad no se decreta con una enmienda: se construye cuidando la
@@ -138,16 +138,16 @@ de las notas de `05-diapositivas.md`.
 - **Dato pendiente:** la Figura 2.1 no venía en el material. No describirla
   como si existiera.
 
-### 10–12 min · Las cuatro estrategias — diapositiva 4 «Cuatro formas, y la cuarta es gratis» · libro página 7
+### 10–12 min · Las cuatro estrategias — diapositiva 4 «Cuatro formas, y la cuarta es gratis» · libro página 37
 
 - **Idea única:** tres estrategias son aportar algo y la cuarta es dejar de
   hacer daño.
 - **Pizarra:** las cuatro en lista, numeradas. Marcar la cuarta con un
   círculo: no cuesta un colón de entrada.
-- Avisar que hay un orden entre ellas y que la razón está en la página 10.
+- Avisar que hay un orden entre ellas y que la razón está en la página 40.
   **No adelantarla:** se gana más dejando la intriga dos tramos.
 
-### 12–15 min · Materia orgánica — diapositiva 5 «Por debajo del 3 % el suelo le sale caro» · libro página 8
+### 12–15 min · Materia orgánica — diapositiva 5 «Por debajo del 3 % el suelo le sale caro» · libro página 38
 
 - **Idea única:** en suelo tropical, 3 a 5 % de materia orgánica. Por debajo
   de 3 %, suelo deficiente y fertilización cara.
@@ -159,7 +159,7 @@ de las notas de `05-diapositivas.md`.
   plazo, no en una cosecha. Si piden dosis de compost o bocashi: el material
   no las trae.
 
-### 15–19 min · Carbono insoluble — diapositiva 6 «Cien años para hacerse, una labor para perderlo» · libro página 9
+### 15–19 min · Carbono insoluble — diapositiva 6 «Cien años para hacerse, una labor para perderlo» · libro página 39
 
 - **Idea única:** el carbono insoluble no es comida, es hábitat; tarda 100 a
   200 años en formarse y hoy se puede comprar.
@@ -171,7 +171,7 @@ de las notas de `05-diapositivas.md`.
   dosis de un producto concreto. **Para la dosis, la etiqueta manda.**
 - **Dato pendiente:** la Figura 2.2 no venía en el documento.
 
-### 19–25 min · La página del capítulo — diapositiva 7 «Microorganismos sin carbono: plata botada» · libro página 10
+### 19–25 min · La página del módulo — diapositiva 7 «Microorganismos sin carbono: plata botada» · libro página 40
 
 - **Idea única:** agregar microorganismos solo tiene sentido si al mismo
   tiempo sube la materia orgánica y el carbono insoluble. Si no, es botar la
@@ -189,17 +189,17 @@ de las notas de `05-diapositivas.md`.
 - Cerrar con el orden: primero el carbono, o las dos cosas a la vez. Nunca
   los microorganismos solos. Es la frase que tiene que salir del salón.
 
-### 25–28 min · Las labores — diapositiva 8 «Después de cada golpe, recargue el suelo» · libro página 11
+### 25–28 min · Las labores — diapositiva 8 «Después de cada golpe, recargue el suelo» · libro página 41
 
 - **Idea única:** labranza e insumos destruyen hábitat y comunidades;
   después de cada práctica agresiva hay que recargar el suelo.
-- **Actividad corta (página 11):** cada participante lista las labores de su
+- **Actividad corta (página 41):** cada participante lista las labores de su
   lote en orden y marca las agresivas. Al lado de cada cruz: ¿se recarga
   después o no?
 - **Pregunta de discusión:** «¿cuántos pases de rastra da por siembra, y por
   qué ese número?».
 
-### 28–31 min · Biocontrol — diapositiva 9 «El biocontrol no es nuevo: es milenario» · libro página 12
+### 28–31 min · Biocontrol — diapositiva 9 «El biocontrol no es nuevo: es milenario» · libro página 42
 
 - **Idea única:** el biocontrol es milenario y hoy va dentro del manejo
   integrado de plagas; se clasifica por tipo de organismo o producto.
@@ -211,23 +211,23 @@ de las notas de `05-diapositivas.md`.
 - Dato de contexto: son los insumos agrícolas de mayor crecimiento comercial
   en el mundo. 50 años de uso comercial en el país, 15 de crecimiento.
 
-### 31–34 min · Bioprotección — diapositiva 10 «Bioprotección es la caja grande» · libro página 14
+### 31–34 min · Bioprotección — diapositiva 10 «Bioprotección es la caja grande» · libro página 44
 
 - **Idea única:** bioprotección es el concepto ancho; incluye los
   controladores y además biofertilizantes, extractos, reguladores,
   inductores de resistencia, mejoradores de suelo y coadyuvantes.
 - **Pizarra:** dibujar una caja grande y meter dentro las ocho cosas de la
-  tabla de la página 14.
+  tabla de la página 44.
 - Hacer que el grupo repita en voz alta la pregunta útil del mostrador: «¿qué
   hace exactamente este producto?».
 - **Dato pendiente:** la Figura 2.3 no venía en el documento.
 
-### 34–38 min · Presentaciones y niveles — diapositiva 11 «La forma del envase y la tecnología de adentro» · libro página 15
+### 34–38 min · Presentaciones y niveles — diapositiva 11 «La forma del envase y la tecnología de adentro» · libro página 45
 
 - **Idea única:** el envase dice la forma; lo que importa es la tecnología
   con que se produjo lo que trae adentro.
 - **Material físico:** pasar los envases traídos y que el grupo adivine el
-  nivel tecnológico. Mandarlos también a la página 16, donde están los
+  nivel tecnológico. Mandarlos también a la página 46, donde están los
   cuatro niveles desarrollados.
 - **Pregunta de discusión:** «¿le han vendido alguna vez un hongo en una
   bolsa de arroz? ¿cuánto pagó por kilo?».
@@ -235,7 +235,7 @@ de las notas de `05-diapositivas.md`.
   desempeño en la finca.
 - **Dato pendiente:** la Figura 2.4 no venía en el documento.
 
-### 38–41 min · Vida útil — diapositiva 12 «El nivel decide cuánto le dura en la bodega» · libro página 18
+### 38–41 min · Vida útil — diapositiva 12 «El nivel decide cuánto le dura en la bodega» · libro página 48
 
 - **Idea única:** el nivel tecnológico decide cuánto se puede guardar: 2
   días, de 10 días a 6 meses, año y medio.
@@ -246,7 +246,7 @@ de las notas de `05-diapositivas.md`.
 - **Dato pendiente:** el material no indica vida útil del cuarto nivel. No
   estimarla.
 
-### 41–44 min · Registro — diapositiva 13 «Sin registro no hay a quién reclamarle» · libro página 19
+### 41–44 min · Registro — diapositiva 13 «Sin registro no hay a quién reclamarle» · libro página 49
 
 - **Idea única:** el registro del Servicio Fitosanitario del Estado es la
   primera garantía de calidad, y se puede verificar.
@@ -261,7 +261,7 @@ de las notas de `05-diapositivas.md`.
   manual y la plataforma de consulta de registros y contactos. Dar
   **solamente** la base del SFE que está impresa en el libro.
 
-### 44–46 min · Al comprar — diapositiva 14 «Cinco revisiones antes de pagar» · libro página 20
+### 44–46 min · Al comprar — diapositiva 14 «Cinco revisiones antes de pagar» · libro página 50
 
 - **Idea única:** se compra el ingrediente activo, no el nombre comercial.
 - **Pizarra:** escribir «*Trichoderma asperellum*» y debajo «Biofungi».
@@ -270,18 +270,18 @@ de las notas de `05-diapositivas.md`.
   coadyuvantes y reguladores de dureza del agua. En el tanque, máximo 3 o 4
   productos.
 
-### 46–49 min · Almacenar y preparar — diapositiva 15 «Lo abierto se usa; lo artesanal, de una vez» · libro página 21
+### 46–49 min · Almacenar y preparar — diapositiva 15 «Lo abierto se usa; lo artesanal, de una vez» · libro página 51
 
 - **Idea única:** la bodega es donde más bioinsumo se pierde, sin que nadie
   lo note.
-- Mandarlos también a la página 22, la de preparación de la mezcla: lo
+- Mandarlos también a la página 52, la de preparación de la mezcla: lo
   pegado a granos se aplica antes de 2 semanas, o 4 si se refrigera; algunos
   nematodos entomopatógenos requieren cadena de frío; para inocular raíz, la
   mezcla se prepara 12 horas antes.
 - **Pregunta de discusión:** «¿dónde guarda los insumos en su finca, y le
   pega el sol?».
 
-### 49–52 min · Incompatibilidades — diapositiva 16 «Herbicida, nematicida y fumigante: nunca» · libro página 22
+### 49–52 min · Incompatibilidades — diapositiva 16 «Herbicida, nematicida y fumigante: nunca» · libro página 52
 
 - **Idea única:** una mezcla mal hecha no rinde menos, no rinde nada.
 - **Pizarra:** tres columnas, NUNCA / CON CUIDADO / SIEMPRE SE PUEDE. Que el
@@ -289,7 +289,7 @@ de las notas de `05-diapositivas.md`.
 - Cerrar con la advertencia de salud: que sea biológico no quiere decir que
   sea inofensivo. Traje de protección y alerta a reacciones alérgicas.
 
-### 52–55 min · Aplicación — diapositiva 17 «Al suelo, el doble de agua» · libro página 23
+### 52–55 min · Aplicación — diapositiva 17 «Al suelo, el doble de agua» · libro página 53
 
 - **Idea única:** primero se decide a dónde va la aplicación; al suelo, el
   doble de agua y un penetrante; a la hoja, adherente y nunca un
@@ -298,19 +298,19 @@ de las notas de `05-diapositivas.md`.
   conductividad eléctrica del suelo 1 a 2 dS/m.
 - Cerrar con los envases: triple lavado, recoger y disponer, no quemar.
 
-### 55–80 min · Ejercicios — diapositiva 18 «Lo que se lleva al campo» · libro páginas 25 y 28–34
+### 55–80 min · Ejercicios — diapositiva 18 «Lo que se lleva al campo» · libro páginas 55 y 58–64
 
-- Primero la actividad de la página 25: cada participante revisa un envase y
+- Primero la actividad de la página 55: cada participante revisa un envase y
   cuenta las casillas vacías de la tabla de criterios. Esa cuenta es la
   calidad de la información que le vendieron. Después, buscar el producto en
   la base del SFE.
-- Seguir con los ejercicios del libro, páginas 28 a 34. Trabajo en parejas
+- Seguir con los ejercicios del libro, páginas 58 a 64. Trabajo en parejas
   para los casos 11, 12 y 13.
 - **No proyectar respuestas antes de que el grupo las resuelva.**
 
-### 80–90 min · Cierre — diapositiva 18 «Lo que se lleva al campo» · libro página 27
+### 80–90 min · Cierre — diapositiva 18 «Lo que se lleva al campo» · libro página 57
 
-- Repasar los doce puntos del resumen de la página 27 en voz alta y rápido.
+- Repasar los doce puntos del resumen de la página 57 en voz alta y rápido.
 - Recordar la afirmación del material: un insumo de la segunda o la tercera
   tipología puede ser tan efectivo como un insumo químico —si tiene con qué
   respaldarlo.
@@ -325,18 +325,18 @@ de las notas de `05-diapositivas.md`.
 
 | Error | Cómo se ve en campo | Cómo corregirlo en clase |
 |---|---|---|
-| Comprar el bioinsumo antes de subir el carbono del suelo | Aplica un buen producto en un lote con menos de 3 % de materia orgánica y no ve respuesta; concluye que «no sirve» | Diapositiva 7, página 10. Pedirle el porcentaje de materia orgánica de ese lote; casi nunca lo sabe. Dejar la frase: primero el carbono |
-| Creer que un análisis químico es «el análisis de suelo» | Pide pH y elementos, nunca hongos ni bacterias; no tiene idea de la condición biológica del lote | Cuadro 2.1, página 4. Que señale en su propio análisis qué columna falta |
-| Confundir calidad con salud | Dice «mi suelo es bueno» sin decir para qué cultivo; o cree que una enmienda lo vuelve apto para cualquier cosa | Página 6. Ejemplo del suelo bueno para hortalizas y malo para arroz |
-| Labrar de más y quemar residuos | Tres pases de rastra por siembra y quema de rastrojo; el suelo baja de materia orgánica año con año | Página 11 y la actividad de las labores. Mostrar que esa estrategia es gratis y rinde |
-| No recargar después de una práctica agresiva | Aplica herbicida, nematicida, urea o fumigante y sigue como si nada | Página 11. Regla: después de cada golpe, recargar con microorganismos |
-| Guardar producto artesanal como si fuera químico | Compra hongo en arroz el viernes, lo aplica el lunes y no pasa nada | Página 18. El dato de −50 % de viabilidad cada 24 horas, dicho en voz alta |
-| Comprar por nombre comercial | Pide «el mismo de la bolsa azul»; no sabe qué organismo trae | Página 20. Escribir el nombre científico y el comercial en la pizarra |
-| Comprar sin número de registro | Producto de bolsa sin etiqueta, recomendado de boca en boca; no hay a quién reclamar | Página 19 y página 25. Buscar en vivo en la base del SFE |
-| Mezclar el biológico con lo que tenga a mano | Echa el biológico junto al fungicida, al herbicida o a la urea «para ahorrar una pasada» | Página 22. La tabla de incompatibilidades y la regla de 3 o 4 productos |
-| Aplicar al suelo con el agua de una foliar | Aplica al suelo con la cantidad normal de agua y sin penetrante; el organismo no llega a la raíz | Página 23. Doble de agua y penetrante |
-| Confiar en que «biológico es inofensivo» | Aplica sin traje de protección | Página 22. Reacciones alérgicas y efectos adversos en personas y animales |
-| Guardar restos en envases ya abiertos | Media bolsa abierta en la bodega de un ciclo para otro | Páginas 21 y 22. Lo abierto se usa; la rotura del envase afecta la calidad |
+| Comprar el bioinsumo antes de subir el carbono del suelo | Aplica un buen producto en un lote con menos de 3 % de materia orgánica y no ve respuesta; concluye que «no sirve» | Diapositiva 7, página 40. Pedirle el porcentaje de materia orgánica de ese lote; casi nunca lo sabe. Dejar la frase: primero el carbono |
+| Creer que un análisis químico es «el análisis de suelo» | Pide pH y elementos, nunca hongos ni bacterias; no tiene idea de la condición biológica del lote | Cuadro 2.1, página 34. Que señale en su propio análisis qué columna falta |
+| Confundir calidad con salud | Dice «mi suelo es bueno» sin decir para qué cultivo; o cree que una enmienda lo vuelve apto para cualquier cosa | Página 36. Ejemplo del suelo bueno para hortalizas y malo para arroz |
+| Labrar de más y quemar residuos | Tres pases de rastra por siembra y quema de rastrojo; el suelo baja de materia orgánica año con año | Página 41 y la actividad de las labores. Mostrar que esa estrategia es gratis y rinde |
+| No recargar después de una práctica agresiva | Aplica herbicida, nematicida, urea o fumigante y sigue como si nada | Página 41. Regla: después de cada golpe, recargar con microorganismos |
+| Guardar producto artesanal como si fuera químico | Compra hongo en arroz el viernes, lo aplica el lunes y no pasa nada | Página 48. El dato de −50 % de viabilidad cada 24 horas, dicho en voz alta |
+| Comprar por nombre comercial | Pide «el mismo de la bolsa azul»; no sabe qué organismo trae | Página 50. Escribir el nombre científico y el comercial en la pizarra |
+| Comprar sin número de registro | Producto de bolsa sin etiqueta, recomendado de boca en boca; no hay a quién reclamar | Página 49 y página 55. Buscar en vivo en la base del SFE |
+| Mezclar el biológico con lo que tenga a mano | Echa el biológico junto al fungicida, al herbicida o a la urea «para ahorrar una pasada» | Página 52. La tabla de incompatibilidades y la regla de 3 o 4 productos |
+| Aplicar al suelo con el agua de una foliar | Aplica al suelo con la cantidad normal de agua y sin penetrante; el organismo no llega a la raíz | Página 53. Doble de agua y penetrante |
+| Confiar en que «biológico es inofensivo» | Aplica sin traje de protección | Página 52. Reacciones alérgicas y efectos adversos en personas y animales |
+| Guardar restos en envases ya abiertos | Media bolsa abierta en la bodega de un ciclo para otro | Páginas 51 y 52. Lo abierto se usa; la rotura del envase afecta la calidad |
 
 ---
 
@@ -360,7 +360,7 @@ de las notas de `05-diapositivas.md`.
    producto? ¿Qué le contestó?
 9. ¿Qué haría si descubre que el producto que usa no aparece en la base del
    Servicio Fitosanitario del Estado?
-10. Si tuviera que elegir una sola de las cuatro estrategias de la página 7
+10. Si tuviera que elegir una sola de las cuatro estrategias de la página 37
     para empezar este ciclo, ¿cuál elige y por qué?
 
 ---
@@ -370,7 +370,7 @@ de las notas de `05-diapositivas.md`.
 Las respuestas coinciden con la clave de `03-ejercicios.md`. Si se edita
 una, corregir la otra en la misma sesión.
 
-### 1. Calidad y salud del suelo — página 6
+### 1. Calidad y salud del suelo — página 36
 
 **Respuesta: b).** La calidad dice qué tan bueno es el suelo para el cultivo
 que se quiere sembrar; la salud dice cómo están hoy sus propiedades
@@ -386,7 +386,7 @@ dinámicas.
 **Dónde se tranca el grupo:** en que la calidad sea relativa al cultivo.
 Repetir el ejemplo del suelo bueno para hortalizas y malo para arroz.
 
-### 2. Materia orgánica en suelo tropical — página 8
+### 2. Materia orgánica en suelo tropical — página 38
 
 **Respuesta: b).** Entre 3 y 5 %. Por debajo de 3 % el suelo es deficiente y
 de baja calidad agrícola.
@@ -398,7 +398,7 @@ de baja calidad agrícola.
 - **d)** es el error de creer que todo depende del cultivo; acá el rango es
   del suelo tropical.
 
-### 3. El error que anula todo lo demás — página 10
+### 3. El error que anula todo lo demás — página 40
 
 **Respuesta: c).** Se está mejorando a la vez la incorporación de materia
 orgánica y de carbono insoluble. Es la advertencia expresa del material.
@@ -414,7 +414,7 @@ orgánica y de carbono insoluble. Es la advertencia expresa del material.
 funcionar por culpa del suelo. Es el momento de volver a los casos de la
 pizarra.
 
-### 4. Vida útil del producto artesanal — página 18
+### 4. Vida útil del producto artesanal — página 48
 
 **Respuesta: a).** Dos días: son de uso inmediato y pierden más del 50 % de
 viabilidad cada 24 horas.
@@ -425,7 +425,7 @@ viabilidad cada 24 horas.
 - **d)** es el año y medio del tercer nivel: el error de tratar todos los
   bioinsumos como si fueran iguales.
 
-### 5. Aplicación al suelo — página 23
+### 5. Aplicación al suelo — página 53
 
 **Respuesta: b).** El doble de la cantidad normal de agua, más una sustancia
 penetrante.
@@ -437,7 +437,7 @@ penetrante.
 - **d)** confunde la aplicación al voleo de la enmienda de carbono con la de
   un producto vivo.
 
-### 6. Suelo y cuidados — páginas 4, 7, 9 y 11
+### 6. Suelo y cuidados — páginas 34, 37, 39 y 41
 
 - **a) Verdadero.** El material recomienda revisar las propiedades al menos
   una vez al año.
@@ -452,7 +452,7 @@ penetrante.
 repone con una temporada de rastrojo. Separar bien las dos cosas: la materia
 orgánica se repone a mediano plazo, el carbono insoluble no.
 
-### 7. Bioinsumos: compra, mezcla y calidad — páginas 20, 22, 23 y 25
+### 7. Bioinsumos: compra, mezcla y calidad — páginas 50, 52, 53 y 55
 
 - **a) Falso.** Lo que importa es el ingrediente activo con su nombre
   científico; el nombre comercial no dice qué trae adentro.
@@ -463,7 +463,7 @@ orgánica se repone a mediano plazo, el carbono insoluble no.
   alérgicas en personas y animales.
 - **e) Verdadero.** pH de la mezcla final entre 4,5 y 7,5.
 
-### 8. Los cuatro niveles tecnológicos — páginas 16 y 18
+### 8. Los cuatro niveles tecnológicos — páginas 46 y 48
 
 **Respuesta, de arriba abajo: (3) (4) (1) (2).**
 
@@ -478,7 +478,7 @@ orgánica se repone a mediano plazo, el carbono insoluble no.
 aplicó **una** variante tecnológica y el 3 varios procesos más aditivos de
 formulación.
 
-### 9. Criterios de calidad: qué significa cada uno — página 25
+### 9. Criterios de calidad: qué significa cada uno — página 55
 
 **Respuesta, de arriba abajo: (4) (1) (2) (3).**
 
@@ -491,14 +491,14 @@ formulación.
 así: la concentración es cuántos dice que hay; la viabilidad es cuántos de
 esos están vivos.
 
-### 10. A dónde va la aplicación — página 23
+### 10. A dónde va la aplicación — página 53
 
 **Respuesta, de arriba abajo: (2) (3) (1).** A la parte foliar se dirige
 cuando se quiere combatir enfermedades; a flores y frutos, cuando se trabaja
 sobre estructuras aéreas; a la base de la planta, cuando se buscan efectos
 en las raíces y en las partículas del suelo.
 
-### 11. El lote que no responde — páginas 8, 10 y 11
+### 11. El lote que no responde — páginas 38, 40 y 41
 
 1. **No está en el rango.** 2,1 % queda por debajo del 3 a 5 % que
    corresponde a suelo tropical: indica suelo deficiente y de baja calidad
@@ -517,9 +517,9 @@ en las raíces y en las partículas del suelo.
    cada práctica agresiva.
 
 **Cómo corregirlo en clase:** pedir que la respuesta 4 se escriba en orden,
-numerada. El orden es la mitad del aprendizaje de este capítulo.
+numerada. El orden es la mitad del aprendizaje de este módulo.
 
-### 12. La compra en la agroveterinaria — páginas 20, 21 y 25
+### 12. La compra en la agroveterinaria — páginas 50, 51 y 55
 
 **Cuatro errores y su corrección:**
 
@@ -541,7 +541,7 @@ numerada. El orden es la mitad del aprendizaje de este capítulo.
 por ahorro de jornales. Reconocer el ahorro y poner el otro número al lado:
 el producto que se pierde en el tanque se pagó igual.
 
-### 13. Dos conceptos, un mostrador — páginas 12 y 14
+### 13. Dos conceptos, un mostrador — páginas 42 y 44
 
 1. **El vecino tiene razón a medias.** La bioprotección no es lo mismo que
    el control biológico clásico: es un concepto más amplio que lo incluye y
@@ -555,7 +555,7 @@ el producto que se pierde en el tanque se pagó igual.
 3. **La pregunta:** «¿qué hace exactamente este producto?», en lugar de
    «¿tiene un biológico?».
 
-### 14. La enmienda de carbono insoluble — página 9
+### 14. La enmienda de carbono insoluble — página 39
 
 1. 7 500 ÷ 10 000 = **0,75 ha**.
 2. 0,75 × 25 = **18,75 kg** (dosis baja).
@@ -588,12 +588,12 @@ Orden de recorte, de lo primero que se saca a lo último:
 
 **No se recorta nunca:**
 
-- El tramo 19–25 min, diapositiva 7, página 10: echar microorganismos sin
-  carbono es botar la plata. Es el capítulo.
-- El dato de materia orgánica 3 a 5 % (página 8) y el de carbono insoluble
-  100 a 200 años / 25 a 50 kg/ha (página 9).
-- La tabla de incompatibilidades (página 22) y los criterios mínimos de
-  calidad (página 25).
+- El tramo 19–25 min, diapositiva 7, página 40: echar microorganismos sin
+  carbono es botar la plata. Es el módulo.
+- El dato de materia orgánica 3 a 5 % (página 38) y el de carbono insoluble
+  100 a 200 años / 25 a 50 kg/ha (página 39).
+- La tabla de incompatibilidades (página 52) y los criterios mínimos de
+  calidad (página 55).
 - La frase de cierre: para dosis y vencimiento, la etiqueta manda.
 
 ---
@@ -602,40 +602,40 @@ Orden de recorte, de lo primero que se saca a lo último:
 
 - [ ] **Figura 2.1 «Concepto de salud del suelo»** — pedírsela a William
       Rivera. El texto del documento original la referencia pero el archivo
-      entregado no traía ninguna imagen incrustada. Libro, página 6.
+      entregado no traía ninguna imagen incrustada. Libro, página 36.
 - [ ] **Figura 2.2 «Técnicas de protección del carbono del suelo»** — misma
-      situación. Libro, página 9.
+      situación. Libro, página 39.
 - [ ] **Figura 2.3 «El concepto de Bioprotección»** — misma situación.
-      Libro, página 14.
+      Libro, página 44.
 - [ ] **Figura 2.4 «Tipologías de los bioinsumos biológicos usados en
-      América Latina»** — misma situación. Libro, página 18.
+      América Latina»** — misma situación. Libro, página 48.
 - [ ] **Dirección de la plataforma de consulta de registros y contactos del
       registrante** — en el documento original quedó literalmente como
       «XXXXXXXXXXXXX». Es el pendiente más urgente: el productor necesita
       ese dato para verificar un producto antes de comprarlo. Libro, página
-      19.
+      49.
 - [ ] **Dirección de la plataforma digital de libre acceso del Manual de
       bioinsumos registrados en Costa Rica** — quedó en blanco en el
-      original. Libro, página 19.
+      original. Libro, página 49.
 - [ ] **Vida útil del cuarto nivel tecnológico** — el material describe las
       micropartículas poliméricas y el RNAi protegido, pero no indica cuánto
-      se pueden almacenar. Libro, página 18.
+      se pueden almacenar. Libro, página 48.
 - [ ] **Las 18 referencias bibliográficas perdidas.** El documento entregado
       trae 18 citas que quedaron como paréntesis vacíos «()» y una sección
       «Bibliografía» en blanco: las referencias se perdieron al exportar el
       archivo. El libro se redactó sin las citas, sin inventar autores ni
       fuentes. Pedir a William Rivera el documento con la bibliografía para
-      poder atribuir las afirmaciones —en particular las de las páginas 6, 7,
-      8, 9, 10, 11, 12, 14, 16 y 25— antes de publicar el capítulo.
+      poder atribuir las afirmaciones —en particular las de las páginas 36, 37,
+      38, 39, 40, 41, 42, 44, 46 y 55— antes de publicar el módulo.
 - [ ] **Puntos del temario del módulo 2 que el material no cubre o cubre a
       medias**, para pedírselos al docente:
       - **Usos recomendados según la preparación del suelo y la etapa del
         cultivo.** El material da recomendaciones generales de aplicación
-        (página 23: a dónde se dirige, doble de agua al suelo, adherente a la
+        (página 53: a dónde se dirige, doble de agua al suelo, adherente a la
         hoja) pero **no** un calendario por etapa del cultivo —siembra,
         trasplante, desarrollo, floración, cosecha— ni recomendaciones
         diferenciadas según la preparación del suelo.
-      - **Biocontrol de enfermedades y plagas concretas.** El capítulo
+      - **Biocontrol de enfermedades y plagas concretas.** El módulo
         desarrolla el concepto, la clasificación y el mercado, pero no
         presenta ningún caso de control de una enfermedad o una plaga
         específica, ni qué organismo se usa contra qué problema.
@@ -644,7 +644,7 @@ Orden de recorte, de lo primero que se saca a lo último:
       - **Cómo interpretar los valores del Cuadro 2.1**: el cuadro lista las
         propiedades a analizar, pero no los rangos adecuados de cada una,
         salvo materia orgánica (3–5 %) y conductividad eléctrica (1–2 dS/m).
-- [ ] **Confirmar la duración real del capítulo en la programación del
+- [ ] **Confirmar la duración real del módulo en la programación del
       curso.** `meta.yaml` declara 90 min como valor orientativo.
 - [ ] **Comprobar si el build ya emite la edición docente apaisada** con la
       franja lateral descrita en `plantillas/docente/README.md` antes de

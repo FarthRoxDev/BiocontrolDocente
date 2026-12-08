@@ -21,10 +21,10 @@ libro que el productor tiene abierto; no lo repite ni lo sustituye.
 
 1. **Construir el libro primero y leer su paginación real.**
    ```bash
-   python3 build/scripts/construir_libro.py --capitulo capNN
-   python3 -c "import json;print(json.load(open('salidas/libro/capNN-paginas.json'))['secciones'])"
+   python3 build/scripts/construir_libro_completo.py
+   python3 -c "import json;print(json.load(open('salidas/libro-completo/mapas/capNN-paginas.json'))['secciones'])"
    ```
-   `salidas/libro/capNN-paginas.json` es **la autoridad**: lleva la página
+   `salidas/libro-completo/mapas/capNN-paginas.json` es **la autoridad**: lleva la página
    **global** del libro de cada sección, medida sobre el PDF. Las marcas
    `<!-- pagina: N -->` de `02-libro.md` son orientación; si discrepan, gana
    el JSON. El capítulo **no** empieza en la página 1: hay portada,
@@ -82,7 +82,7 @@ libro que el productor tiene abierto; no lo repite ni lo sustituye.
 
 - [ ] 14–18 diapositivas, numeración `slide:` consecutiva desde 1.
 - [ ] Todo `pagina:` coincide con la página de su sección en
-      `salidas/libro/capNN-paginas.json`.
+      `salidas/libro-completo/mapas/capNN-paginas.json`.
 - [ ] Toda diapositiva con `seccion:`, salvo la portada.
 - [ ] `construir_presentacion.py` sin avisos (ni de palabras ni de layout).
 - [ ] Cada página del libro aparece en al menos una diapositiva.
@@ -93,7 +93,19 @@ libro que el productor tiene abierto; no lo repite ni lo sustituye.
 
 ## Build
 
+Las páginas de referencia son las del **libro completo**, que es el que se
+reparte en clase. Diapositivas, guion docente y ejercicios citan sus páginas,
+y los verificadores leen su mapa (`salidas/libro-completo/mapas/capNN-paginas.json`).
+Construir solo el libro del módulo no alcanza: sus páginas son otras.
+
 ```bash
+python3 build/scripts/construir_libro_completo.py                 # mide la paginación del libro completo
+python3 build/scripts/realinear_paginas.py --capitulo capNN       # ajusta las referencias a esas páginas
+python3 build/scripts/construir_libro_completo.py                 # reimprime con los números buenos
 python3 build/scripts/construir_presentacion.py --capitulo capNN
-python3 build/scripts/verificar_sync.py --capitulo capNN
+python3 build/scripts/verificar_sync.py --capitulo capNN          # tiene que dar código 0
 ```
+
+Para entregar: `construir_libro.py` por módulo (solo da la portada de cada
+folleto), las dos ediciones del libro completo, `extraer_folletos.py` y
+`empaquetar.py --todos`. La secuencia entera está en `CLAUDE.md`.

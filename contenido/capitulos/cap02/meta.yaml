@@ -33,9 +33,9 @@ duracion_detalle:
 
 # --- Paginación --------------------------------------------------------
 # Numeración GLOBAL del libro, medida sobre salidas/libro/cap02-paginas.json.
-# Cuerpo del capítulo: páginas 4–22. Ejercicios: 23–28. Clave: 29.
+# Cuerpo del capítulo: páginas 8–26. Ejercicios: 23–28. Clave: 29.
 # Si el texto cambia de largo, reconstruir y correr realinear_paginas.py.
-pagina_inicio: 4
+pagina_inicio: 8
 paginas_total: 19
 
 # --- Objetivos de aprendizaje -----------------------------------------

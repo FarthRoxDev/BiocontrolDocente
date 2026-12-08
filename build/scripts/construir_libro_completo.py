@@ -69,9 +69,10 @@ def preparar_capitulo(cap: str, es_docente: bool) -> dict:
             _, cuerpo_doc = cl.partir_frontmatter(doc_md.read_text(encoding="utf-8"))
             cuerpo_doc = re.sub(r"(?m)^#\s+.*$", "", cuerpo_doc, count=1)
             html_doc = cl.render_nodos(cl.parsear_bloques(cuerpo_doc), doc_md.parent, {})
-            guia_html = ('<section class="bc-docente bc-libro">'
-                         '<p class="bc-docente__rotulo">Solo para el docente</p>'
-                         '<h1>Guía de clase y respuestas explicadas</h1>'
+            guia_html = ('<section class="bc-docente bc-libro" id="guia-' + cap + '">'
+                         '<p class="bc-docente__rotulo">Guía de clase · Módulo '
+                         + str(meta.get("modulo", n)) + '</p>'
+                         '<h1>' + str(meta.get("titulo", cap)) + '</h1>'
                          + html_doc + '</section>')
 
     # quitar el h1 propio: el titulo lo compone la apertura
@@ -175,36 +176,81 @@ def main(argv=None) -> int:
     archivo_pdf = salida / f"libro-{sufijo}.pdf"
     titulo_corrido = libro["titulo"] + (" · Edición docente" if es_docente else "")
 
-    # Dos pasadas: la primera mide en que pagina cae cada seccion, la
-    # segunda imprime esos folios en el indice general.
-    for pasada in (1, 2):
-        medicion = cl.exportar(archivo_html, archivo_pdf, tokens, titulo_corrido,
-                               libro["titulo"], ancho_mm * cl.MM_A_PX, alto_mm * cl.MM_A_PX)
-        if pasada == 2:
-            break
-        # El indice general repite todos los titulos, asi que la busqueda
-        # arranca despues de el; si no, cada modulo caeria en la pagina
-        # del indice.
-        # Se buscan los modulos Y sus secciones, en el orden en que
-        # aparecen, para que el indice general lleve folio en cada linea
-        # y no solo en la cabecera de cada modulo.
+    def medir(pdf):
+        """Pagina real de cada modulo, de cada una de sus secciones (todos
+        los niveles) y de sus ejercicios y su clave, leida del PDF ya
+        paginado. El indice general repite los titulos, asi que la busqueda
+        arranca despues de el y avanza en orden: los titulos repetidos en
+        todos los modulos ("Clave de respuestas") se resuelven uno por uno."""
         buscados = []
         for c in capitulos:
             buscados.append((f'cap-{c["id"]}', c["titulo"]))
             for it in c["indice"]:
-                if it["nivel"] == 2:
-                    buscados.append((f'sec-{c["id"]}-{it["slug"]}', it["titulo"]))
-        paginas = cl.paginas_por_texto(archivo_pdf, buscados,
-                                       desde_marca="Indice general", ordenado=True)
+                buscados.append((f'sec-{c["id"]}-{it["slug"]}', it["titulo"]))
+            if c["ejercicios"]:
+                buscados.append((f'ej-{c["id"]}', f'Ejercicios del módulo {c["modulo"]}'))
+            if c["clave"]:
+                buscados.append((f'clave-{c["id"]}', "Clave de respuestas"))
+        return cl.paginas_por_texto(pdf, buscados, desde_marca="Indice general",
+                                    ordenado=True)
+
+    # Dos pasadas: la primera mide en que pagina cae cada seccion, la
+    # segunda imprime esos folios en el indice general.
+    for pasada in (1, 2):
+        cl.exportar(archivo_html, archivo_pdf, tokens, titulo_corrido,
+                    libro["titulo"], ancho_mm * cl.MM_A_PX, alto_mm * cl.MM_A_PX)
+        if pasada == 2:
+            break
+        paginas = medir(archivo_pdf)
         for c in capitulos:
             c["pagina"] = paginas.get(f'cap-{c["id"]}')
             for it in c["indice"]:
-                if it["nivel"] == 2:
-                    it["pagina"] = paginas.get(f'sec-{c["id"]}-{it["slug"]}')
+                it["pagina"] = paginas.get(f'sec-{c["id"]}-{it["slug"]}')
         archivo_html.write_text(render(), encoding="utf-8")
 
     total = cl.paginas_del_pdf(archivo_pdf)
     print(f"PDF   → {archivo_pdf} ({total} páginas)")
+
+    # --- Mapa de paginas GLOBAL, por modulo ---------------------------
+    # Es la referencia de todo el proyecto: diapositivas, guion docente y
+    # ejercicios citan estas paginas, porque en clase se reparte el libro
+    # completo. Lo leen realinear_paginas.py y verificar_sync.py. Sale solo
+    # de la edicion del productor, que es la que tienen los productores; la
+    # docente pagina igual hasta el apendice.
+    if not es_docente:
+        final = medir(archivo_pdf)
+        dir_mapas = salida / "mapas"
+        dir_mapas.mkdir(parents=True, exist_ok=True)
+        aperturas = [final.get(f'cap-{c["id"]}') for c in capitulos]
+        for k, c in enumerate(capitulos):
+            inicio = aperturas[k]
+            sig = next((a for a in aperturas[k + 1:] if a), None)
+            fin_mod = (sig - 1) if sig else total
+            mapa = {
+                "capitulo": c["id"],
+                "modulo": c["modulo"],
+                "titulo": c["titulo"],
+                "referencia": "libro completo",
+                "total_paginas": total,
+                "rango": [inicio, fin_mod],
+                "paginas": {
+                    "apertura": inicio,
+                    "ejercicios": final.get(f'ej-{c["id"]}'),
+                    "clave": final.get(f'clave-{c["id"]}'),
+                },
+                "secciones": [
+                    {"nivel": it["nivel"], "numero": it["numero"], "titulo": it["titulo"],
+                     "slug": it["slug"], "pagina": final.get(f'sec-{c["id"]}-{it["slug"]}')}
+                    for it in c["indice"]
+                ],
+            }
+            faltan = [x["titulo"] for x in mapa["secciones"] if not x["pagina"]]
+            if faltan:
+                print(f"  aviso: {c['id']}: no se encontro la pagina de {len(faltan)} "
+                      f"seccion(es): {faltan[:3]}", file=sys.stderr)
+            (dir_mapas / f'{c["id"]}-paginas.json').write_text(
+                json.dumps(mapa, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"MAPAS → {dir_mapas} (paginacion global de los {len(capitulos)} modulos)")
     return 0
 
 

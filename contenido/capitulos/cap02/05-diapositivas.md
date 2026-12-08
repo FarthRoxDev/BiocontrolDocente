@@ -1,15 +1,15 @@
 <!-- ============================================================
-     Capítulo 2 — Presentación (18 diapositivas)
+     Módulo 2 — Presentación (18 diapositivas)
      Redactada desde 02-libro.md, que sale del material real del docente
      (material-siembra-elite.pptx, transcrito en 01-fuente.md).
      Contenido real: no es muestra.
 
      Cada diapositiva declara `pagina:` = página GLOBAL del libro que el
      productor tiene abierta, y `seccion:` = slug de la sección en
-     salidas/libro/cap02-paginas.json. El cuerpo del capítulo ocupa las
-     páginas 4–22 del libro.
+     salidas/libro/cap02-paginas.json. El cuerpo del módulo ocupa las
+     páginas 8–26 del libro.
 
-     La diapositiva 9 es el centro del capítulo: la revisión de recepción.
+     La diapositiva 9 es el centro del módulo: la revisión de recepción.
      Si el tiempo se acorta, se recorta en otra parte, no ahí.
 
      Datos pendientes que arrastra este mazo y que NO se improvisan:
@@ -22,7 +22,7 @@
 
 ---
 slide: 1
-pagina: 4
+pagina: 8
 titulo: "Material de siembra élite y semilla artificial"
 subtitulo: "Módulo 1 — Biotecnología agrícola aplicada"
 meta: "MSc. Luis Barboza Fallas · Tecnológico de Costa Rica"
@@ -35,28 +35,28 @@ alguna vez un lote y nunca supo si fue la semilla o fue el manejo?». Contar
 las manos y anotar dos casos en la pizarra, una línea cada uno. Decir:
 «volvemos a estos cuando lleguemos a la recepción».
 
-Mandarlos a abrir el libro en la **página 4** y leer los objetivos sin
+Mandarlos a abrir el libro en la **página 8** y leer los objetivos sin
 desarrollarlos. Anunciar de entrada que la página que no se pueden saltar
 es la **11**.
 :::
 
 ---
 slide: 2
-pagina: 4
+pagina: 8
 seccion: el-material-de-siembra-cambia-el-punto-de-partida
 titulo: "Cambia el punto de partida, no el manejo"
 layout: dato
 dato: "No es magia"
 cita: "La mejor semilla no corrige drenaje, riego, nutrición ni sanidad mal manejados. Solo cambia dónde arranca usted."
-fuente: "Libro, página 4"
+fuente: "Libro, página 8"
 ---
 
 :::notas
-**04–09 min.** Es la frase que sostiene todo el capítulo y conviene decirla
+**04–09 min.** Es la frase que sostiene todo el módulo y conviene decirla
 antes de hablar bien del material élite, no después.
 
 Escribir en la pizarra dos columnas: LO QUE SÍ / LO QUE NO. En la primera,
-los cuatro beneficios de la tabla de la **página 4**: material conocido,
+los cuatro beneficios de la tabla de la **página 8**: material conocido,
 mejor arranque, menos reposición, cosecha más uniforme. En la segunda,
 drenaje, riego, nutrición y sanidad.
 
@@ -66,7 +66,7 @@ Probablemente el problema estaba en la segunda columna.
 
 ---
 slide: 3
-pagina: 5
+pagina: 9
 seccion: los-cuatro-filtros-antes-de-aceptar-un-lote
 titulo: "Los cuatro filtros antes de sembrar"
 layout: imagen
@@ -78,7 +78,7 @@ pie: "Si uno falla: separar, consultar o probar en pequeño."
 **09–14 min.** Proyectar y dejar que lo lean solos diez segundos antes de
 hablar. Luego la frase: **no basta con que se vea verde**.
 
-Hacer el ejercicio de las **páginas 5–6** con material físico si lo hay: una
+Hacer el ejercicio de las **páginas 9–10** con material físico si lo hay: una
 bandeja, una bolsa de semilla o un atado de estacas. Que el grupo aplique
 los cuatro filtros en voz alta.
 
@@ -88,7 +88,7 @@ viene, cómo se produjo y qué debo hacer al recibirlo?».
 
 ---
 slide: 4
-pagina: 7
+pagina: 11
 seccion: no-todo-material-de-siembra-se-maneja-igual
 titulo: "«Semilla» no es una sola cosa"
 layout: tabla
@@ -110,12 +110,12 @@ cultivo principal. Anotar en la pizarra cuántos van en cada columna.
 El punto fuerte de esta diapositiva es el material vegetativo: con un
 hijuelo, una estaca o un tubérculo **se mueve tejido vivo, y con él se
 puede mover una enfermedad**, sin que se note por fuera. Libro, **página
-7**, bloque de precaución.
+11**, bloque de precaución.
 :::
 
 ---
 slide: 5
-pagina: 8
+pagina: 12
 seccion: la-ruta-del-material-elite-debe-poder-rastrearse
 titulo: "Si se pierde la etiqueta, se pierde el valor"
 layout: tabla
@@ -138,12 +138,12 @@ eslabón: así se ve que lo anterior deja de servir.
 Decirlo sin rodeos: la trazabilidad no es papeleo. Es lo que permite saber
 **dónde se originó la diferencia y cuál lote hay que seguir**. Sin lote y
 sin fecha la respuesta es «no sé», y el problema se repite el año que
-viene. Libro, **página 8**.
+viene. Libro, **página 12**.
 :::
 
 ---
 slide: 6
-pagina: 9
+pagina: 13
 seccion: cultivo-in-vitro-una-herramienta-no-una-garantia
 titulo: "«In vitro» dice cómo se hizo, no cómo rinde"
 layout: columnas
@@ -167,13 +167,13 @@ La pregunta que deben llevarse al proveedor no es «¿es in vitro?» sino
 **«¿qué protocolo de aclimatación acompaña esta entrega?»**. Dejarla
 escrita en la pizarra.
 
-Advertencia práctica de la **página 9**: comprar in vitro sin tener vivero,
+Advertencia práctica de la **página 13**: comprar in vitro sin tener vivero,
 sombra y agua listos es la forma más cara de perder plantas.
 :::
 
 ---
 slide: 7
-pagina: 10
+pagina: 14
 seccion: aclimatacion-del-frasco-al-campo-poco-a-poco
 titulo: "Del frasco al campo, poco a poco"
 layout: vinetas
@@ -192,20 +192,20 @@ dentro del frasco la planta vivía protegida y al salir tiene que ajustar su
 manejo del agua.
 
 **Dato pendiente:** el material no da duración de cada paso, ni porcentaje
-de sombra, ni rango de humedad. Está marcado en el libro, **página 10**. Si
+de sombra, ni rango de humedad. Está marcado en el libro, **página 14**. Si
 preguntan por cifras, decir que está pendiente de confirmar con el docente.
 **No improvisar.**
 :::
 
 ---
 slide: 8
-pagina: 10
+pagina: 14
 seccion: aclimatacion-del-frasco-al-campo-poco-a-poco
 titulo: "Se aceleró o se saturó"
 layout: dato
 dato: "Dos causas"
 cita: "La mortalidad temprana casi siempre es una de dos: se quitó la protección antes de tiempo, o se regó de más y la raíz se quedó sin aire."
-fuente: "Libro, página 10"
+fuente: "Libro, página 14"
 ---
 
 :::notas
@@ -220,7 +220,7 @@ dos líneas por día bastan para saber después dónde se torció el lote.
 
 ---
 slide: 9
-pagina: 11
+pagina: 15
 seccion: la-recepcion-es-un-control-de-calidad-no-un-tramite
 titulo: "Cinco preguntas al abrir el lote"
 layout: vinetas
@@ -235,14 +235,14 @@ layout: vinetas
 - ¿Hay plantas que separar?
 
 :::notas
-**36–44 min · El centro del capítulo.** Si hay que recortar tiempo, se
+**36–44 min · El centro del módulo.** Si hay que recortar tiempo, se
 recorta en otra parte. Decirlo así al grupo: «si de todo el día se llevan
 una página, es la **11**».
 
 Poner a una persona a hacer la revisión **en voz alta** sobre una bandeja
 real, mientras otra anota. Que el resto corrija.
 
-Contar el caso de la **página 11**: el camión de las dos de la tarde, la
+Contar el caso de la **página 15**: el camión de las dos de la tarde, la
 cuadrilla contratada y la tentación de descargar y sembrar. Quince minutos
 de revisión no atrasan el trasplante; una reclamación sin fotos sí cuesta
 el lote.
@@ -254,13 +254,13 @@ porcentaje.
 
 ---
 slide: 10
-pagina: 11
+pagina: 15
 seccion: la-recepcion-es-un-control-de-calidad-no-un-tramite
 titulo: "Separar no es desechar"
 layout: dato
 dato: "Separar"
 cita: "Separar significa no mezclar hasta aclarar. Una bandeja apartada y fotografiada se puede reclamar; una revuelta con las buenas, no."
-fuente: "Libro, página 11"
+fuente: "Libro, página 15"
 ---
 
 :::notas
@@ -270,7 +270,7 @@ que separar es botar, y por no botar, revuelve.
 Pedir que cada uno diga dónde pondría físicamente las bandejas apartadas en
 su finca: hace falta un lugar con sombra y agua, decidido **antes** de que
 llegue el camión. Eso es «preparar la recepción», hábito 3 de la **página
-20**.
+24**.
 
 Pregunta: «¿quién tiene el celular a mano cuando llega un lote?». La foto
 es la prueba.
@@ -278,7 +278,7 @@ es la prueba.
 
 ---
 slide: 11
-pagina: 13
+pagina: 17
 seccion: primeros-30-dias-la-historia-del-establecimiento
 titulo: "El primer mes se cuenta, no se recuerda"
 layout: vinetas
@@ -293,7 +293,7 @@ layout: vinetas
 
 :::notas
 **48–54 min.** Hacer la cuenta en la pizarra con el ejemplo de la **página
-13**: 480 sembradas, 408 vivas. Que la resuelvan ellos en voz alta.
+17**: 480 sembradas, 408 vivas. Que la resuelvan ellos en voz alta.
 
 Insistir en lo que arruina la comparación: contar un lote al día 25 y otro
 al día 35. Y que la foto ayuda pero **no reemplaza el conteo**.
@@ -304,7 +304,7 @@ es aceptable ni cuándo reclamar. No dar un número.
 
 ---
 slide: 12
-pagina: 14
+pagina: 18
 seccion: semilla-artificial-un-propagulo-encapsulado
 titulo: "No es una semilla pintada"
 layout: vinetas
@@ -320,7 +320,7 @@ layout: vinetas
 :::notas
 **54–58 min.** Definirla con precisión, despacio: embrión somático u otro
 propágulo vivo, encapsulado, que se maneja como semilla. Glosario de la
-**página 14**.
+**página 18**.
 
 La señal de alarma que deben reconocer: si alguien se la ofrece como
 solución universal para cualquier cultivo, esa sola frase basta para pedir
@@ -333,7 +333,7 @@ improvisar ejemplos comerciales.**
 
 ---
 slide: 13
-pagina: 15
+pagina: 19
 seccion: material-preinoculado-microorganismos-vivos-con-un-objetivo
 titulo: "Son organismos vivos: la etiqueta manda"
 layout: tabla
@@ -363,7 +363,7 @@ que se consiguen en el país. El libro remite a la etiqueta y no da cifras.
 
 ---
 slide: 14
-pagina: 16
+pagina: 20
 seccion: compatibilidad-primero-revisar-despues-mezclar
 titulo: "Primero revisar, después mezclar"
 layout: imagen
@@ -375,7 +375,7 @@ pie: "Sin grumos no quiere decir vivo. La prueba del frasco solo ve problemas f�
 **62–67 min.** Proyectar el semáforo y recorrerlo de abajo hacia arriba:
 primero el rojo, que es el que evita el daño.
 
-Las tres preguntas previas, de la **página 16**: ¿la etiqueta autoriza la
+Las tres preguntas previas, de la **página 20**: ¿la etiqueta autoriza la
 mezcla y da el orden?, ¿el agua y el equipo están limpios?, ¿se va a
 aplicar enseguida, sin sol y sin espera?
 
@@ -386,7 +386,7 @@ mezcla.** No reemplaza la etiqueta.
 
 ---
 slide: 15
-pagina: 17
+pagina: 21
 seccion: trasplante-cuidar-las-raices-la-humedad-y-el-tiempo
 titulo: "Meses de cuidado se pierden en minutos"
 layout: vinetas
@@ -408,19 +408,19 @@ El orden importa: el agua primero, las plantas de últimas. Es el error más
 común y el más barato de corregir.
 
 **Dato pendiente:** profundidad de siembra por tipo de material y horas
-máximas fuera de la sombra. Está marcado en la **página 17**. No dar
+máximas fuera de la sombra. Está marcado en la **página 21**. No dar
 cifras.
 :::
 
 ---
 slide: 16
-pagina: 19
+pagina: 23
 seccion: la-decision-economica-no-se-toma-con-el-precio-de-compra
 titulo: "Se decide por margen, no por precio"
 layout: dato
 dato: "Margen bruto"
 cita: "Ingreso por producción comercial − costos directos. Material y transporte, reposición, insumos y mano de obra."
-fuente: "Libro, página 19"
+fuente: "Libro, página 23"
 ---
 
 :::notas
@@ -438,7 +438,7 @@ a contar. No inventarlo.
 
 ---
 slide: 17
-pagina: 20
+pagina: 24
 seccion: ocho-habitos-que-protegen-la-inversion
 titulo: "Escoja dos hábitos y póngales fecha"
 layout: vinetas
@@ -456,7 +456,7 @@ layout: vinetas
 escriba al lado qué va a hacer, quién lo hace y en qué fecha. Un hábito sin
 responsable y sin fecha no se adopta.
 
-Dar tres minutos de silencio para que lo escriban en la **página 20** y
+Dar tres minutos de silencio para que lo escriban en la **página 24** y
 pedir que tres personas lean el suyo en voz alta.
 
 Si queda tiempo, abrir la discusión de los cinco desafíos de esa misma
@@ -465,8 +465,8 @@ página: ¿cuál pesa más en esta zona y qué acción lo reduce?
 
 ---
 slide: 18
-pagina: 22
-seccion: resumen-del-capitulo
+pagina: 26
+seccion: resumen-del-modulo
 titulo: "Lo que se lleva al campo"
 layout: cierre
 ---
@@ -479,7 +479,7 @@ layout: cierre
 - Contar al día 30 y comparar con un testigo
 
 :::notas
-**82–90 min · Cierre.** Repasar el resumen de la **página 22** en voz alta
+**82–90 min · Cierre.** Repasar el resumen de la **página 26** en voz alta
 y rápido.
 
 Volver a los dos casos de la apertura y preguntar qué habrían hecho
@@ -487,9 +487,9 @@ distinto. Pedir a cada participante un compromiso concreto para el próximo
 ciclo: un dato que va a anotar, una revisión que va a hacer o una prueba
 pequeña que va a montar.
 
-Cerrar con las dos frases del capítulo: **separar no es desechar**, y para
+Cerrar con las dos frases del módulo: **separar no es desechar**, y para
 dosis, mezcla y almacenamiento, **la etiqueta manda**.
 
-Recordar en voz alta los siete datos pendientes del capítulo y que están
+Recordar en voz alta los siete datos pendientes del módulo y que están
 marcados en el libro: nadie debe salir con un número que el material no dio.
 :::

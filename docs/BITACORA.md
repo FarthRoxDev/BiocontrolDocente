@@ -97,6 +97,21 @@ rutas de imágenes): el número que se imprime sale de `modulo:` en cada
   el ejemplar del docente. Ahora la guía va al final de cada módulo y las dos
   ediciones coinciden página por página hasta donde empieza la guía.
 
+### 8 de diciembre — una sola paginación
+- Se decide que en clase se reparte **el libro completo**. Hasta ahora
+  diapositivas, guion y ejercicios citaban las páginas del folleto de cada
+  módulo (todos empezaban en la 4), que no coinciden con el libro completo.
+- Se pasa todo a la paginación del libro completo. Antes de reescribir se
+  comprobó que la diferencia entre folleto y libro completo era **constante
+  dentro de cada módulo** (+4, +30, +59, +100, +125): así el traslado de las
+  757 referencias es exacto. Después se verificó que cada página citada cae
+  dentro del rango de su módulo.
+- Los folletos por módulo pasan a ser tramos del libro completo con sus mismos
+  folios. La edición docente completa lleva las guías en un apéndice final, y
+  sus páginas 3 a 151 son idénticas a las del productor (verificado página por
+  página).
+- Todo dice «módulo»; antes se mezclaba con «capítulo».
+
 ---
 
 ## Errores propios encontrados y corregidos

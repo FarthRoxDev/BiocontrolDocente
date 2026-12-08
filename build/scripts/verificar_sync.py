@@ -69,7 +69,7 @@ def cargar_paginacion(ruta: Path):
         salir(
             f"falta la paginacion del libro: {ruta}\n"
             "       Ese archivo lo produce el constructor del libro.\n"
-            "       Genera primero el libro del capitulo y volve a correr esto.",
+            "       Genera primero el libro completo (construir_libro_completo.py) y volve a correr esto.",
             2)
     try:
         datos = json.loads(ruta.read_text(encoding="utf-8"))
@@ -168,7 +168,8 @@ def main(argv=None):
     if args.paginas:
         json_pags = Path(args.paginas).expanduser().resolve()
     else:
-        json_pags = RAIZ / "salidas" / "libro" / f"{args.capitulo}-paginas.json"
+        # Paginacion del LIBRO COMPLETO, el que tiene el productor en clase.
+        json_pags = RAIZ / "salidas" / "libro-completo" / "mapas" / f"{args.capitulo}-paginas.json"
 
     if not mazo.exists():
         salir(f"falta el mazo de diapositivas: {mazo}", 2)

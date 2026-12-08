@@ -66,13 +66,9 @@ Correo listo para enviar.
       de recepción en finca, prueba de compatibilidad en frasco, material sexual
       frente a vegetativo, recepción y transporte, cómo leer una plántula.
       **Conviene hacerlo junto con la respuesta de Barboza**, para no tocarlo dos veces.
-- [ ] **¿Qué libro usa el productor en clase?** Las diapositivas («Libro pág. N»)
-      y el guion docente citan las páginas del **libro de cada módulo**, donde el
-      contenido empieza en la página 4. En el **libro completo** ese mismo módulo
-      arranca más adelante (el módulo 2 en la página ~30, por ejemplo), así que
-      esas referencias no coinciden con el libro completo. Si en clase se reparte
-      el libro completo, hay que recalcular las referencias contra su paginación;
-      si se reparte el folleto de cada módulo, está bien como está.
+- [x] ~~¿Qué libro usa el productor en clase?~~ — **el libro completo** (decidido
+      el 8 dic). Todo pasó a su paginación; los folletos por módulo son tramos
+      del libro completo con sus mismos folios.
 - [ ] **Orden y numeración de los módulos.** El temario numera 1, 2, 3.1, 3.2 y 4.
       El libro completo sigue ese orden. Decidir si la versión final conserva
       «3.1» y «3.2» o renumera de 1 a 5.
@@ -97,6 +93,8 @@ Cuando lleguen las respuestas:
 2. Reemplazar cada marcador `FALTA` por el dato y anotarlo en el registro.
 3. Reconstruir los cinco módulos y verificar sincronía y paginación.
 4. Reconstruir los dos libros completos y los cinco zips.
-5. Comprobar que no quede ningún `FALTA` en los libros:
+5. Seguir la secuencia de `CLAUDE.md` (§ Comandos): el libro completo se
+   construye **antes** de realinear, porque es la referencia de páginas.
+6. Comprobar que no quede ningún `FALTA` en los libros:
    `grep -rn "FALTA: confirmar" contenido/capitulos/*/02-libro.md`
-6. Pasada final de lectura completa, página por página.
+7. Pasada final de lectura completa, página por página.

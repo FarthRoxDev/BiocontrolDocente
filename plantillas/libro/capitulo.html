@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>{{ libro.titulo }} — Capítulo {{ capitulo.numero }}: {{ capitulo.titulo }}</title>
+<title>{{ libro.titulo }} — Módulo {{ capitulo.modulo or capitulo.numero }}: {{ capitulo.titulo }}</title>
 <style>{{ css_tokens }}</style>
 <style>{{ css_libro }}</style>
 </head>
@@ -13,7 +13,7 @@
 
 {% if indice %}
 <section class="bc-indice bc-libro" id="indice">
-  <h1>Índice del capítulo</h1>
+  <h1>Índice del módulo</h1>
   <ol>
     {% for it in indice %}
     <li class="bc-indice--n{{ it.nivel }}">
@@ -30,8 +30,8 @@
 <main class="bc-libro" id="cuerpo">
 
   <header class="bc-apertura" id="apertura">
-    <p class="bc-apertura__rotulo">Capítulo</p>
-    <span class="bc-apertura__numero">{{ capitulo.numero }}</span>
+    <p class="bc-apertura__rotulo">Módulo</p>
+    <span class="bc-apertura__numero">{{ capitulo.modulo or capitulo.numero }}</span>
     <h1 class="bc-apertura__titulo">{{ capitulo.titulo }}</h1>
     {% if capitulo.bajada %}
     <p class="bc-apertura__bajada">{{ capitulo.bajada }}</p>
@@ -46,7 +46,7 @@
 
   {% if resumen %}
   <section class="bc-resumen" id="resumen">
-    <h2 class="bc-resumen__titulo">Resumen del capítulo</h2>
+    <h2 class="bc-resumen__titulo">Resumen del módulo</h2>
     <ul>
       {% for punto in resumen %}<li>{{ punto }}</li>{% endfor %}
     </ul>

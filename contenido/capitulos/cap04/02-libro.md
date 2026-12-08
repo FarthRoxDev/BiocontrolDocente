@@ -2,7 +2,7 @@
 capitulo: 4
 modulo: "2"
 titulo: "Salud del suelo y biocontrol de enfermedades y plagas"
-pagina_inicio: 4
+pagina_inicio: 34
 paginas_total: 18
 estado: borrador
 ---
@@ -12,22 +12,22 @@ estado: borrador
      salidas/libro/cap04-paginas.json. No anidar comentarios HTML aqui.
      El front-matter va PRIMERO, antes de cualquier comentario. -->
 
-<!-- pagina: 4 -->
+<!-- pagina: 34 -->
 
 # Salud del suelo y biocontrol de enfermedades y plagas
 
 Usted compra bioinsumos. Posiblemente ya probó uno y no le dio resultado, o le
-dio resultado un año y el siguiente no. Este capítulo le explica por qué pasa
+dio resultado un año y el siguiente no. Este módulo le explica por qué pasa
 eso, y la respuesta casi nunca está en el envase: está en el suelo donde usted
 lo echó.
 
 Un bioinsumo es un ser vivo, o viene de uno. Y un ser vivo necesita dónde vivir.
 Si el suelo no le da casa ni comida, el producto se muere y usted pagó igual.
-Por eso la primera mitad del capítulo habla de suelo y la segunda de productos:
+Por eso la primera mitad del módulo habla de suelo y la segunda de productos:
 en ese orden, porque en ese orden funciona.
 
 :::objetivos
-Al terminar este capítulo, usted podrá:
+Al terminar este módulo, usted podrá:
 
 - Distinguir **calidad** del suelo de **salud** del suelo, y explicar para qué le sirve cada una.
 - Decir qué propiedades del suelo conviene analizar antes de sembrar.
@@ -38,7 +38,7 @@ Al terminar este capítulo, usted podrá:
 - Revisar si un bioinsumo cumple los criterios mínimos de calidad antes de pagarlo.
 :::
 
-<!-- pagina: 4 -->
+<!-- pagina: 34 -->
 
 ## Qué es el suelo y qué hay que mirarle
 
@@ -84,12 +84,12 @@ pide. Y es la que le dice si su suelo está en condiciones de recibir un
 bioinsumo.
 :::
 
-<!-- pagina: 6 -->
+<!-- pagina: 36 -->
 
 ## Calidad y salud: no son lo mismo
 
 Son dos palabras que suenan parecido y significan cosas distintas. Vale la pena
-separarlas bien, porque de ahí sale todo el capítulo.
+separarlas bien, porque de ahí sale todo el módulo.
 
 La **calidad** del suelo responde a una pregunta: ¿qué tan bueno es este suelo
 para el cultivo que yo quiero sembrar? Es una condición del tipo de suelo, y es
@@ -134,7 +134,7 @@ cuidando la salud.
      por nuestra cuenta. -->
 :::
 
-<!-- pagina: 7 -->
+<!-- pagina: 37 -->
 
 ## Las cuatro formas de subir la salud del suelo
 
@@ -163,7 +163,7 @@ la comida y la casa de todo lo que vive en el suelo. Es el insumo del que menos
 se habla en la agroveterinaria y el que más determina si los otros funcionan.
 :::
 
-<!-- pagina: 8 -->
+<!-- pagina: 38 -->
 
 ## Materia orgánica: entre 3 y 5 %
 
@@ -220,7 +220,7 @@ porcentaje de materia orgánica.
    empezar este ciclo, y con qué material tiene a mano.
 :::
 
-<!-- pagina: 9 -->
+<!-- pagina: 39 -->
 
 ## Carbono insoluble: el que tarda cien años en formarse
 
@@ -269,11 +269,11 @@ cada formulación trae la suya.
      el documento entregado no incluye la imagen. -->
 :::
 
-<!-- pagina: 10 -->
+<!-- pagina: 40 -->
 
 ## Si agrega microorganismos y no agrega carbono, está botando la plata
 
-Si de este capítulo se lleva una sola página, que sea esta.
+Si de este módulo se lleva una sola página, que sea esta.
 
 La tercera estrategia es aumentar los microorganismos formadores de suelo y
 rizosféricos. Es una de las mejores que existen para promover la salud del
@@ -320,7 +320,7 @@ día. El resultado no va a ser el mismo, y la diferencia no la hizo el producto:
 la hizo lo que había en el suelo antes de que llegara.
 :::
 
-<!-- pagina: 11 -->
+<!-- pagina: 41 -->
 
 ## Las labores: cada práctica agresiva le cobra al suelo
 
@@ -351,7 +351,7 @@ manejo del ciclo:
 > reguladores del crecimiento de plantas.
 
 :::sabias-que
-Esta es la única recomendación del capítulo que no le cuesta un colón de
+Esta es la única recomendación del módulo que no le cuesta un colón de
 entrada: hacer menos. Menos pases de rastra, menos quema de residuos, menos
 fumigante. El suelo se recupera por su cuenta cuando se lo deja.
 :::
@@ -368,7 +368,7 @@ escriba si después de esa labor se recarga el suelo con microorganismos o no.
 Las cruces sin recarga son las que le explican por qué el suelo no levanta.
 :::
 
-<!-- pagina: 12 -->
+<!-- pagina: 42 -->
 
 ## Biocontrol: una estrategia antigua con nombre nuevo
 
@@ -423,7 +423,7 @@ biocontrol ya es una realidad que complementa las estrategias químicas, física
 y culturales, y cada día pesa más entre los productores.
 :::
 
-<!-- pagina: 14 -->
+<!-- pagina: 44 -->
 
 ## Bioprotección: la caja grande
 
@@ -477,7 +477,7 @@ mejor: no «¿tiene un biológico?», sino «¿qué hace exactamente este produc
      texto pero no trae la imagen. -->
 :::
 
-<!-- pagina: 15 -->
+<!-- pagina: 45 -->
 
 ## En qué forma se compra un bioinsumo
 
@@ -526,12 +526,12 @@ nivel de tecnología usada para producirlos es muy relevante:
 Eso no se ve en el envase a simple vista. La página siguiente le da la forma de
 reconocerlo.
 
-<!-- pagina: 16 -->
+<!-- pagina: 46 -->
 
 ## Los cuatro niveles de tecnología
 
 En América Latina se pueden distinguir al menos **cuatro niveles tecnológicos**
-—o tipologías— de biocontroladores. Esto es lo más útil del capítulo a la hora
+—o tipologías— de biocontroladores. Esto es lo más útil del módulo a la hora
 de comparar dos productos de precio distinto, porque explica qué está pagando.
 
 **Nivel 1: artesanal.** Poco equipo y tecnología baja. Muchos productores
@@ -582,7 +582,7 @@ y tienen enorme potencial en aplicación, costos y efectividad.
      documento entregado la cita pero no incluye la imagen. -->
 :::
 
-<!-- pagina: 18 -->
+<!-- pagina: 48 -->
 
 ## Cuánto le dura cada nivel y para qué sirve cada producto
 
@@ -600,7 +600,7 @@ guardar el producto**. Esta es la tabla que conviene pegar en la bodega:
 :::
 
 :::precaucion
-**El dato más duro del capítulo.** Los productos de nivel artesanal pierden más
+**El dato más duro del módulo.** Los productos de nivel artesanal pierden más
 del **50 % de su viabilidad cada 24 horas**. Aunque el productor que se lo vendió
 o el distribuidor le digan que puede guardarlo, úselo cuanto antes. A las 48
 horas le queda una cuarta parte de lo que compró.
@@ -617,7 +617,7 @@ reguladores hormonales.
 **Viabilidad.** Porcentaje de organismos que siguen vivos y capaces de actuar en el momento de la aplicación.
 :::
 
-<!-- pagina: 19 -->
+<!-- pagina: 49 -->
 
 ## Registro: cómo saber si el producto está inscrito
 
@@ -631,7 +631,7 @@ registro del **Servicio Fitosanitario del Estado**, el ente encargado dentro del
 Ministerio de Agricultura y Ganadería (MAG).
 
 :::tabla{titulo="Categorías del Manual de bioinsumos registrados en Costa Rica"}
-| Capítulo | Categoría |
+| Módulo | Categoría |
 |---|---|
 | I | Biocontroladores macrobiológicos |
 | II | Biocontroladores microbiológicos |
@@ -646,7 +646,7 @@ Ministerio de Agricultura y Ganadería (MAG).
 :::nota
 Hay ingredientes activos —microorganismos o principios activos— que **se repiten
 en varias categorías**, porque así quedaron inscritos. No se confunda si
-encuentra el mismo organismo en dos capítulos del manual: es el mismo producto
+encuentra el mismo organismo en dos módulos del manual: es el mismo producto
 con dos registros distintos.
 :::
 
@@ -683,7 +683,7 @@ no siempre pueden hacerle una recomendación adecuada. Por eso las cuatro págin
 que siguen son recomendaciones para que usted decida con criterio propio.
 :::
 
-<!-- pagina: 20 -->
+<!-- pagina: 50 -->
 
 ## Al comprar
 
@@ -729,7 +729,7 @@ Un producto sin número de registro puede ser más barato. Lo que está ahorrand
 es exactamente la verificación: nadie comprobó qué trae adentro ni que funcione.
 :::
 
-<!-- pagina: 21 -->
+<!-- pagina: 51 -->
 
 ## Al almacenar
 
@@ -785,7 +785,7 @@ no es el producto que usted compró el viernes.
 **Protector ultravioleta.** Aditivo que protege al organismo de la luz del sol después de aplicado.
 :::
 
-<!-- pagina: 22 -->
+<!-- pagina: 52 -->
 
 ## Con qué no se puede mezclar
 
@@ -820,7 +820,7 @@ Y esté alerta: algunos principios activos de los insumos biológicos pueden cau
 decir que sea inofensivo.
 :::
 
-<!-- pagina: 23 -->
+<!-- pagina: 53 -->
 
 ## Al aplicar y durante el cultivo
 
@@ -872,7 +872,7 @@ suelo con microorganismos mejoradores y reguladores del crecimiento.
 lavado** para los envases. Los empaques deben recogerse y disponerse
 adecuadamente. No los conserve en la finca por mucho tiempo y **no los queme**.
 
-<!-- pagina: 25 -->
+<!-- pagina: 55 -->
 
 ## Los criterios mínimos de calidad de un bioinsumo
 
@@ -931,9 +931,9 @@ vendieron. Después busque el producto en la base del Servicio Fitosanitario del
 Estado y vea si aparece.
 :::
 
-<!-- pagina: 27 -->
+<!-- pagina: 57 -->
 
-## Resumen del capítulo
+## Resumen del módulo
 
 :::resumen
 1. La **calidad** del suelo dice si sirve para el cultivo que usted quiere sembrar; la **salud** dice cómo están hoy sus partes vivas. La calidad se construye cuidando la salud.

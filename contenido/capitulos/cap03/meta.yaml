@@ -38,8 +38,8 @@ duracion_detalle:
 # Numeración GLOBAL del libro, tomada de salidas/libro/cap03-paginas.json
 # (lo produce construir_libro.py al medir el PDF). Las diapositivas de
 # 05-diapositivas.md apuntan a estas mismas páginas.
-pagina_inicio: 6
-paginas_total: 32        # cuerpo, páginas 6–37; los ejercicios ocupan 38–44
+pagina_inicio: 65
+paginas_total: 32        # cuerpo, páginas 65–96; los ejercicios ocupan 38–44
 
 # --- Objetivos de aprendizaje -----------------------------------------
 objetivos:
@@ -67,7 +67,7 @@ materiales_clase:
   - "Hojas con daño real de masticación y de raspado (trips), para pasar de mano en mano."
   - "Dos trampas adhesivas sin usar, una amarilla y una azul, y si se consigue una ya expuesta en campo."
   - "Lupa de mano o lupa de celular para revisar el envés."
-  - "Copias impresas de la hoja de registro del Cuadro 4 (página 19), una por participante."
+  - "Copias impresas de la hoja de registro del Cuadro 4 (página 78), una por participante."
   - "Etiquetas de dos o tres insecticidas distintos donde se vea el grupo IRAC."
   - "Pizarra o papelógrafo: se usa en casi todos los tramos."
 

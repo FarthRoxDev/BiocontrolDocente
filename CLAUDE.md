@@ -34,14 +34,45 @@ No hace falta Node: libro y presentación usan el mismo Playwright de Python.
 `ingerir_fuentes.py` acepta archivos sueltos, comodines (los expande él mismo,
 porque PowerShell no lo hace) o una carpeta entera con el material.
 
+## El libro completo es la referencia
+
+En clase se reparte **el libro completo**. Por eso hay **una sola paginación
+para todo**: la del libro completo. Diapositivas («Libro pág. N»), guion
+docente y ejercicios citan sus páginas, y el folleto de cada módulo es un
+tramo del libro completo con los mismos folios. Da igual abrir el folleto o el
+libro entero: la página 41 es la misma.
+
+- La edición docente pagina **idéntica** a la del productor; las guías de clase
+  van todas al final, en un apéndice, fuera del índice.
+- Todo dice **«módulo»**, nunca «capítulo» (las carpetas `capNN` son internas).
+- Los verificadores leen `salidas/libro-completo/mapas/capNN-paginas.json`.
+  Construir solo el libro de un módulo no alcanza: sus páginas son otras.
+
 ## Comandos
 
 ```bash
 python3 build/scripts/ingerir_fuentes.py contenido/fuentes/*.pptx --capitulo cap01 --docente "Nombre"
-python3 build/scripts/construir_libro.py --capitulo cap01                 # libro del productor
-python3 build/scripts/construir_libro.py --capitulo cap01 --edicion docente  # edicion docente
-python3 build/scripts/construir_presentacion.py --capitulo cap01
-python3 build/scripts/verificar_sync.py --capitulo cap01     # libro ↔ presentación
+```
+
+Secuencia completa para regenerar todo (el orden importa):
+
+```bash
+# 1. portadas de los folletos (también sirve como vista rápida de un módulo)
+python3 build/scripts/construir_libro.py --capitulo capNN
+python3 build/scripts/construir_libro.py --capitulo capNN --edicion docente
+# 2. libro completo: mide la paginación de referencia
+python3 build/scripts/construir_libro_completo.py
+# 3. referencias a esas páginas, módulo por módulo
+python3 build/scripts/realinear_paginas.py --capitulo capNN
+# 4. reimprimir con los números buenos, en las dos ediciones
+python3 build/scripts/construir_libro_completo.py
+python3 build/scripts/construir_libro_completo.py --edicion docente
+# 5. presentaciones y verificación
+python3 build/scripts/construir_presentacion.py --capitulo capNN
+python3 build/scripts/verificar_sync.py --capitulo capNN    # código 0
+# 6. folletos por módulo y zips
+python3 build/scripts/extraer_folletos.py
+python3 build/scripts/empaquetar.py --todos
 ```
 
 ## Documentación del proyecto
@@ -57,14 +88,6 @@ python3 build/scripts/verificar_sync.py --capitulo cap01     # libro ↔ present
 `docs/REGISTRO-DE-CAMBIOS.md` en el momento en que se hace**, y lo que se
 resuelve se tacha en `docs/PENDIENTES.md`. Sin eso no se puede armar la
 versión final ni mostrarle a cada docente qué se tocó de su texto.
-
-## Libro completo
-
-```bash
-python3 build/scripts/construir_libro_completo.py                     # los 5 módulos, productor
-python3 build/scripts/construir_libro_completo.py --edicion docente   # los 5 módulos, docente
-python3 build/scripts/empaquetar.py --todos                           # un zip por módulo
-```
 
 ## Reglas del proyecto
 

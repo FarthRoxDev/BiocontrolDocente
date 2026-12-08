@@ -59,7 +59,7 @@ escribe: necesita el libro, los ejercicios y las diapositivas ya hechos.
 - [ ] Las siete secciones presentes.
 - [ ] Los tramos del guion suman `duracion_min`.
 - [ ] Cada tramo cita una diapositiva y una página que existen (las páginas,
-      contra `salidas/libro/capNN-paginas.json`).
+      contra `salidas/libro-completo/mapas/capNN-paginas.json`).
 - [ ] **Todos** los ejercicios tienen respuesta explicada, subítems
       incluidos.
 - [ ] Las respuestas coinciden con la clave de `03-ejercicios.md` (comparar
@@ -70,12 +70,19 @@ escribe: necesita el libro, los ejercicios y las diapositivas ya hechos.
 
 ## Build
 
+Las páginas de referencia son las del **libro completo**, que es el que se
+reparte en clase. Diapositivas, guion docente y ejercicios citan sus páginas,
+y los verificadores leen su mapa (`salidas/libro-completo/mapas/capNN-paginas.json`).
+Construir solo el libro del módulo no alcanza: sus páginas son otras.
+
 ```bash
-python3 build/scripts/construir_libro.py --capitulo capNN
-python3 build/scripts/verificar_sync.py --capitulo capNN
+python3 build/scripts/construir_libro_completo.py                 # mide la paginación del libro completo
+python3 build/scripts/realinear_paginas.py --capitulo capNN       # ajusta las referencias a esas páginas
+python3 build/scripts/construir_libro_completo.py                 # reimprime con los números buenos
+python3 build/scripts/construir_presentacion.py --capitulo capNN
+python3 build/scripts/verificar_sync.py --capitulo capNN          # tiene que dar código 0
 ```
-La edición docente propiamente dicha (franja lateral, cuadro «antes de la
-clase», minutaje al margen) **todavía no la emite el build**: su
-especificación está en `plantillas/docente/README.md` y la implementa el
-agente de maquetación. Comprobar con `--help` si ya existe una bandera de
-edición antes de prometerla.
+
+Para entregar: `construir_libro.py` por módulo (solo da la portada de cada
+folleto), las dos ediciones del libro completo, `extraer_folletos.py` y
+`empaquetar.py --todos`. La secuencia entera está en `CLAUDE.md`.

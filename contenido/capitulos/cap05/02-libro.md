@@ -2,7 +2,7 @@
 capitulo: 5
 modulo: "3.2"
 titulo: "Tratamientos poscosecha"
-pagina_inicio: 4
+pagina_inicio: 104
 paginas_total: 16
 estado: borrador
 ---
@@ -11,7 +11,7 @@ estado: borrador
      delante). Son orientativas: tras construir, ajustarlas con
      salidas/libro/cap05-paginas.json. No anidar comentarios HTML aqui. -->
 
-<!-- pagina: 4 -->
+<!-- pagina: 104 -->
 
 # Tratamientos poscosecha
 
@@ -22,12 +22,12 @@ del portón de la finca al mercado es plata que ya estaba ganada y se fue.
 
 Y se va en cosas chicas. Una caja que se vació desde muy alto. Un tanque de
 lavado que nadie cambió en todo el día. Una pila de cajas que quedó al sol
-mientras llegaba el camión. Este capítulo le enseña a ver esos puntos, a
+mientras llegaba el camión. Este módulo le enseña a ver esos puntos, a
 ordenarlos del más barato al más caro de arreglar, y a medir si lo que usted
 cambió de verdad sirvió.
 
 :::objetivos
-Al terminar este capítulo, usted podrá:
+Al terminar este módulo, usted podrá:
 
 - Distinguir si el daño en su producto viene de microorganismos, de insectos o de manipulación.
 - Ubicar en qué punto de la cadena —cosecha, manejo, lavado, empaque, transporte o almacenamiento— se originó el problema.
@@ -39,7 +39,7 @@ Al terminar este capítulo, usted podrá:
 - Medir el resultado con cuatro números sencillos por lote.
 :::
 
-<!-- pagina: 4 -->
+<!-- pagina: 104 -->
 
 ## La poscosecha es una cadena, no una lista de remedios
 
@@ -71,7 +71,7 @@ golpeada.** El frío conserva lo que hay; no repara una magulladura ni mata un
 patógeno que ya entró.
 :::
 
-<!-- pagina: 5 -->
+<!-- pagina: 105 -->
 
 ## Diagnóstico rápido: tres causas y cómo se ven
 
@@ -113,7 +113,7 @@ caída, a la misma altura, no daña igual una fruta recién cortada que una que 
 lleva dos días.
 :::
 
-<!-- pagina: 6 -->
+<!-- pagina: 106 -->
 
 ## La matriz de diagnóstico y el árbol de decisión
 
@@ -140,7 +140,7 @@ fotografíe y consulte diagnóstico especializado antes de tomar una decisión q
 afecte todo el lote.
 :::
 
-<!-- pagina: 7 -->
+<!-- pagina: 107 -->
 
 ## Lo que hay que anotar para que el diagnóstico sirva
 
@@ -172,7 +172,7 @@ usted hizo. Usted puede haber arreglado el problema y no tener cómo probarlo �
 ni cómo saber que no fue suerte.
 :::
 
-<!-- pagina: 8 -->
+<!-- pagina: 108 -->
 
 ## Los seis puntos críticos de la cadena
 
@@ -202,7 +202,7 @@ manipulación hay riesgo.
 **Agua libre.** Gotas de agua sobre el producto, por condensación o por lavado mal escurrido. Es el ambiente que el hongo necesita.
 :::
 
-<!-- pagina: 9 -->
+<!-- pagina: 109 -->
 
 ## Cosecha: madurez y horario
 
@@ -236,7 +236,7 @@ temperatura inicial **nunca justifica cosechar mojado** un producto susceptible
 a daño o enfermedad.
 :::
 
-<!-- pagina: 10 -->
+<!-- pagina: 110 -->
 
 ## Manipulación: cinco reglas que no cuestan nada
 
@@ -269,7 +269,7 @@ borra**. Y hay más: en algunos productos la temperatura baja de almacenamiento
 empaque se definen por producto, no por costumbre de la bodega.
 :::
 
-<!-- pagina: 11 -->
+<!-- pagina: 111 -->
 
 ## El agua de lavado: donde el producto sano se contamina
 
@@ -300,7 +300,7 @@ lugar para arreglar un producto que llegó sucio o podrido. Separe antes de
 meter al agua, no después.
 :::
 
-<!-- pagina: 12 -->
+<!-- pagina: 112 -->
 
 ## Qué se mide en el agua, y con qué
 
@@ -351,7 +351,7 @@ las fichas de seguridad a mano y recibe capacitación. Todo producto debe estar
 autorizado para el uso previsto.
 :::
 
-<!-- pagina: 13 -->
+<!-- pagina: 113 -->
 
 ## Empaque y estiba
 
@@ -382,7 +382,7 @@ dejan mover la carga** y las **carreteras irregulares**. Las tres primeras se
 arreglan en la bodega; la cuarta se maneja con la estiba y con la velocidad.
 :::
 
-<!-- pagina: 14 -->
+<!-- pagina: 114 -->
 
 ## Temperatura, humedad y tiempo
 
@@ -421,7 +421,7 @@ ventilación o control de etileno.
 | Tiempo | Los lotes rotan por fecha y condición | Producto envejecido sin identificar | Aplicar FIFO y priorizar lote |
 :::
 
-<!-- pagina: 15 -->
+<!-- pagina: 115 -->
 
 ## La fruta podrida: no es basura, es inóculo
 
@@ -467,7 +467,7 @@ ni la del producto listo para despacho. Si en su bodega las dos rutas pasan por
 la misma puerta, el orden de los horarios no basta: hay que cambiar la ruta.
 :::
 
-<!-- pagina: 16 -->
+<!-- pagina: 116 -->
 
 ## Tratamientos según lo que usted puede invertir
 
@@ -495,7 +495,7 @@ lo cocina. El nivel bajo costo también tiene su riesgo, y es el más silencioso
 **falsa confianza sin seguimiento**.
 :::
 
-<!-- pagina: 17 -->
+<!-- pagina: 117 -->
 
 ## Qué conviene saber de cada tratamiento técnico
 
@@ -537,7 +537,7 @@ integrado.
 Invertir en el paso 4 antes de hacer el 3 es comprar a ciegas.
 :::
 
-<!-- pagina: 18 -->
+<!-- pagina: 118 -->
 
 ## El plan 3 + 2
 
@@ -585,7 +585,7 @@ aumentar el daño por frío. Fíjese en las dos partes de la meta: un número y 
 condición que no se puede empeorar para lograrlo.
 :::
 
-<!-- pagina: 19 -->
+<!-- pagina: 119 -->
 
 ## Cómo medir si sirvió
 
@@ -616,7 +616,7 @@ disposición.
 **Línea base.** El valor del indicador *antes* de hacer el cambio. Es contra lo que se compara todo lo demás.
 :::
 
-<!-- pagina: 20 -->
+<!-- pagina: 120 -->
 
 ## El tablero semanal
 
@@ -653,9 +653,9 @@ reduce la pérdida de forma repetible y no empeora otra cosa: ni la calidad, ni
 la inocuidad, ni el costo. Una semana buena no es una mejora.
 :::
 
-<!-- pagina: 21 -->
+<!-- pagina: 121 -->
 
-## Resumen del capítulo
+## Resumen del módulo
 
 :::resumen
 1. La poscosecha no mejora la calidad: la conserva. Todo lo que se pierde del portón al mercado era plata ya ganada.

@@ -2,7 +2,7 @@
 capitulo: 3
 modulo: "3.1"
 titulo: "Monitoreo y control de insectos en la agricultura"
-pagina_inicio: 6
+pagina_inicio: 65
 paginas_total: 32
 estado: borrador
 ---
@@ -11,12 +11,12 @@ estado: borrador
      delante). Son orientativas: tras construir, ajustarlas con
      salidas/libro/cap03-paginas.json. No anidar comentarios HTML aqui. -->
 
-<!-- pagina: 6 -->
+<!-- pagina: 65 -->
 
 # Monitoreo y control de insectos en la agricultura
 
 Usted entra al lote, ve una hoja amarilla y un insecto encima. La mano ya va
-camino a la bomba. Ese reflejo —ver bicho, aplicar— es el que este capítulo le
+camino a la bomba. Ese reflejo —ver bicho, aplicar— es el que este módulo le
 propone cambiar, y no por razones de ambiente: por razones de plata.
 
 Cada aplicación que usted hace sin necesidad le cuesta tres veces. Le cuesta el
@@ -27,13 +27,13 @@ cada aplicación selecciona a los insectos que la aguantaron.
 El manejo de insectos no es una acción suelta: es un proceso que se repite.
 Identificar bien el problema, mirarlo de forma ordenada, anotar lo que vio,
 decidir con un criterio, actuar con el nivel menos agresivo que resuelva, y volver a
-mirar. Este capítulo recorre ese proceso en el orden en que usted lo vive en el
+mirar. Este módulo recorre ese proceso en el orden en que usted lo vive en el
 campo.
 
 ## Lo que va a poder hacer al terminar
 
 :::objetivos
-Al terminar este capítulo, usted podrá:
+Al terminar este módulo, usted podrá:
 
 - Distinguir daño, síntoma, signo y causa, y no aplicar un insecticida sobre un problema que no es de insectos.
 - Hacer un recorrido de monitoreo que represente el lote completo y no solo el borde.
@@ -45,7 +45,7 @@ Al terminar este capítulo, usted podrá:
 - Reconocer las señales de resistencia y rotar de verdad por modo de acción.
 :::
 
-<!-- pagina: 7 -->
+<!-- pagina: 66 -->
 
 ## El proceso completo, de un vistazo
 
@@ -80,7 +80,7 @@ insectos que usted encuentra en un recorrido son ocasionales, polinizadores,
 depredadores o parasitoides. El trabajo no es matarlos: es distinguirlos.
 :::
 
-<!-- pagina: 8 -->
+<!-- pagina: 67 -->
 
 ## Diagnóstico: cuatro palabras que no son lo mismo
 
@@ -121,7 +121,7 @@ producción y le pega a los organismos benéficos que sí estaban ayudando. Por 
 el diagnóstico se arma con **varias evidencias**, nunca con una sola observación.
 :::
 
-<!-- pagina: 9 -->
+<!-- pagina: 68 -->
 
 ## Encontrar un insecto no es encontrar al culpable
 
@@ -161,7 +161,7 @@ y una misma especie puede generar daños distintos según su estado de desarroll
 su densidad y el órgano que ataque.
 :::
 
-<!-- pagina: 10 -->
+<!-- pagina: 69 -->
 
 ## Dónde mirar: órgano por órgano
 
@@ -201,7 +201,7 @@ daño, un síntoma o un signo. Al terminar va a tener claro cuál es el órgano 
 usted, por costumbre, nunca revisaba.
 :::
 
-<!-- pagina: 11 -->
+<!-- pagina: 70 -->
 
 ## El patrón en el lote y lo que pasó antes
 
@@ -245,7 +245,7 @@ la línea de riego, sin un solo insecto encima. No es la misma causa, aunque el
 síntoma se vea igual. Aplicar insecticida en el segundo lote es tirar la plata.
 :::
 
-<!-- pagina: 12 -->
+<!-- pagina: 71 -->
 
 ## La secuencia de diagnóstico, paso a paso
 
@@ -274,7 +274,7 @@ cuando corresponda, hacer diagnóstico de laboratorio.
 **Plaga cuarentenaria.** Plaga de importancia económica potencial para un país que todavía no está presente en él, o que está presente pero no distribuida y bajo control oficial. Detectar una obliga a reportarla, no a tratarla por cuenta propia.
 :::
 
-<!-- pagina: 13 -->
+<!-- pagina: 72 -->
 
 ## Monitoreo: mirar siempre igual
 
@@ -312,7 +312,7 @@ inspección directa de las plantas**. Una trampa llena no le dice qué está pas
 dentro del cultivo; se lo dice la planta.
 :::
 
-<!-- pagina: 14 -->
+<!-- pagina: 73 -->
 
 ## El recorrido: que no se quede en el borde
 
@@ -369,7 +369,7 @@ Ese dibujo es su ruta de monitoreo. Que sea la misma todas las semanas: ahí est
 la mitad del valor del monitoreo.
 :::
 
-<!-- pagina: 15 -->
+<!-- pagina: 74 -->
 
 ## Qué revisar y qué estados buscar
 
@@ -415,7 +415,7 @@ niveles difíciles de manejar.
 <!-- FALTA: confirmar con el docente — frecuencia de monitoreo recomendada
      (días entre recorridos) para los cultivos del curso. -->
 
-<!-- pagina: 17 -->
+<!-- pagina: 76 -->
 
 ## Trampas amarillas y azules
 
@@ -454,7 +454,7 @@ voladores**, que pueden estar de paso por encima del lote sin haberse establecid
 en el cultivo. Antes de decidir nada, vaya a la planta.
 :::
 
-<!-- pagina: 18 -->
+<!-- pagina: 77 -->
 
 ## Instalar, mantener y leer la trampa
 
@@ -504,7 +504,7 @@ pagado producto y jornada por matar insectos que todavía no se habían
 establecido, y habrían perdido los benéficos que sí estaban adentro.
 :::
 
-<!-- pagina: 19 -->
+<!-- pagina: 78 -->
 
 ## El registro: convertir lo que vio en algo comparable
 
@@ -549,7 +549,7 @@ adelante?, y ¿quién llena la hoja cuando usted no está en la finca? Si no hay
 respuesta para la segunda, el registro se va a cortar la primera semana ocupada.
 :::
 
-<!-- pagina: 20 -->
+<!-- pagina: 79 -->
 
 ## Tendencia: el número de hoy no dice nada solo
 
@@ -591,7 +591,7 @@ nuevos, hojas jóvenes, frutos recién cuajados. Ahí sí se ve si la población
 activa.
 :::
 
-<!-- pagina: 21 -->
+<!-- pagina: 80 -->
 
 ## Etapa, clima y benéficos
 
@@ -642,11 +642,11 @@ de la plaga suele ser peor que la población original, porque vuelve sin nadie q
 la frene.
 :::
 
-<!-- pagina: 22 -->
+<!-- pagina: 81 -->
 
 ## La página que no puede ignorar: cuándo intervenir
 
-Si de este capítulo se lleva una sola página, que sea esta. Todo lo anterior
+Si de este módulo se lleva una sola página, que sea esta. Todo lo anterior
 —diagnóstico, recorrido, trampas, registro— existe para contestar una sola
 pregunta: **¿hay que intervenir o no?**
 
@@ -686,7 +686,7 @@ elementos, todos los cuales usted ya tiene anotados si llevó el registro:
 5. la **presencia de benéficos**,
 6. y los **antecedentes** del lote.
 
-<!-- pagina: 23 -->
+<!-- pagina: 82 -->
 
 ## La matriz de decisión
 
@@ -724,7 +724,7 @@ población, si bajó el daño reciente, si dejaron de aparecer focos y si se pro
 la etapa crítica. Sin ese segundo monitoreo usted nunca sabe si lo que hizo
 sirvió, y el año que viene va a repetirlo a ciegas.
 
-<!-- pagina: 25 -->
+<!-- pagina: 84 -->
 
 ## MIP por niveles: empezar por lo preventivo
 
@@ -751,7 +751,7 @@ uno a otro.
 | **3. Biológico** | Conservar o reforzar la regulación natural | Que la controle otro organismo |
 | **4. Químico responsable** | Intervenir cuando el riesgo lo justifica | Resolver sin generar resistencia |
 
-<!-- pagina: 26 -->
+<!-- pagina: 85 -->
 
 ## Niveles 1 y 2: prevenir y retirar
 
@@ -799,7 +799,7 @@ que la biología y la movilidad de la plaga lo permitan. Baja el costo y expone
 menos a los benéficos.
 :::
 
-<!-- pagina: 27 -->
+<!-- pagina: 86 -->
 
 ## Nivel 3: control biológico
 
@@ -839,7 +839,7 @@ selectividad y riesgo**.
 **Efecto subletal.** El que no mata al organismo, pero le altera el comportamiento, la orientación o la reproducción. En una abeja puede significar que no encuentre el camino de regreso.
 :::
 
-<!-- pagina: 28 -->
+<!-- pagina: 87 -->
 
 ## Nivel 4: control químico responsable
 
@@ -887,10 +887,10 @@ el cuajado que usted estaba tratando de proteger.
 :::nota
 La rotación detallada por modo de acción y las demás prácticas de manejo de
 resistencia se desarrollan en las páginas siguientes. Son parte de la condición 2
-—producto apropiado—, pero merecen capítulo propio.
+—producto apropiado—, pero merecen módulo propio.
 :::
 
-<!-- pagina: 29 -->
+<!-- pagina: 88 -->
 
 ## Resistencia: la que cambia es la población
 
@@ -929,7 +929,7 @@ mismo modo de acción, cuando **se trata por calendario** y cuando se depende
 demasiado del control químico. El manejo de resistencia busca reducir esa presión
 de selección y conservar la eficacia de las herramientas que usted tiene.
 
-<!-- pagina: 30 -->
+<!-- pagina: 89 -->
 
 ## Resistencia no es lo mismo que falla de control
 
@@ -969,7 +969,7 @@ La confirmación de resistencia puede requerir bioensayos, pruebas bioquímicas 
 pruebas moleculares hechas en laboratorios especializados. No se confirma en la
 finca.
 
-<!-- pagina: 32 -->
+<!-- pagina: 91 -->
 
 ## Cómo resiste el insecto
 
@@ -1006,7 +1006,7 @@ resistentes.** Por eso el monitoreo, los umbrales y el MIP no son solo una forma
 de ahorrar: son, directamente, manejo de resistencia.
 :::
 
-<!-- pagina: 32 -->
+<!-- pagina: 91 -->
 
 ## La otra página clave: rotar por modo de acción
 
@@ -1051,7 +1051,7 @@ específicas.
 <!-- FALTA: confirmar con el docente — secuencia de grupos IRAC recomendada y
      duración de cada ventana para las plagas principales del curso. -->
 
-<!-- pagina: 34 -->
+<!-- pagina: 93 -->
 
 ## Dosis, momento, cobertura y mezclas
 
@@ -1106,7 +1106,7 @@ Al terminar, cuente cuántas veces seguidas aparece el mismo grupo. Esa cuenta e
 su presión de selección del año pasado.
 :::
 
-<!-- pagina: 35 -->
+<!-- pagina: 94 -->
 
 ## Qué hacer cuando sospecha resistencia
 
@@ -1143,12 +1143,12 @@ En términos prácticos, la fórmula completa es:
 > menos aplicaciones innecesarias + mejor momento + mejor cobertura + dosis
 > correcta + rotación real + MIP = **menor presión de selección**
 
-<!-- pagina: 36 -->
+<!-- pagina: 95 -->
 
 ## Todo junto: la secuencia operativa
 
 El manejo de insectos se resume como una sola secuencia, que es la misma con la
-que arrancó este capítulo:
+que arrancó este módulo:
 
 1. Identificar correctamente el problema.
 2. Monitorear de manera representativa.
@@ -1164,7 +1164,7 @@ Así el manejo deja de ser una reacción a punta de aplicaciones. Usted decide c
 respaldo técnico, y ese mismo criterio le sirve en otros cultivos y en otras
 condiciones.
 
-## Resumen del capítulo
+## Resumen del módulo
 
 :::resumen
 1. Daño, síntoma, signo y causa no son lo mismo. Un síntoma aislado no identifica la causa: el diagnóstico se arma con varias evidencias.

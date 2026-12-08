@@ -32,7 +32,7 @@ reglas de muestra (ver abajo).
    **La numeración es global**, no relativa al capítulo: delante van portada,
    créditos e índice. Son marcas de orientación: tras construir el libro,
    reajustarlas con las páginas reales de
-   `salidas/libro/capNN-paginas.json` y volver a mirar los `pagina:` de
+   `salidas/libro-completo/mapas/capNN-paginas.json` y volver a mirar los `pagina:` de
    `05-diapositivas.md`.
 3. **Front-matter** con `capitulo`, `titulo`, `pagina_inicio`,
    `paginas_total`, `estado`.
@@ -91,7 +91,7 @@ Un productor puede actuar sobre una dosis inventada y perder una cosecha.
       haber un marcador.
 - [ ] Bloques `:::` balanceados (cada apertura con su cierre).
 - [ ] Marcas `<!-- pagina: N -->` crecientes y coherentes con
-      `salidas/libro/capNN-paginas.json` tras construir el libro.
+      `salidas/libro-completo/mapas/capNN-paginas.json` tras construir el libro.
 - [ ] `pagina_inicio` y `paginas_total` de `meta.yaml` == lo que mide el
       build (el cuerpo del capítulo, sin los ejercicios).
 - [ ] Todos los objetivos de `meta.yaml` cubiertos por el texto.
@@ -100,9 +100,19 @@ Un productor puede actuar sobre una dosis inventada y perder una cosecha.
 
 ## Build
 
+Las páginas de referencia son las del **libro completo**, que es el que se
+reparte en clase. Diapositivas, guion docente y ejercicios citan sus páginas,
+y los verificadores leen su mapa (`salidas/libro-completo/mapas/capNN-paginas.json`).
+Construir solo el libro del módulo no alcanza: sus páginas son otras.
+
 ```bash
-python3 build/scripts/construir_libro.py --capitulo capNN   # HTML + PDF + capNN-paginas.json
-python3 build/scripts/verificar_sync.py --capitulo capNN
+python3 build/scripts/construir_libro_completo.py                 # mide la paginación del libro completo
+python3 build/scripts/realinear_paginas.py --capitulo capNN       # ajusta las referencias a esas páginas
+python3 build/scripts/construir_libro_completo.py                 # reimprime con los números buenos
+python3 build/scripts/construir_presentacion.py --capitulo capNN
+python3 build/scripts/verificar_sync.py --capitulo capNN          # tiene que dar código 0
 ```
-Construir, leer la paginación medida, reajustar las marcas y las
-diapositivas, y volver a construir hasta que `verificar_sync.py` dé OK.
+
+Para entregar: `construir_libro.py` por módulo (solo da la portada de cada
+folleto), las dos ediciones del libro completo, `extraer_folletos.py` y
+`empaquetar.py --todos`. La secuencia entera está en `CLAUDE.md`.

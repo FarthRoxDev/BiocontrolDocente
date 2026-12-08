@@ -62,12 +62,19 @@ def empaquetar(cap: str, destino_dir: Path) -> Path | None:
     piezas = []          # (ruta_origen, ruta_dentro_del_zip)
     avisos = []
 
-    libro = RAIZ / "salidas" / "libro" / f"{cap}.pdf"
-    docente = RAIZ / "salidas" / "docente" / f"{cap}.pdf"
+    # Los PDF van desde los FOLLETOS: el tramo del libro completo que
+    # corresponde al modulo, con sus mismos folios. Asi las paginas que citan
+    # diapositivas, guion y ejercicios son las mismas en el folleto y en el
+    # libro completo. Los PDF de construir_libro.py paginan por su cuenta y
+    # ya no se entregan.
+    libro = RAIZ / "salidas" / "folletos" / "productor" / f"{cap}.pdf"
+    docente = RAIZ / "salidas" / "folletos" / "docente" / f"{cap}.pdf"
+    mapa = RAIZ / "salidas" / "libro-completo" / "mapas" / f"{cap}-paginas.json"
     pres_pptx = RAIZ / "salidas" / "presentacion" / f"{cap}.pptx"
 
     if not libro.exists():
-        print(f"  {cap}: FALTA el libro ({libro}). Construilo primero.", file=sys.stderr)
+        print(f"  {cap}: FALTA el folleto ({libro}). Corré construir_libro_completo.py "
+              "en sus dos ediciones y despues extraer_folletos.py.", file=sys.stderr)
         return None
 
     # --- comprobaciones antes de empaquetar ---
@@ -86,12 +93,11 @@ def empaquetar(cap: str, destino_dir: Path) -> Path | None:
         avisos.append("no hay .pptx de la presentacion")
 
     # --- piezas ---
-    for sub, carpeta in (("libro", "libro"), ("docente", "docente")):
-        d = RAIZ / "salidas" / sub
-        for ext in ("pdf", "html", "-paginas.json"):
-            f = d / (f"{cap}{ext}" if ext.startswith("-") else f"{cap}.{ext}")
-            if f.exists():
-                piezas.append((f, f"{carpeta}/{f.name}"))
+    piezas.append((libro, f"libro/{cap}.pdf"))
+    if docente.exists():
+        piezas.append((docente, f"docente/{cap}.pdf"))
+    if mapa.exists():
+        piezas.append((mapa, f"libro/{cap}-paginas.json"))
 
     dp = RAIZ / "salidas" / "presentacion"
     for ext in ("pptx", "pdf", "html"):
@@ -114,9 +120,15 @@ def empaquetar(cap: str, destino_dir: Path) -> Path | None:
                 piezas.append((f, f"imagenes/{f.name}"))
 
     # --- LEEME ---
+    import json as _json
+    rango, modulo = None, None
+    if mapa.exists():
+        _m = _json.loads(mapa.read_text(encoding="utf-8"))
+        rango, modulo = _m.get("rango"), _m.get("modulo")
+    cabecera = f"Módulo {modulo} — {titulo}" if modulo else titulo
     leeme = [
-        f"{titulo}",
-        "=" * len(titulo), "",
+        cabecera,
+        "=" * len(cabecera), "",
         f"Libro del productor .......... libro/{cap}.pdf  ({n} paginas)",
     ]
     nd = paginas(docente) if docente.exists() else None
@@ -126,22 +138,33 @@ def empaquetar(cap: str, destino_dir: Path) -> Path | None:
         f"Presentacion (PowerPoint) .... presentacion/{cap}.pptx",
         f"Presentacion (PDF) ........... presentacion/{cap}.pdf",
         "",
+        "Paginacion",
+        "----------",
+        "Este folleto es un tramo del LIBRO COMPLETO y conserva sus paginas"
+        + (f": va de la {rango[0]} a la {rango[1]}." if rango else "."),
+        "Las paginas que citan las diapositivas (\"Libro pag. N\"), el guion",
+        "docente y los ejercicios son las del libro completo, asi que valen",
+        "igual en este folleto y en el libro entero.",
+        "",
         "Que es cada carpeta",
         "-------------------",
-        "libro/         Lo que recibe el productor. El HTML es el mismo",
-        "               documento por si hay que reimprimirlo desde el navegador.",
-        "docente/       El mismo libro mas el guion de clase y las respuestas.",
+        "libro/         Lo que recibe el productor: portada del modulo y sus",
+        "               paginas del libro completo.",
+        "docente/       Las mismas paginas, mas la guia de clase del modulo",
+        "               con las respuestas explicadas.",
         "presentacion/  El .pptx se edita en PowerPoint. Las notas del expositor",
         "               estan en el panel de notas de cada diapositiva.",
         "               diapositivas-png/ son las mismas en imagen suelta.",
         "fuente/        Los textos en markdown. Es lo que hay que editar para",
         "               cambiar el contenido; los PDF se regeneran despues.",
-        "imagenes/      Figuras e imagenes del capitulo.",
+        "imagenes/      Figuras e imagenes del modulo.",
         "",
         "Para regenerar los PDF despues de editar la fuente:",
-        f"  python build/scripts/construir_libro.py --capitulo {cap}",
+        "  python build/scripts/construir_libro_completo.py",
         f"  python build/scripts/realinear_paginas.py --capitulo {cap}",
-        f"  python build/scripts/construir_libro.py --capitulo {cap}",
+        "  python build/scripts/construir_libro_completo.py",
+        "  python build/scripts/construir_libro_completo.py --edicion docente",
+        "  python build/scripts/extraer_folletos.py",
         "",
     ]
     if avisos:

@@ -83,6 +83,19 @@ didáctico.** La redacción viene después.
 
 ## Build
 
+Las páginas de referencia son las del **libro completo**, que es el que se
+reparte en clase. Diapositivas, guion docente y ejercicios citan sus páginas,
+y los verificadores leen su mapa (`salidas/libro-completo/mapas/capNN-paginas.json`).
+Construir solo el libro del módulo no alcanza: sus páginas son otras.
+
 ```bash
-python3 build/scripts/verificar_sync.py --capitulo capNN
+python3 build/scripts/construir_libro_completo.py                 # mide la paginación del libro completo
+python3 build/scripts/realinear_paginas.py --capitulo capNN       # ajusta las referencias a esas páginas
+python3 build/scripts/construir_libro_completo.py                 # reimprime con los números buenos
+python3 build/scripts/construir_presentacion.py --capitulo capNN
+python3 build/scripts/verificar_sync.py --capitulo capNN          # tiene que dar código 0
 ```
+
+Para entregar: `construir_libro.py` por módulo (solo da la portada de cada
+folleto), las dos ediciones del libro completo, `extraer_folletos.py` y
+`empaquetar.py --todos`. La secuencia entera está en `CLAUDE.md`.

@@ -27,6 +27,11 @@ historial de git.
 | 4 dic | Ejercicios titulados «Ejercicios del módulo N»; encabezado de página con el número de módulo |
 | 7 dic | Presentaciones en azul TEC, con el verde solo en la viñeta de las listas; regla roja en la portada |
 | 7 dic | Portadas de diapositivas: «Módulo N — Biotecnología agrícola aplicada» y el docente |
+| 8 dic | **Una sola paginación: la del libro completo**, que es el que se reparte en clase. Las 757 referencias de página (diapositivas, guion docente, ejercicios y marcas del libro) pasan a las páginas del libro completo. Módulo 1: 8–33 · Módulo 2: 34–64 · Módulo 3.1: 65–103 · Módulo 3.2: 104–128 · Módulo 4: 129–151 |
+| 8 dic | **El folleto de cada módulo es un tramo del libro completo**, con sus mismos folios y la portada del módulo. Da igual abrir el folleto o el libro entero |
+| 8 dic | **La edición docente completa pagina idéntica a la del productor**: las cinco guías de clase van juntas al final, en un apéndice, fuera del índice general. Antes iban intercaladas y corrían todo desde el módulo 2 |
+| 8 dic | **Todo dice «módulo»**: 158 apariciones de «capítulo» en texto, guion y diapositivas, más la apertura («Módulo 4», no «Capítulo 01»), el índice y el resumen de cada módulo |
+| 8 dic | La instrucción de los ejercicios dice «Al final del módulo están las respuestas» |
 | 7 dic | **Edición docente idéntica al libro del productor hasta la guía.** Antes, los títulos de la guía de clase entraban al índice (41 entradas de más en un solo módulo) y la guía se insertaba entre el cuerpo y los ejercicios; todo se corría y las páginas que cita el guion no coincidían con el ejemplar del docente. Ahora la guía va al final de cada módulo, fuera del índice, y la clave conserva su salto de página |
 
 ---

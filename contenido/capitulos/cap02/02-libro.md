@@ -2,7 +2,7 @@
 capitulo: 2
 modulo: "1"
 titulo: "Material de siembra élite y semilla artificial"
-pagina_inicio: 4
+pagina_inicio: 8
 paginas_total: 16
 estado: borrador
 ---
@@ -20,7 +20,7 @@ estado: borrador
      delante). Son orientativas: tras construir, ajustarlas con
      salidas/libro/cap02-paginas.json. No anidar comentarios HTML aqui. -->
 
-<!-- pagina: 4 -->
+<!-- pagina: 8 -->
 
 # Material de siembra élite y semilla artificial
 
@@ -29,14 +29,14 @@ calculada, y aun así arrancar perdiendo. Si el material que sembró venía
 enfermo, mezclado o sin saber qué era, esa desventaja nació antes de que usted
 metiera la pala.
 
-Este capítulo trata de las decisiones que se toman **antes de sembrar**: qué
+Este módulo trata de las decisiones que se toman **antes de sembrar**: qué
 pedir, qué revisar cuando llega el lote, qué separar y qué anotar. Son
 decisiones baratas; equivocarse en ellas, no. Y conviene dejar algo claro desde
 la primera línea: el buen material **no arregla nada más**. Lo único que hace es
 cambiarle el punto de partida.
 
 :::objetivos
-Al terminar este capítulo, usted podrá:
+Al terminar este módulo, usted podrá:
 
 - Explicar qué cambia —y qué no cambia— cuando se siembra material de alta calidad.
 - Distinguir los cuatro tipos de material de siembra y qué se vigila en cada uno.
@@ -47,7 +47,7 @@ Al terminar este capítulo, usted podrá:
 - Comparar material habitual contra material nuevo por margen, no por precio de compra.
 :::
 
-<!-- pagina: 4 -->
+<!-- pagina: 8 -->
 
 ## El material de siembra cambia el punto de partida
 
@@ -79,7 +79,7 @@ que no vea la diferencia y concluya que el material no sirve. El problema no
 estaba ahí.
 :::
 
-<!-- pagina: 5 -->
+<!-- pagina: 9 -->
 
 ## Los cuatro filtros antes de aceptar un lote
 
@@ -123,7 +123,7 @@ Cuente los filtros que no pasó. Esa cuenta es el riesgo con el que estaría
 sembrando.
 :::
 
-<!-- pagina: 7 -->
+<!-- pagina: 11 -->
 
 ## No todo material de siembra se maneja igual
 
@@ -157,7 +157,7 @@ pesan más que la apariencia.
 **Micropropagación.** Multiplicación de plantas en laboratorio, en frascos, a partir de pedacitos muy pequeños de tejido.
 :::
 
-<!-- pagina: 8 -->
+<!-- pagina: 12 -->
 
 ## La ruta del material élite debe poder rastrearse
 
@@ -188,7 +188,7 @@ que seguir vigilando?** Sin lote y sin fecha, la respuesta es «no sé», y
 entonces el problema se repite el año siguiente.
 :::
 
-<!-- pagina: 9 -->
+<!-- pagina: 13 -->
 
 ## Cultivo in vitro: una herramienta, no una garantía
 
@@ -215,7 +215,7 @@ perder plantas. Si su finca no tiene vivero, sombra y agua disponibles cuando
 llegue el lote, resuelva eso antes de hacer el pedido.
 :::
 
-<!-- pagina: 10 -->
+<!-- pagina: 14 -->
 
 ## Aclimatación: del frasco al campo, poco a poco
 
@@ -257,11 +257,11 @@ de dos líneas por día le permite después saber en qué momento se torció el 
      da cifras. -->
 :::
 
-<!-- pagina: 11 -->
+<!-- pagina: 15 -->
 
 ## La recepción es un control de calidad, no un trámite
 
-**Si de este capítulo se lleva una sola página, que sea esta.** Revisar el lote
+**Si de este módulo se lleva una sola página, que sea esta.** Revisar el lote
 cuando llega toma minutos. No revisarlo le puede costar el ciclo completo,
 porque después ya no se puede separar el problema del material del problema del
 manejo de su finca.
@@ -303,7 +303,7 @@ el trasplante; una reclamación sin fotos sí le cuesta el lote.
      no fija un umbral. -->
 :::
 
-<!-- pagina: 13 -->
+<!-- pagina: 17 -->
 
 ## Primeros 30 días: la historia del establecimiento
 
@@ -351,7 +351,7 @@ plantas vivas.
      material da la fórmula pero no un valor de referencia. -->
 :::
 
-<!-- pagina: 14 -->
+<!-- pagina: 18 -->
 
 ## Semilla artificial: un propágulo encapsulado
 
@@ -400,7 +400,7 @@ de los cinco puntos del cuadro.
      almacenamiento y a qué costo. El material presenta el concepto, no casos. -->
 :::
 
-<!-- pagina: 15 -->
+<!-- pagina: 19 -->
 
 ## Material preinoculado: microorganismos vivos con un objetivo
 
@@ -444,7 +444,7 @@ segura es la misma de siempre: **la etiqueta manda**.
      a la etiqueta y no da cifras. -->
 :::
 
-<!-- pagina: 16 -->
+<!-- pagina: 20 -->
 
 ## Compatibilidad: primero revisar, después mezclar
 
@@ -477,7 +477,7 @@ No le dice si el microorganismo murió ni si la planta va a resistir la mezcla.
 No reemplaza la etiqueta ni una prueba sobre unas pocas plantas.
 :::
 
-<!-- pagina: 17 -->
+<!-- pagina: 21 -->
 
 ## Trasplante: cuidar las raíces, la humedad y el tiempo
 
@@ -505,7 +505,7 @@ Cinco reglas, en orden:
      sombra. El material indica la regla pero no la cifra. -->
 :::
 
-<!-- pagina: 19 -->
+<!-- pagina: 23 -->
 
 ## La decisión económica no se toma con el precio de compra
 
@@ -553,7 +553,7 @@ cambiaron el clima, los precios y media docena de cosas más.
      testigo y número de plantas a contar para que la comparación sea válida. -->
 :::
 
-<!-- pagina: 20 -->
+<!-- pagina: 24 -->
 
 ## Ocho hábitos que protegen la inversión
 
@@ -580,7 +580,7 @@ lado: qué va a hacer exactamente, quién lo hace y en qué fecha. Un hábito si
 responsable y sin fecha no se adopta.
 :::
 
-<!-- pagina: 20 -->
+<!-- pagina: 24 -->
 
 ## Los cinco desafíos que hay que mirar de frente
 
@@ -606,7 +606,7 @@ testigo, un registro y una decisión tomada con datos.
 :::
 
 :::actividad
-**Cinco acciones para la próxima siembra.** Antes de cerrar el capítulo, escriba
+**Cinco acciones para la próxima siembra.** Antes de cerrar el módulo, escriba
 su plan en cinco líneas:
 
 1. Qué material necesita realmente su finca.
@@ -616,9 +616,9 @@ su plan en cinco líneas:
 5. En qué fechas va a contar: día 7, día 14 y día 30.
 :::
 
-<!-- pagina: 22 -->
+<!-- pagina: 26 -->
 
-## Resumen del capítulo
+## Resumen del módulo
 
 :::resumen
 1. El buen material de siembra cambia el punto de partida: material conocido, mejor arranque, menos reposición y cosecha más uniforme. No corrige drenaje, riego, nutrición ni sanidad mal manejados.

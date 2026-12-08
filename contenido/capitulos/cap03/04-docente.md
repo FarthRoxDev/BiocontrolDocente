@@ -6,13 +6,13 @@ estado: borrador
 duracion_min: 150
 ---
 
-# Edición docente — Capítulo 3
+# Edición docente — Módulo 3
 
 > **Aviso de datos pendientes.** `meta.yaml` tiene `datos_pendientes: true`.
-> Antes de dictar, buscar en los cinco archivos del capítulo los marcadores
+> Antes de dictar, buscar en los cinco archivos del módulo los marcadores
 > `<!-- FALTA: confirmar con el docente -->`. Mientras existan, **no dar
 > ningún umbral, dosis, número de plantas por recorrido ni secuencia de
-> grupos IRAC de viva voz**. En este capítulo el dato inventado más
+> grupos IRAC de viva voz**. En este módulo el dato inventado más
 > peligroso es el umbral: un productor que anota un número falso en su hoja
 > de registro lo usa toda la temporada y decide sobre él.
 
@@ -23,12 +23,12 @@ duracion_min: 150
 | | |
 |---|---|
 | **Duración** | 150 min (120 exposición · 20 ejercicios · 10 cierre) |
-| **Páginas del libro** | 6–37 (cuerpo) · 38–44 (ejercicios y clave) |
+| **Páginas del libro** | 65–96 (cuerpo) · 97–103 (ejercicios y clave) |
 | **Diapositivas** | 1–18, en `05-diapositivas.md` |
 | **Ejercicios** | 14, en `03-ejercicios.md` |
 | **Módulo del temario** | 3.1 — Monitoreo y control de insectos en la agricultura |
 
-### Riesgo pedagógico del capítulo
+### Riesgo pedagógico del módulo
 
 El riesgo no es que el grupo no entienda: es que entienda y **no cambie
 nada**. El productor sale convencido de que monitorear está bien y el lunes
@@ -38,9 +38,9 @@ aplicar le cuesta plata que ya tenía presupuestada.
 Por eso la clase se juega en dos páginas, y las dos tienen que dictarse
 completas aunque se caiga todo lo demás:
 
-- **Página 22 — el umbral de acción** (diapositiva 12). Es lo que separa
+- **Página 81 — el umbral de acción** (diapositiva 12). Es lo que separa
   decidir de reaccionar.
-- **Página 32 — rotar por modo de acción** (diapositiva 17). Es lo que
+- **Página 91 — rotar por modo de acción** (diapositiva 17). Es lo que
   evita que el productor crea que rotó porque cambió de marca.
 
 El segundo riesgo es de signo contrario: que alguien salga creyendo que el
@@ -51,20 +51,20 @@ voz alta en el tramo 82–90 min.
 ### Revisar con 48 horas de antelación
 
 1. **Barrer los marcadores `FALTA`.** Hay cuatro en `02-libro.md`: plantas o
-   puntos por recorrido (página 15), frecuencia de monitoreo en días
-   (página 16), umbrales de acción validados (página 22) y secuencia de
-   grupos IRAC con duración de ventanas (página 33). Hay uno más en el
+   puntos por recorrido (página 74), frecuencia de monitoreo en días
+   (página 75), umbrales de acción validados (página 81) y secuencia de
+   grupos IRAC con duración de ventanas (página 92). Hay uno más en el
    ejercicio 14. Decidir de antemano la respuesta: «ese número depende de
    plaga y cultivo, se lo confirmo con el docente del módulo; lo que sí
    puedo darle hoy es el criterio».
-2. **Averiguar los cultivos del grupo.** Todo el capítulo se vuelve concreto
+2. **Averiguar los cultivos del grupo.** Todo el módulo se vuelve concreto
    o abstracto según el ejemplo. Con hortalizas, hablar de trips en chile y
    mosca blanca en tomate. Con frutales, de barrenadores y de la revisión de
    tallos. Con granos, de masticadores y daño de raíces.
 3. **Conseguir trampas.** Una amarilla y una azul sin usar, y si es posible
    una ya expuesta en campo. La trampa usada vale más que veinte minutos de
    explicación: se pasa de mano en mano en el tramo 50–57.
-4. **Imprimir el Cuadro 4** (página 19) en tamaño carta, una copia por
+4. **Imprimir el Cuadro 4** (página 78) en tamaño carta, una copia por
    participante. Se llena en clase, no se mira.
 5. **Repasar la clave de `03-ejercicios.md`** contra la sección 5 de este
    documento. Las dos coinciden a la fecha; si se edita una, corregir la
@@ -94,7 +94,7 @@ Los tramos suman los 150 minutos de `meta.yaml` y coinciden con los minutos
 anotados en `:::notas` de `05-diapositivas.md`.
 
 ### 0–04 min · Apertura
-**Diapositiva 1 «Monitoreo y control de insectos» · libro página 7**
+**Diapositiva 1 «Monitoreo y control de insectos» · libro página 66**
 
 Idea única: *cada aplicación innecesaria cuesta tres veces.*
 
@@ -102,11 +102,11 @@ Pizarra: dos preguntas a mano alzada. «¿Cuántas aplicaciones de insecticida
 hizo el ciclo pasado?» — anotar tres números. «¿Cuántas de esas decidió
 después de contar algo?» — dejar que el silencio se note.
 
-Discusión: ninguna todavía. Mandarlos a leer los objetivos de la página 7 sin
+Discusión: ninguna todavía. Mandarlos a leer los objetivos de la página 66 sin
 desarrollarlos.
 
 ### 04–10 min · El proceso completo
-**Diapositiva 2 «No es una acción: es un proceso que se repite» · libro página 7**
+**Diapositiva 2 «No es una acción: es un proceso que se repite» · libro página 66**
 
 Idea única: *el manejo de insectos es un ciclo de seis etapas, no un
 disparo.*
@@ -119,7 +119,7 @@ Decir explícitamente que el MIP **no** busca eliminar todos los insectos.
 Discusión: «¿en cuál de esas seis cajas se salta usted normalmente?».
 
 ### 10–18 min · Daño, síntoma, signo y causa
-**Diapositiva 3 «Cuatro palabras que no son lo mismo» · libro página 8**
+**Diapositiva 3 «Cuatro palabras que no son lo mismo» · libro página 67**
 
 Idea única: *un síntoma aislado no identifica la causa.*
 
@@ -134,7 +134,7 @@ Discusión: «¿alguna vez aplicó insecticida y después resultó que era falta
 agua?». Siempre hay uno; dejarlo contar.
 
 ### 18–24 min · Tipos de daño
-**Diapositiva 4 «El insecto encontrado no siempre es el culpable» · libro página 9**
+**Diapositiva 4 «El insecto encontrado no siempre es el culpable» · libro página 68**
 
 Idea única: *el insecto que está encima puede ser el que estaba comiéndose a
 la plaga.*
@@ -146,33 +146,33 @@ Advertir que el Cuadro 1 es orientación, no identificación definitiva.
 Discusión: «¿quién ha matado una mariquita creyendo que era plaga?».
 
 ### 24–32 min · Dónde mirar · **actividad de campo**
-**Diapositiva 5 «El envés es el órgano que casi nadie revisa» · libro página 10**
+**Diapositiva 5 «El envés es el órgano que casi nadie revisa» · libro página 69**
 
 Idea única: *el envés concentra lo que importa, y es donde tampoco llega la
 gota de la aspersión.*
 
-Actividad de la página 10: diez plantas, seis órganos, un minuto por planta.
+Actividad de la página 69: diez plantas, seis órganos, un minuto por planta.
 Anotar solo el órgano y si fue daño, síntoma o signo. Si no se puede salir,
 hacerlo con plantas en maceta.
 
 Discusión al volver: «¿cuál es el órgano que usted nunca revisaba?».
 
 ### 32–38 min · La secuencia de diagnóstico
-**Diapositiva 6 «Primero mirar, después pensar» · libro página 12**
+**Diapositiva 6 «Primero mirar, después pensar» · libro página 71**
 
 Idea única: *el resultado es una causa probable, no un diagnóstico cerrado.*
 
 Pizarra: dibujar una raya entre los pasos 5 y 6 de la figura. Arriba
 «observar», abajo «pensar».
 
-Traer la página 11: patrón en el lote y antecedentes. Contar el ejemplo de
+Traer la página 70: patrón en el lote y antecedentes. Contar el ejemplo de
 los dos lotes de chile.
 
 Discusión: «¿cómo se reparte el último problema que tuvieron: una planta,
 focos, borde, filas?».
 
 ### 38–43 min · Qué es monitorear
-**Diapositiva 7 «Monitorear es mirar siempre igual» · libro página 13**
+**Diapositiva 7 «Monitorear es mirar siempre igual» · libro página 72**
 
 Idea única: *lo que da valor al monitoreo es poder comparar entre fechas.*
 
@@ -183,14 +183,14 @@ vuelta?». Nadie se ofende si el docente admite primero que lo segundo es lo
 normal.
 
 ### 43–50 min · El recorrido · **actividad**
-**Diapositiva 8 «La W no es una figura bonita» · libro página 14**
+**Diapositiva 8 «La W no es una figura bonita» · libro página 73**
 
 Idea única: *el recorrido existe para no quedarse en el borde.*
 
-Actividad de la página 14: cada quien dibuja su lote, traza la W con sus
+Actividad de la página 73: cada quien dibuja su lote, traza la W con sus
 paradas y marca en otro color los puntos de inspección dirigida.
 
-Traer la página 15: buscar huevos, larvas, ninfas, pupas visibles, exuvias e
+Traer la página 74: buscar huevos, larvas, ninfas, pupas visibles, exuvias e
 individuos parasitados, no solo adultos.
 
 **No improvisar:** el libro no fija cuántas plantas revisar ni cada cuántos
@@ -199,7 +199,7 @@ días. Si preguntan, anotarlo en la pizarra como pendiente del curso.
 Discusión: «¿por dónde entra usted al lote, y por qué siempre por ahí?».
 
 ### 50–57 min · Trampas
-**Diapositiva 9 «La amarilla abre el panorama; la azul afina la lectura de trips» · libro página 17**
+**Diapositiva 9 «La amarilla abre el panorama; la azul afina la lectura de trips» · libro página 76**
 
 Idea única: *la trampa detecta actividad; la planta confirma la infestación.*
 
@@ -207,14 +207,14 @@ Material físico: pasar la trampa amarilla, la azul y la expuesta.
 
 Pizarra: escribir la regla de oro y **dejarla escrita el resto de la clase**.
 
-Traer la página 18: constantes de instalación y los seis datos de cada
+Traer la página 77: constantes de instalación y los seis datos de cada
 lectura. Contar el ejemplo del tomate.
 
 Discusión: «si la trampa sube y la planta está limpia, ¿qué hace usted el
 lunes?».
 
 ### 57–63 min · La hoja de registro · **actividad**
-**Diapositiva 10 «Si cambia la unidad, perdió la serie» · libro página 19**
+**Diapositiva 10 «Si cambia la unidad, perdió la serie» · libro página 78**
 
 Idea única: *cambiar la unidad entre fechas destruye la serie.*
 
@@ -226,7 +226,7 @@ Señalar la columna «Acción» de la fila de ejemplo: dice *aumentar monitoreo*
 Discusión: «¿quién llena esta hoja cuando usted no está en la finca?».
 
 ### 63–68 min · Tendencia
-**Diapositiva 11 «Las dos terminan en 12 y no significan lo mismo» · libro página 20**
+**Diapositiva 11 «Las dos terminan en 12 y no significan lo mismo» · libro página 79**
 
 Idea única: *la pregunta no es cuántos hay, sino si suben o bajan.*
 
@@ -239,7 +239,7 @@ perforada.
 Discusión: «¿cómo sabe usted si lo que aplicó la vez pasada funcionó?».
 
 ### 68–75 min · El umbral de acción — **núcleo 1**
-**Diapositiva 12 «Si se lleva una sola página, que sea esta» · libro página 22**
+**Diapositiva 12 «Si se lleva una sola página, que sea esta» · libro página 81**
 
 Idea única: *el umbral de acción va por debajo del nivel de daño económico,
 porque hay que actuar antes de la pérdida.*
@@ -254,21 +254,21 @@ Discusión: «¿qué nivel de daño aguanta su comprador antes de castigarle el
 precio?». Esa respuesta es parte del umbral y la tienen ellos, no el docente.
 
 ### 75–82 min · La matriz de decisión
-**Diapositiva 13 «De seis situaciones, una sola termina en aplicar» · libro página 23**
+**Diapositiva 13 «De seis situaciones, una sola termina en aplicar» · libro página 82**
 
 Idea única: *casi todas las lecturas terminan en seguir mirando.*
 
 Pizarra: leer el Cuadro 5 fila por fila y que el grupo cuente las respuestas
 que son «aplicar». Es una.
 
-Traer la página 21: etapa crítica, clima y benéficos como ausentes, escasos,
-moderados o abundantes. Y la página 24: después de intervenir, volver a
+Traer la página 80: etapa crítica, clima y benéficos como ausentes, escasos,
+moderados o abundantes. Y la página 83: después de intervenir, volver a
 monitorear.
 
 Discusión: «¿cuántos benéficos vieron ustedes en la actividad de hoy?».
 
 ### 82–90 min · MIP por niveles
-**Diapositiva 14 «Se empieza por arriba y se baja solo si hace falta» · libro página 25**
+**Diapositiva 14 «Se empieza por arriba y se baja solo si hace falta» · libro página 84**
 
 Idea única: *se baja de nivel solo cuando el anterior no alcanza.*
 
@@ -276,26 +276,26 @@ Decir en voz alta las tres confusiones: el MIP no es eliminar todos los
 insectos, no es usar varios productos y no es aplicar distintos insecticidas
 de rutina. Y aclarar lo contrario: el químico es el nivel 4, es legítimo.
 
-Recorrer niveles 1, 2 y 3 (páginas 26 y 27), incluyendo la advertencia de que
+Recorrer niveles 1, 2 y 3 (páginas 85 y 86), incluyendo la advertencia de que
 «biológico» no es automáticamente inocuo.
 
 Discusión: «¿cuál medida del nivel 1 o 2 podrían hacer este mes sin comprar
 nada?».
 
 ### 90–97 min · Control químico responsable
-**Diapositiva 15 «Cuatro condiciones antes de aplicar, no tres» · libro página 28**
+**Diapositiva 15 «Cuatro condiciones antes de aplicar, no tres» · libro página 87**
 
 Idea única: *las cuatro condiciones se cumplen juntas o no se aplica.*
 
 Pizarra: las cuatro numeradas. Pedir que digan qué tendrían que poder
 contestar en cada una.
 
-Usar la lista de verificación de polinizadores de la página 28.
+Usar la lista de verificación de polinizadores de la página 87.
 
 Discusión: «¿quién ha aplicado con el cultivo en flor?».
 
 ### 97–105 min · Cómo se selecciona la resistencia
-**Diapositiva 16 «La que cambia es la población, no el producto» · libro página 29**
+**Diapositiva 16 «La que cambia es la población, no el producto» · libro página 88**
 
 Idea única: *la resistencia es heredable y ocurre en la población, no en el
 producto.*
@@ -303,14 +303,14 @@ producto.*
 Pizarra: dibujar diez insectos, tachar ocho, y preguntar quiénes dejan
 descendencia. Repetir el dibujo tres veces: así se ve la selección.
 
-Traer la página 30 (Cuadro 6): antes de sospechar resistencia hay cinco
+Traer la página 89 (Cuadro 6): antes de sospechar resistencia hay cinco
 causas que descartar.
 
 Discusión: «¿a alguien le dejó de funcionar un producto que antes le
 servía?».
 
 ### 105–115 min · Rotación por modo de acción — **núcleo 2**
-**Diapositiva 17 «Cambiar de marca no es cambiar de modo de acción» · libro página 32**
+**Diapositiva 17 «Cambiar de marca no es cambiar de modo de acción» · libro página 91**
 
 Idea única: *la columna que decide es el grupo IRAC, no el nombre del
 producto.*
@@ -322,7 +322,7 @@ hallazgo.
 Pizarra: el Cuadro 7, tapando la columna IRAC. Preguntar si esa productora
 rotó. Destapar la columna.
 
-Traer la página 34: dosis de etiqueta, cobertura que simula resistencia, y
+Traer la página 93: dosis de etiqueta, cobertura que simula resistencia, y
 mezclas que no garantizan nada.
 
 **No improvisar** la secuencia de grupos ni la duración de ventanas.
@@ -331,17 +331,17 @@ Discusión: «¿cuántos de ustedes pueden decirme hoy el grupo IRAC del último
 producto que aplicaron?».
 
 ### 115–120 min · Ante la sospecha de resistencia
-**Diapositiva 18 «Subir la dosis y mezclar a ojo empeora todo» · libro página 35**
+**Diapositiva 18 «Subir la dosis y mezclar a ojo empeora todo» · libro página 94**
 
 Idea única: *cambiar de modo de acción es el paso 7, no el primero.*
 
 Señalar que los pasos 3, 4 y 5 de la Figura 6 son las mismas situaciones del
-Cuadro 6. Leer la fórmula de la página 36 en voz alta.
+Cuadro 6. Leer la fórmula de la página 95 en voz alta.
 
 Discusión: «¿qué hizo usted la última vez que un producto le falló?».
 
 ### 120–140 min · Ejercicios
-**Libro páginas 38–44**
+**Libro páginas 97–103**
 
 Repartir por bloques, no todos a la vez:
 
@@ -355,9 +355,9 @@ El ejercicio 14 (cálculo) se deja de tarea si el tiempo aprieta: es el único
 que se puede resolver solo con el libro.
 
 ### 140–150 min · Cierre
-**Diapositiva 18 proyectada · libro página 37**
+**Diapositiva 18 proyectada · libro página 96**
 
-Repasar el resumen de la página 37 y pedir **tres compromisos escritos** en
+Repasar el resumen de la página 96 y pedir **tres compromisos escritos** en
 el libro, uno por línea:
 
 1. la ruta de monitoreo que va a repetir todas las semanas,
@@ -379,7 +379,7 @@ selección.
 | **Recorrer solo el borde y el camino** | La ruta siempre entra por el portón y no pasa del primer surco | Tramo 43–50: dibujar la W sobre el propio lote y marcar las paradas. El borde queda como inspección dirigida, no como muestreo |
 | **Revisar solo las plantas que se ven feas** | «Revisé seis matas, todas malas» | Tramo 43–50: explicar que eso sobreestima la incidencia. Criterio constante de selección, no selección por aspecto |
 | **No voltear la hoja** | Conteos bajos de mosca blanca y trips, y aplicaciones que «no pegan» | Tramo 24–32, con lupa en la mano. Unir con la cobertura: si no se ve el envés, tampoco lo moja la gota |
-| **Confundir captura de trampa con infestación** | Aplicación general después de una lectura alta de trampa | Tramo 50–57: regla de oro en la pizarra y el ejemplo del tomate de la página 18 |
+| **Confundir captura de trampa con infestación** | Aplicación general después de una lectura alta de trampa | Tramo 50–57: regla de oro en la pizarra y el ejemplo del tomate de la página 77 |
 | **Cambiar la unidad entre fechas** | Un cuaderno con «mucho bicho», después «12», después «la mitad del lote» | Tramo 57–63: llenar el Cuadro 4 y comprometerse a una unidad por plaga |
 | **Decidir con un dato aislado** | Se aplica por el número de hoy, sin mirar las lecturas anteriores | Tramo 63–68: las dos series que terminan en 12 |
 | **Inventar un umbral** | Un número redondo, siempre el mismo, para todas las plagas y todos los cultivos | Tramo 68–75: decir que ni el docente lo tiene validado todavía, y pasar al criterio de seis elementos |
@@ -387,7 +387,7 @@ selección.
 | **Creer que cambiar de marca es rotar** | Tres facturas distintas y el mismo grupo IRAC | Tramo 105–115 con las etiquetas en la mano y el Cuadro 7 tapado |
 | **Subir la dosis cuando el producto falla** | Doble dosis «porque ya no le hace» | Tramo 115–120: la dosis es la de la etiqueta; subirla no mejora el control y agrava la resistencia |
 | **Creer que lo biológico no tiene riesgo** | Bioplaguicida aplicado en plena floración sin ninguna precaución | Tramo 82–90: efectos subletales sobre polinizadores; eficacia, selectividad y riesgo para toda herramienta |
-| **No volver a monitorear después de aplicar** | No se sabe si funcionó; el año siguiente se repite igual | Tramo 75–82, página 24: la evaluación es la sexta caja de la Figura 1 |
+| **No volver a monitorear después de aplicar** | No se sabe si funcionó; el año siguiente se repite igual | Tramo 75–82, página 83: la evaluación es la sexta caja de la Figura 1 |
 
 ---
 
@@ -421,7 +421,7 @@ selección.
 Coinciden con la clave de `03-ejercicios.md`. Si se edita una, corregir la
 otra en la misma sesión.
 
-### 1. Daño, síntoma y causa *(página 8)* — **b)**
+### 1. Daño, síntoma y causa *(página 67)* — **b)**
 
 Hojas amarillas son una **respuesta observable de la planta**: un síntoma. No
 es signo, porque no hay ningún elemento que relacione el problema con un
@@ -429,14 +429,14 @@ organismo; no es daño, porque no hay alteración física atribuida a un agente
 dañino identificado; y desde luego no es la causa.
 
 - a) es el error de leer el síntoma como prueba de plaga chupadora. Es el
-  error más caro del capítulo.
+  error más caro del módulo.
 - c) confunde síntoma con daño de masticación.
 - d) confunde la manifestación con su origen.
 
 **Dónde se tranca el grupo:** en la diferencia entre daño y síntoma. Ayuda
 decir que el daño lo *hace* alguien y el síntoma lo *pone* la planta.
 
-### 2. El insecto encontrado *(página 9)* — **c)**
+### 2. El insecto encontrado *(página 68)* — **c)**
 
 Encontrar un insecto sobre una planta no demuestra que sea el responsable.
 El paso 6 de la secuencia de diagnóstico es justamente verificar la
@@ -446,7 +446,7 @@ concordancia entre organismo y daño.
 - b) es el reflejo de aplicar sin diagnóstico.
 - d) es la creencia de que todo adulto visible es plaga.
 
-### 3. Para qué sirve el recorrido en W *(página 14)* — **b)**
+### 3. Para qué sirve el recorrido en W *(página 73)* — **b)**
 
 El propósito es evitar que la evaluación se limite a bordes, caminos y puntos
 de acceso fácil.
@@ -455,7 +455,7 @@ de acceso fácil.
 - c) es el error de muestrear por aspecto, que sobreestima la incidencia.
 - d) es la lectura literal de la figura, que el libro descarta expresamente.
 
-### 4. Trampa amarilla o azul *(página 17)* — **b)**
+### 4. Trampa amarilla o azul *(página 76)* — **b)**
 
 La azul es de monitoreo más dirigido, con mayor atractivo para determinados
 trips. La amarilla es de amplio espectro y sirve cuando todavía no se sabe
@@ -465,7 +465,7 @@ qué hay.
 - c) niega el Cuadro 3 completo.
 - d) contradice la regla de oro: las trampas no sustituyen la planta.
 
-### 5. Umbral de acción *(página 22)* — **b)**
+### 5. Umbral de acción *(página 81)* — **b)**
 
 El umbral de acción es el nivel en el cual debe iniciarse una acción **para
 evitar** que la población alcance el nivel de daño económico. Va, por
@@ -479,7 +479,7 @@ definición, por debajo.
 **Dónde se tranca el grupo:** querer un número. Repetir que cuando no hay
 umbral validado no se inventa; se usa el criterio de campo.
 
-### 6. Rotación real *(página 32)* — **c)**
+### 6. Rotación real *(página 91)* — **c)**
 
 Dos productos con ingredientes activos distintos pueden pertenecer al mismo
 grupo IRAC y ejercer una presión de selección semejante.
@@ -487,7 +487,7 @@ grupo IRAC y ejercer una presión de selección semejante.
 - a) es exactamente el error que el Cuadro 7 desmonta.
 - b) y d) son criterios de compra, no de manejo de resistencia.
 
-### 7. Diagnóstico y monitoreo *(páginas 8 a 18)*
+### 7. Diagnóstico y monitoreo *(páginas 67 a 77)*
 
 - **a) Falso.** Un síntoma aislado no identifica la causa: agentes
   infecciosos y no infecciosos producen manifestaciones semejantes.
@@ -501,7 +501,7 @@ grupo IRAC y ejercer una presión de selección semejante.
 - **e) Verdadero.** Encontrar distintos estados ayuda a determinar si la
   población está establecida y reproduciéndose.
 
-### 8. Decisión, MIP y resistencia *(páginas 22 a 34)*
+### 8. Decisión, MIP y resistencia *(páginas 81 a 93)*
 
 - **a) Falso.** Cuando no existe un umbral validado **no debe inventarse un
   número**: se usa criterio práctico de campo con tendencia, daño reciente,
@@ -518,7 +518,7 @@ grupo IRAC y ejercer una presión de selección semejante.
 **Dónde se tranca el grupo:** en c). Cuesta aceptar que un producto biológico
 tenga riesgo. Volver sobre «eficacia, selectividad y riesgo».
 
-### 9. Lo que se ve y el tipo de daño *(página 9)* — **a-3, b-1, c-4, d-2, e-5**
+### 9. Lo que se ve y el tipo de daño *(página 68)* — **a-3, b-1, c-4, d-2, e-5**
 
 Raspado y succión deja áreas plateadas o bronceadas; masticación deja bordes
 consumidos y agujeros; minado deja galerías dentro de la hoja; succión
@@ -529,7 +529,7 @@ en tallos, ramas, frutos o semillas.
 práctica es **dónde**: el minado va dentro de la hoja, el barrenado en
 tejidos leñosos, frutos o semillas.
 
-### 10. Nivel del MIP y medida *(páginas 25 a 28)* — **a-2, b-3, c-1, d-4**
+### 10. Nivel del MIP y medida *(páginas 84 a 87)* — **a-2, b-3, c-1, d-4**
 
 Mallas y embolsado son físicos (nivel 2); liberar parasitoides es biológico
 aumentativo (nivel 3); fecha de siembra y material sano son culturales
@@ -540,7 +540,7 @@ polinizadores es el nivel 4.
 herramienta de monitoreo como entre los métodos físicos del nivel 2. Las dos
 cosas son correctas: depende de si se usan para contar o para capturar.
 
-### 11. Lectura del monitoreo y respuesta *(página 23)* — **a-3, b-1, c-2, d-5, e-4**
+### 11. Lectura del monitoreo y respuesta *(página 82)* — **a-3, b-1, c-2, d-5, e-4**
 
 Es el Cuadro 5 fila por fila. Capturas altas sin daño confirmado →
 intensificar inspección directa. Población baja y estable con benéficos →
@@ -549,7 +549,7 @@ Población alta pero disminuyendo con benéficos abundantes → confirmar
 tendencia antes de intervenir. Población creciente + daño creciente + etapa
 crítica → considerar una medida MIP.
 
-### 12. El recorrido de don Rafael *(páginas 11 a 19)*
+### 12. El recorrido de don Rafael *(páginas 70 a 78)*
 
 Cinco errores, con su corrección:
 
@@ -573,7 +573,7 @@ escapan los dos de comparabilidad (3 y 4), que son los que de verdad arruinan
 la serie. Si no salen, preguntar: «¿puede don Rafael comparar la semana uno
 con la semana dos?».
 
-### 13. La mosca blanca que no se muere *(páginas 30 a 35)*
+### 13. La mosca blanca que no se muere *(páginas 89 a 94)*
 
 **a)** Porque los tres productos son del **grupo IRAC 4A**: ingredientes
 activos distintos pueden compartir modo de acción y ejercer la misma presión
@@ -597,7 +597,7 @@ confirmación especializada si persiste.
 **Dónde se tranca el grupo:** en b). Tienden a contestar «cambiar de
 producto», que es el paso 7, no una verificación previa.
 
-### 14. Mantener la serie comparable *(páginas 19 y 20)*
+### 14. Mantener la serie comparable *(páginas 78 y 79)*
 
 **a)** (14 + 20 + 11 + 19) ÷ 4 = 64 ÷ 4 = **16 adultos/trampa/7 días**.
 
@@ -636,9 +636,9 @@ Orden de recorte, de lo primero que se cae a lo último:
 
 **Lo que no se recorta nunca:**
 
-- **Tramo 68–75, página 22, umbral de acción.** Sin eso el capítulo no
+- **Tramo 68–75, página 81, umbral de acción.** Sin eso el módulo no
   cambia ninguna decisión.
-- **Tramo 105–115, página 32, rotación por modo de acción.** Es lo único que
+- **Tramo 105–115, página 91, rotación por modo de acción.** Es lo único que
   frena la resistencia, y es información que no está en ninguna otra parte
   del curso.
 - **La actividad del recorrido en W** (43–50). Es lo único que el productor
@@ -653,18 +653,18 @@ Orden de recorte, de lo primero que se cae a lo último:
 Empezando por los marcadores `FALTA`:
 
 - [ ] **Umbrales de acción validados** por plaga y cultivo, con unidad y
-      valor, para los cultivos del curso. *(página 22; es el pendiente más
-      grave del capítulo: el temario 3.1.3 pide «umbrales de campo» y el
+      valor, para los cultivos del curso. *(página 81; es el pendiente más
+      grave del módulo: el temario 3.1.3 pide «umbrales de campo» y el
       material entrega el concepto sin números)*
 - [ ] **Número de plantas o puntos por recorrido**, por cultivo o por tamaño
-      de lote. *(página 15; el temario 3.1.2 pide monitoreo práctico y el
+      de lote. *(página 74; el temario 3.1.2 pide monitoreo práctico y el
       material dice expresamente que no existe cantidad universal)*
 - [ ] **Frecuencia de monitoreo en días**, al menos un rango por etapa
-      fenológica. *(página 16)*
+      fenológica. *(página 75)*
 - [ ] **Secuencia concreta de grupos IRAC** y duración de las ventanas o
-      bloques, para las plagas principales del curso. *(página 33; el temario
+      bloques, para las plagas principales del curso. *(página 92; el temario
       3.1.4 pide «rotación por modo de acción»)*
-- [ ] **Docente revisor del capítulo.** `meta.yaml` atribuye el material al
+- [ ] **Docente revisor del módulo.** `meta.yaml` atribuye el material al
       Dr. Randall Chacón Cerdas y mantiene `docente_revisor: null`: falta
       confirmar quién revisa la versión final.
 - [ ] **Lista de enemigos naturales frecuentes** en los cultivos del curso,

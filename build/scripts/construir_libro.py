@@ -691,7 +691,7 @@ def main(argv=None) -> int:
         "numero": meta.get("numero", f"{numero_int:02d}"),
         "modulo": str(meta.get("modulo", "")) or None,
         "numero_int": numero_int,
-        "titulo": meta.get("titulo", f"Capítulo {numero_int}"),
+        "titulo": meta.get("titulo", f"Módulo {numero_int}"),
         "bajada": meta.get("bajada") or meta.get("subtitulo", ""),
         "docente": meta.get("docente") or meta.get("autor", ""),
         "duracion": meta.get("duracion", ""),
@@ -829,7 +829,7 @@ def main(argv=None) -> int:
         buscados = [
             ("creditos", "Créditos de la edición"),
             ("apertura", capitulo["titulo"]),
-            ("resumen", "Resumen del capítulo"),
+            ("resumen", "Resumen del módulo"),
             ("ejercicios", f"Ejercicios del módulo {capitulo['modulo'] or capitulo['numero']}"),
             ("clave", "Clave de respuestas"),
             ("clave-respuestas", "Clave de respuestas"),

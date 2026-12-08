@@ -2,7 +2,7 @@
 capitulo: 1
 modulo: "4"
 titulo: "Biofertilización y micorrizas"
-pagina_inicio: 4
+pagina_inicio: 129
 estado: borrador
 ---
 
@@ -10,23 +10,23 @@ estado: borrador
      delante). Son orientativas: tras construir, ajustarlas con
      salidas/libro/cap01-paginas.json. No anidar comentarios HTML aqui. -->
 
-<!-- pagina: 4 -->
+<!-- pagina: 129 -->
 
 # Biofertilización y micorrizas
 
 Usted ya sabe lo que cuesta un saco de fertilizante, y sabe que cada año cuesta
-más. Lo que este capítulo le propone no es dejar de fertilizar: es poner a
+más. Lo que este módulo le propone no es dejar de fertilizar: es poner a
 trabajar a los organismos que ya viven en su suelo para que la planta aproveche
 mejor lo que usted aplica, y para que parte de ese gasto se lo ahorre.
 
 Los biofertilizantes no son abono. Son organismos vivos. Y como todo lo que está
 vivo, se mueren si uno los trata mal: si los mezcla en el tanque con lo que no
 debe, si los guarda al sol, si los aplica tarde. Por eso la mitad de este
-capítulo no habla de qué comprar, sino de **cuándo y con qué no mezclarlo**. Ahí
+módulo no habla de qué comprar, sino de **cuándo y con qué no mezclarlo**. Ahí
 es donde se gana o se pierde la plata.
 
 :::objetivos
-Al terminar este capítulo, usted podrá:
+Al terminar este módulo, usted podrá:
 
 - Explicar con sus palabras qué es un biofertilizante y en qué se diferencia de un fertilizante químico.
 - Distinguir los cuatro grupos principales: micorrizas, fijadores de nitrógeno, solubilizadores de fósforo y promotores del crecimiento.
@@ -36,7 +36,7 @@ Al terminar este capítulo, usted podrá:
 - Leer la etiqueta de un biofertilizante y detectar si vale lo que cuesta.
 :::
 
-<!-- pagina: 4 -->
+<!-- pagina: 129 -->
 
 ## Qué es un biofertilizante
 
@@ -46,7 +46,7 @@ Una vez ahí, esos organismos colonizan la zona de la raíz, y algunos entran
 dentro de los tejidos de la planta. Lo que hacen es mejorar la captación de
 nutrientes, sobre todo nitrógeno, fósforo y potasio.
 
-Fíjese en la diferencia, porque es la clave de todo el capítulo:
+Fíjese en la diferencia, porque es la clave de todo el módulo:
 
 > Un fertilizante **aporta** el nutriente.
 > Un biofertilizante **no aporta el nutriente: lo pone a disposición.**
@@ -73,7 +73,7 @@ pueden llamarse igual y no ser lo mismo: lo que manda es la etiqueta, no el
 nombre comercial.
 :::
 
-<!-- pagina: 5 -->
+<!-- pagina: 130 -->
 
 ## Por qué se está usando cada vez más
 
@@ -107,7 +107,7 @@ aplique bien. Tómelos como «hasta dónde puede llegar esto», no como «esto e
 que va a pasar». Si un vendedor se los garantiza, desconfíe.
 :::
 
-<!-- pagina: 6 -->
+<!-- pagina: 131 -->
 
 ## Los cuatro grupos
 
@@ -135,7 +135,7 @@ la planta. Por eso las formulaciones que combinan varias especies responden
 mejor que las de una sola.
 :::
 
-<!-- pagina: 7 -->
+<!-- pagina: 132 -->
 
 ## Micorrizas: el hongo que explora donde la raíz no llega
 
@@ -153,7 +153,7 @@ No es que el hongo fabrique fósforo: es que **llega a donde la raíz no llega**
 :::glosario
 **Micorriza.** Asociación entre un hongo del suelo y la raíz de una planta, en la que los dos salen ganando.
 
-**Biotrofo obligado.** Organismo que no puede vivir solo: necesita estar pegado a una raíz viva para completar su ciclo. Las micorrizas lo son, y de ahí sale la consecuencia práctica más importante del capítulo.
+**Biotrofo obligado.** Organismo que no puede vivir solo: necesita estar pegado a una raíz viva para completar su ciclo. Las micorrizas lo son, y de ahí sale la consecuencia práctica más importante del módulo.
 :::
 
 :::precaucion
@@ -167,7 +167,7 @@ Además de los nutrientes, las micorrizas le ayudan a la planta a aguantar
 condiciones adversas y le activan el sistema inmune. Es decir: la planta
 micorrizada resiste mejor el estrés, no solo come mejor.
 
-<!-- pagina: 8 -->
+<!-- pagina: 133 -->
 
 ## Qué micorriza viene en el producto
 
@@ -196,7 +196,7 @@ otros microorganismos benéficos, responden mejor que las de una sola. Si está
 comparando dos productos de precio parecido, ese es un criterio a favor.
 :::
 
-<!-- pagina: 9 -->
+<!-- pagina: 134 -->
 
 ## Fijadores de nitrógeno: tomarlo del aire
 
@@ -230,7 +230,7 @@ libre o asociativos pueden aplicarse al trasplante. Si la etiqueta no dice de
 cuál es, pregunte antes de comprar.
 :::
 
-<!-- pagina: 9 -->
+<!-- pagina: 134 -->
 
 ## Solubilizadores de fósforo: liberar el que está bajo llave
 
@@ -263,7 +263,7 @@ Varios géneros aparecen en más de una lista. *Azospirillum* fija nitrógeno
 comerciales lo incluyen: hace tres trabajos a la vez.
 :::
 
-<!-- pagina: 10 -->
+<!-- pagina: 135 -->
 
 ## PGPR: las bacterias que mandan señales
 
@@ -291,7 +291,7 @@ durante el ciclo: cada 15 a 30 días, según el producto y el cultivo. Los otros
 tres se aplican sobre todo al inicio.
 :::
 
-<!-- pagina: 11 -->
+<!-- pagina: 136 -->
 
 ## Presentaciones comerciales
 
@@ -369,7 +369,7 @@ Note el patrón: salvo las micorrizas, **casi todo lo que se consigue aquí es
 líquido**. Por eso el cuidado del calor no es un detalle: vale para casi
 todo lo que usted va a encontrar en el mostrador.
 
-<!-- pagina: 13 -->
+<!-- pagina: 138 -->
 
 ## Cuándo aplicar cada grupo
 
@@ -392,7 +392,7 @@ cómo** se aplica.
 Note el patrón: **los cuatro grupos se aplican temprano.** Si ya va por media
 cosecha y nunca inoculó, el momento se pasó para tres de los cuatro.
 
-<!-- pagina: 14 -->
+<!-- pagina: 139 -->
 
 ## Consideraciones por grupo
 
@@ -429,11 +429,11 @@ no los invalida: lo que hay que buscar es evidencia de que funcionaron en un
 cultivo como el suyo y en **condiciones parecidas** a las suyas.
 :::
 
-<!-- pagina: 15 -->
+<!-- pagina: 140 -->
 
 ## Con qué no se puede mezclar
 
-Si de este capítulo se lleva una sola página, que sea esta. Un biofertilizante
+Si de este módulo se lleva una sola página, que sea esta. Un biofertilizante
 mal mezclado no rinde menos: **no rinde nada**, y usted pagó por él igual.
 
 :::tabla{titulo="Compatibilidad con otros insumos"}
@@ -469,7 +469,7 @@ Y una que sorprende: **fósforo alto mata la micorriza**. No porque la envenene,
 sino porque la planta deja de necesitarla y corta la sociedad.
 :::
 
-<!-- pagina: 16 -->
+<!-- pagina: 141 -->
 
 ## Cómo reconocer un producto de buena calidad
 
@@ -510,7 +510,7 @@ y cuánto le queda de vida. El primero no le permite verificar nada. Al mismo
 precio, no son el mismo producto.
 :::
 
-<!-- pagina: 17 -->
+<!-- pagina: 142 -->
 
 ## Antes de comprar
 
@@ -537,9 +537,9 @@ Cuente cuántas casillas quedaron vacías. Esa cuenta es la calidad de la
 información que le están vendiendo.
 :::
 
-<!-- pagina: 19 -->
+<!-- pagina: 144 -->
 
-## Resumen del capítulo
+## Resumen del módulo
 
 :::resumen
 1. Un biofertilizante no aporta el nutriente: lo pone a disposición de la planta. Es un organismo vivo, no un abono.

@@ -6,10 +6,10 @@ estado: borrador
 duracion_min: 90
 ---
 
-# Edición docente — Capítulo 5
+# Edición docente — Módulo 5
 
 > **Aviso de datos pendientes.** `meta.yaml` tiene `datos_pendientes: true`.
-> Antes de dictar, buscar en los cinco archivos del capítulo los marcadores
+> Antes de dictar, buscar en los cinco archivos del módulo los marcadores
 > `<!-- FALTA: confirmar con el docente -->`. Mientras existan, **no dar de
 > viva voz ninguna concentración de desinfectante, pH, temperatura de
 > almacenamiento ni tiempo de contacto**: decir «lo manda el producto
@@ -24,7 +24,7 @@ duracion_min: 90
 | | |
 |---|---|
 | **Duración** | 90 min (55 exposición · 25 ejercicios · 10 cierre) |
-| **Páginas del libro** | 4–21 (cuerpo) · 22–28 (ejercicios y clave) |
+| **Páginas del libro** | 104–121 (cuerpo) · 122–128 (ejercicios y clave) |
 | **Diapositivas** | 1–18, en `05-diapositivas.md` |
 | **Ejercicios** | 14, en `03-ejercicios.md` |
 | **Módulo del temario** | 3.2 — Tratamientos poscosecha |
@@ -32,9 +32,9 @@ duracion_min: 90
 ### Revisar con 48 horas de antelación
 
 1. **Barrer los marcadores `FALTA`.** Hay tres, y los tres son numéricos:
-   índices de madurez por cultivo (página 9), concentración/pH/tiempo de
-   contacto bajo normativa nacional (página 12), y temperaturas, humedades y
-   tiempos máximos de almacenamiento por cultivo (página 14). Decidir de
+   índices de madurez por cultivo (página 109), concentración/pH/tiempo de
+   contacto bajo normativa nacional (página 112), y temperaturas, humedades y
+   tiempos máximos de almacenamiento por cultivo (página 114). Decidir de
    antemano la respuesta para cuando pregunten — y van a preguntar, sobre todo
    por el cloro. La respuesta correcta es: «el material cita el rango general de
    la guía de FDA y dice expresamente que no es una receta universal; lo
@@ -44,9 +44,9 @@ duracion_min: 90
    si lavan por inmersión, por aspersión o no lavan. El bloque del agua
    (diapositivas 8 y 9) se dicta distinto en cada caso, y si el grupo no lava,
    el peso se corre hacia manipulación y frío.
-3. **Leer de corrido las páginas 11 y 12.** Son el centro del capítulo. Hay que
+3. **Leer de corrido las páginas 111 y 112.** Son el centro del módulo. Hay que
    poder dictarlas sin el libro en la mano.
-4. **Conseguir el material físico.** Este capítulo se enseña con cosas sobre la
+4. **Conseguir el material físico.** Este módulo se enseña con cosas sobre la
    mesa: cajas, agua sucia, fruta dañada. Sin eso se vuelve una charla.
 5. **Repasar la clave de `03-ejercicios.md`** contra la sección 5 de este
    documento. A la fecha coinciden; si se edita una, corregir la otra en la
@@ -70,10 +70,10 @@ Sacados de `meta.yaml: materiales_clase`.
       Se llenan en clase, en el tramo 81–86 min.
 - [ ] **Calculadora o celular** para el ejercicio 14.
 
-### Riesgo pedagógico del capítulo
+### Riesgo pedagógico del módulo
 
-El riesgo de este capítulo es que **el grupo se enamore del cuarto frío**. En
-cuanto aparece la tabla de inversión (diapositiva 13, página 16), la
+El riesgo de este módulo es que **el grupo se enamore del cuarto frío**. En
+cuanto aparece la tabla de inversión (diapositiva 13, página 116), la
 conversación se va hacia lo que no pueden comprar, y la clase termina con la
 sensación de que sin plata no hay nada que hacer. Es exactamente lo contrario de
 lo que el material dice.
@@ -91,13 +91,13 @@ improvisar bajo presión de grupo.
 ## 2. Guion de clase (90 min)
 
 ### 0–04 min · Apertura
-**Diapositiva 1** («Tratamientos poscosecha», portada) · **Libro, página 4**
+**Diapositiva 1** («Tratamientos poscosecha», portada) · **Libro, página 104**
 
 **Idea única:** la poscosecha no mejora el producto, solo lo conserva.
 
 Pregunta a mano alzada: «¿cuánto producto pierde usted entre el portón de la
 finca y el mercado?». Anotar tres cifras en la pizarra y dejarlas ahí **toda la
-clase**: se vuelve a ellas en el cierre. Mandarlos a la página 4 y leer los
+clase**: se vuelve a ellas en el cierre. Mandarlos a la página 104 y leer los
 objetivos sin desarrollarlos.
 
 **Pregunta de discusión:** «¿esa pérdida la tienen medida o es una impresión?».
@@ -105,7 +105,7 @@ objetivos sin desarrollarlos.
 ---
 
 ### 04–09 min · Las tres causas del daño
-**Diapositiva 2** («Tres causas, y una no se ve») · **Libro, página 5**
+**Diapositiva 2** («Tres causas, y una no se ve») · **Libro, página 105**
 
 **Idea única:** el daño de manipulación es latente — se empaca invisible.
 
@@ -113,7 +113,7 @@ Pasar las tres piezas de producto dañado por las filas. Que cada grupo diga qu�
 ve. Con la magullada, preguntar si la habrían empacado: casi siempre dicen que
 sí. Ahí entra el concepto de daño latente.
 
-Señalar la conexión insecto → herida → hongo. Glosario de la página 5.
+Señalar la conexión insecto → herida → hongo. Glosario de la página 105.
 
 **Pregunta de discusión:** «¿a quién le han devuelto fruta que salió sana de la
 bodega?».
@@ -121,7 +121,7 @@ bodega?».
 ---
 
 ### 09–13 min · El árbol de decisión
-**Diapositiva 3** («Si duda, no adivine: aísle») · **Libro, página 6**
+**Diapositiva 3** («Si duda, no adivine: aísle») · **Libro, página 106**
 
 **Idea única:** la rama «Duda» es una respuesta válida, no una derrota.
 
@@ -136,7 +136,7 @@ Cuadro 1 de la misma página, que da la primera medida para cada observación.
 ---
 
 ### 13–17 min · Registro y trazabilidad
-**Diapositiva 4** («Un diagnóstico sin registro es una opinión») · **Libro, página 7**
+**Diapositiva 4** («Un diagnóstico sin registro es una opinión») · **Libro, página 107**
 
 **Idea única:** sin lote identificado no se puede probar que una mejora funcionó.
 
@@ -150,7 +150,7 @@ usted saber de qué parcela salió y quién lo manejó?».
 ---
 
 ### 17–22 min · Los seis puntos críticos
-**Diapositiva 5** («Seis etapas, seis formas de perderlo») · **Libro, página 8**
+**Diapositiva 5** («Seis etapas, seis formas de perderlo») · **Libro, página 108**
 
 **Idea única:** el problema se corrige donde se originó, no donde se ve.
 
@@ -166,7 +166,7 @@ controles. Dejar FIFO bien asentado, que vuelve dos veces más.
 ---
 
 ### 22–27 min · Cosecha: madurez y horario
-**Diapositiva 6** («Hay tres madureces y no son lo mismo») · **Libro, página 9**
+**Diapositiva 6** («Hay tres madureces y no son lo mismo») · **Libro, página 109**
 
 **Idea única:** el criterio de corte se define por cultivo y por destino.
 
@@ -178,7 +178,7 @@ lluvia, rocío, mercado y biología del cultivo pueden cambiarlo, y **bajar la
 temperatura inicial nunca justifica cosechar mojado**.
 
 **DATO PENDIENTE:** los índices de madurez concretos por cultivo están marcados
-FALTA en la página 9. No dar °Brix ni días desde floración de memoria.
+FALTA en la página 109. No dar °Brix ni días desde floración de memoria.
 
 **Pregunta de discusión:** «¿su criterio de cosecha está escrito o está en la
 cabeza del que corta?».
@@ -186,7 +186,7 @@ cabeza del que corta?».
 ---
 
 ### 27–32 min · Las cinco reglas que no cuestan nada
-**Diapositiva 7** («Cinco reglas que no cuestan un colón») · **Libro, página 10**
+**Diapositiva 7** («Cinco reglas que no cuestan un colón») · **Libro, página 110**
 
 **Idea única:** lo más barato es también lo más efectivo, y nadie lo hace.
 
@@ -194,7 +194,7 @@ Actividad corta: que cuenten en voz alta cuántas veces se toca una pieza entre 
 planta y la caja final. Normalmente salen cuatro o cinco. Preguntar cuál de esas
 transferencias se puede eliminar mañana.
 
-Cerrar con la precaución de la página 10: el frío **conserva el daño, no lo
+Cerrar con la precaución de la página 110: el frío **conserva el daño, no lo
 borra**; y en algunos productos la temperatura baja aumenta la susceptibilidad al
 impacto.
 
@@ -203,8 +203,8 @@ cuestan plata y están disponibles hoy.
 
 ---
 
-### 32–39 min · El agua de lavado — el centro del capítulo
-**Diapositiva 8** («Lavar no es esterilizar») · **Libro, página 11**
+### 32–39 min · El agua de lavado — el centro del módulo
+**Diapositiva 8** («Lavar no es esterilizar») · **Libro, página 111**
 
 **Idea única:** un solo lote podrido convierte el tanque en el repartidor del
 problema.
@@ -214,7 +214,7 @@ fruta podrida adentro y flechas hacia todas las demás piezas. Decirlo con todas
 las letras: **el producto sano se contamina en el tanque**.
 
 Definir contaminación cruzada, materia orgánica e infiltración (glosario, página
-11). Mostrar la Figura 3 del libro: cinco pasos en orden; saltarse el segundo
+111). Mostrar la Figura 3 del libro: cinco pasos en orden; saltarse el segundo
 —medir— deja los otros cuatro sin sustento.
 
 Cerrar con la precaución: **la prevención antes del lavado sigue siendo lo
@@ -226,7 +226,7 @@ tiempo y no otro?».
 ---
 
 ### 39–46 min · Qué se mide en el agua
-**Diapositiva 9** («Con kit, no a ojo») · **Libro, página 12**
+**Diapositiva 9** («Con kit, no a ojo») · **Libro, página 112**
 
 **Idea única:** el parámetro se verifica con el método, no con la vista ni con la
 cantidad dosificada.
@@ -251,7 +251,7 @@ manda el producto autorizado y su etiqueta.
 ---
 
 ### 46–50 min · Empaque y estiba
-**Diapositiva 10** («El peso va por el envase, no por la fruta») · **Libro, página 13**
+**Diapositiva 10** («El peso va por el envase, no por la fruta») · **Libro, página 113**
 
 **Idea única:** el peso de la estiba va por las columnas del envase, nunca por el
 producto.
@@ -268,7 +268,7 @@ Las tres primeras se arreglan en la bodega.
 ---
 
 ### 50–55 min · Temperatura, humedad y tiempo
-**Diapositiva 11** («Temperatura y humedad se manejan juntas») · **Libro, página 14**
+**Diapositiva 11** («Temperatura y humedad se manejan juntas») · **Libro, página 114**
 
 **Idea única:** la cadena de frío se pierde entera si se corta en un tramo.
 
@@ -282,7 +282,7 @@ cultivo y mercado.
 ---
 
 ### 55–60 min · La fruta podrida es inóculo
-**Diapositiva 12** («La fruta podrida no es basura: es inóculo») · **Libro, página 15**
+**Diapositiva 12** («La fruta podrida no es basura: es inóculo») · **Libro, página 115**
 
 **Idea única:** el residuo dentro del área de proceso es una fuente de contagio
 al lado del producto sano.
@@ -297,7 +297,7 @@ etapa y lote. Mezclar las causas oculta el punto crítico.
 ---
 
 ### 60–67 min · Tratamientos por nivel de inversión
-**Diapositiva 13** («Cada nivel tiene su forma de salir mal») · **Libro, página 16**
+**Diapositiva 13** («Cada nivel tiene su forma de salir mal») · **Libro, página 116**
 
 **Idea única:** cada nivel, incluido el gratis, tiene su forma propia de fallar.
 
@@ -315,7 +315,7 @@ usted hoy, y por qué no?». Anotar las respuestas: alimentan el plan 3+2.
 ---
 
 ### 67–71 min · Los tratamientos técnicos
-**Diapositiva 14** («Primero prevenir y medir; invertir al final») · **Libro, página 17**
+**Diapositiva 14** («Primero prevenir y medir; invertir al final») · **Libro, página 117**
 
 **Idea única:** invertir en el paso 4 antes de hacer el 3 es comprar a ciegas.
 
@@ -331,7 +331,7 @@ vale la pena nombrarlo.
 ---
 
 ### 71–76 min · El plan 3 + 2
-**Diapositiva 15** («Tres acciones hoy, dos mejoras después») · **Libro, página 18**
+**Diapositiva 15** («Tres acciones hoy, dos mejoras después») · **Libro, página 118**
 
 **Idea única:** se contiene hoy y se corrige la causa después; las dos cosas a la
 vez.
@@ -348,7 +348,7 @@ incompleta.
 ---
 
 ### 76–81 min · Los cuatro indicadores
-**Diapositiva 16** («Cuatro números, ni uno más») · **Libro, página 19**
+**Diapositiva 16** («Cuatro números, ni uno más») · **Libro, página 119**
 
 **Idea única:** el método de medición no se cambia a mitad de camino.
 
@@ -363,7 +363,7 @@ empaque, tamaño de muestra y criterio de rechazo.
 ---
 
 ### 81–86 min · El tablero semanal
-**Diapositiva 17** («Una hoja pegada donde se recibe el producto») · **Libro, página 20**
+**Diapositiva 17** («Una hoja pegada donde se recibe el producto») · **Libro, página 120**
 
 **Idea única:** una hoja pegada en la pared vale más que una buena intención.
 
@@ -378,7 +378,7 @@ semana buena no es una mejora.
 ---
 
 ### 86–90 min · Cierre
-**Diapositiva 18** («Lo que se lleva al campo») · **Libro, página 21**
+**Diapositiva 18** («Lo que se lleva al campo») · **Libro, página 121**
 
 Repasar los doce puntos del resumen en voz alta y rápido. Volver a las cifras de
 pérdida de la apertura y preguntar cuánto de eso cae en las cinco reglas gratis y
@@ -387,7 +387,7 @@ en el manejo del tanque.
 Pedir **una** acción concreta por persona para mañana: cerrar el cajón de
 rechazo, medir el tanque con kit, bajar una transferencia, pegar el tablero.
 
-Cerrar con la regla que resuelve lo que el capítulo no contesta: para
+Cerrar con la regla que resuelve lo que el módulo no contesta: para
 concentración, pH y tiempo de contacto, **manda el producto autorizado y su
 etiqueta**.
 
@@ -397,18 +397,18 @@ etiqueta**.
 
 | Error | Cómo se ve en campo | Cómo corregirlo en clase |
 |---|---|---|
-| Creer que el frío o un tratamiento arreglan una fruta ya golpeada | Compran cuarto frío y el rechazo no baja | Página 10: el frío conserva el daño, no lo repara. Volver a la pieza magullada del tramo 04–09 |
+| Creer que el frío o un tratamiento arreglan una fruta ya golpeada | Compran cuarto frío y el rechazo no baja | Página 110: el frío conserva el daño, no lo repara. Volver a la pieza magullada del tramo 04–09 |
 | Confiar en que si el agua «se ve limpia», el desinfectante sigue trabajando | Nadie mide; se dosifica una vez en la mañana | Demostración del balde (39–46 min) y Cuadro 3: concentración con kit específico, nunca estimación visual |
 | Meter al tanque el lote sin seleccionar y esperar que el agua resuelva | Fruta podrida entrando al lavado con el resto | Dibujo del tanque, diapositiva 8. La selección va **antes** del agua |
-| Dosificar «por la cantidad de producto que pasó» en vez de medir el parámetro | Cálculo mental del operario, sin registro | Página 12: se verifica el parámetro con un método compatible, no por la cantidad dosificada |
+| Dosificar «por la cantidad de producto que pasó» en vez de medir el parámetro | Cálculo mental del operario, sin registro | Página 112: se verifica el parámetro con un método compatible, no por la cantidad dosificada |
 | Dejar el cajón de rechazo abierto dentro del área de proceso | Cajón junto a la mesa de empaque todo el día | Preguntar uno por uno dónde está su cajón (55–60 min). Recipiente identificado, cerrado y lavable |
-| Sacar el residuo por la misma ruta de los envases limpios | Una sola puerta para todo | Página 15: cambiar la ruta, no el horario |
+| Sacar el residuo por la misma ruta de los envases limpios | Una sola puerta para todo | Página 115: cambiar la ruta, no el horario |
 | Vaciar el producto desde altura para ir más rápido | Sacos volcados a la mesa desde el pecho | Conteo de transferencias (27–32 min). Amortiguar y reducir transferencias |
 | Sobrellenar la caja para que cunda el viaje | Fruta que sobresale y recibe el peso de la caja de arriba | Armar la estiba mal hecha con las dos cajas (46–50 min) |
-| Guardar los envases limpios junto a los sucios o en el piso | Rumas mezcladas en la esquina de la bodega | Página 13: un envase limpio junto a uno sucio dejó de ser limpio |
-| Medir el rechazo en kilos un mes y en cajas al siguiente | Registros que no se pueden comparar | Página 19 y ejercicio 14d: conservar el mismo método o se pierde el histórico |
-| Juzgar una mejora por la mejor semana | «La semana pasada no rechazamos casi nada» | Página 20: tendencia y variabilidad, con lotes comparables |
-| Saltar directo a la inversión técnica sin haber medido | Compran equipo y no saben qué restricción resolvía | Secuencia de la página 17: prevenir → estandarizar → medir → invertir |
+| Guardar los envases limpios junto a los sucios o en el piso | Rumas mezcladas en la esquina de la bodega | Página 113: un envase limpio junto a uno sucio dejó de ser limpio |
+| Medir el rechazo en kilos un mes y en cajas al siguiente | Registros que no se pueden comparar | Página 119 y ejercicio 14d: conservar el mismo método o se pierde el histórico |
+| Juzgar una mejora por la mejor semana | «La semana pasada no rechazamos casi nada» | Página 120: tendencia y variabilidad, con lotes comparables |
+| Saltar directo a la inversión técnica sin haber medido | Compran equipo y no saben qué restricción resolvía | Secuencia de la página 117: prevenir → estandarizar → medir → invertir |
 
 ---
 
@@ -436,10 +436,10 @@ etiqueta**.
 
 ## 5. Respuestas explicadas, ejercicio por ejercicio
 
-### 1. Para qué sirve la poscosecha *(página 4)*
+### 1. Para qué sirve la poscosecha *(página 104)*
 **Respuesta: b)** Conservar la calidad producida en campo y limitar el deterioro.
 
-Es el principio que abre el capítulo: la calidad **no mejora** después de la
+Es el principio que abre el módulo: la calidad **no mejora** después de la
 cosecha. Los distractores son los tres malentendidos reales: **a)** la fantasía de
 rescatar en bodega lo que salió mal del campo; **c)** confundir poscosecha con
 maduración o encerado cosmético; **d)** creer que un buen empaque compensa un
@@ -451,7 +451,7 @@ perderla.
 
 ---
 
-### 2. El daño que no se ve *(página 5)*
+### 2. El daño que no se ve *(página 105)*
 **Respuesta: b)** Daño de manipulación latente.
 
 El libro lo dice explícitamente: parte del daño es interno o latente; la pieza se
@@ -465,11 +465,11 @@ Volver a la pieza magullada del tramo 04–09.
 
 ---
 
-### 3. Qué hace el desinfectante del tanque *(página 11)*
+### 3. Qué hace el desinfectante del tanque *(página 111)*
 **Respuesta: b)** Impedir que los microorganismos se acumulen en el agua y pasen
 de una pieza a otra.
 
-Es la idea central del capítulo. **a)** es el error peligroso: creer que el
+Es la idea central del módulo. **a)** es el error peligroso: creer que el
 tanque esteriliza la fruta. Lavar no es esterilizar. **c)** confunde desinfección
 del agua con tratamiento de conservación. **d)** es el error operativo que
 sostiene la mala práctica: meter al agua lo que debió separarse antes.
@@ -479,7 +479,7 @@ agua**, no la fruta. Insistir con el dibujo del tanque.
 
 ---
 
-### 4. El agua que se ve limpia *(páginas 11–12)*
+### 4. El agua que se ve limpia *(páginas 111–112)*
 **Respuesta: c)** Verificar la concentración activa con un kit específico y
 corregir dentro del rango autorizado.
 
@@ -493,11 +493,11 @@ hace hoy. Conviene decirlo sin señalar a nadie.
 
 ---
 
-### 5. Por dónde empezar a invertir *(páginas 16–17)*
+### 5. Por dónde empezar a invertir *(páginas 116–117)*
 **Respuesta: b)** Prevenir, estandarizar, medir y después invertir en la
 restricción real.
 
-Es la secuencia racional de la página 17. **a)** es el reflejo tecnológico.
+Es la secuencia racional de la página 117. **a)** es el reflejo tecnológico.
 **c)** es el reflejo del frío, igual de prematuro sin medición. **d)** cambia una
 compra por otra sin haber identificado qué limita la vida útil.
 
@@ -506,12 +506,12 @@ es que invertir antes de medir es comprar a ciegas.
 
 ---
 
-### 6. Diagnóstico y cadena *(páginas 4–8)*
+### 6. Diagnóstico y cadena *(páginas 104–108)*
 - **6.1 Falso.** La calidad no mejora después de la cosecha; solo se conserva.
 - **6.2 Verdadero.** La lesión del insecto abre vía de entrada: daño primario más
   pudrición secundaria en la misma fruta.
 - **6.3 Falso.** La ausencia de signos visibles **no descarta** daño interno. Es
-  la advertencia expresa de la página 6.
+  la advertencia expresa de la página 106.
 - **6.4 Verdadero.** Son los seis campos de la trazabilidad mínima.
 - **6.5 Verdadero.** La susceptibilidad cambia con madurez, tiempo desde cosecha,
   temperatura y fuerza aplicada.
@@ -521,7 +521,7 @@ nada, no hay nada».
 
 ---
 
-### 7. Agua, frío y residuos *(páginas 10–15)*
+### 7. Agua, frío y residuos *(páginas 110–115)*
 - **7.1 Falso.** El frío conserva el daño; no repara una magulladura ni elimina
   un patógeno que ya entró.
 - **7.2 Verdadero.** La suciedad y la materia orgánica consumen desinfectante y
@@ -538,7 +538,7 @@ intuición de bodega. Apoyarse en el Cuadro 4, fila de humedad y condensación.
 
 ---
 
-### 8. Etapa y su riesgo prioritario *(página 8)*
+### 8. Etapa y su riesgo prioritario *(página 108)*
 **Respuesta:** Cosecha **B** · Lavado **D** · Transporte **A** · Almacenamiento
 **C**.
 
@@ -548,7 +548,7 @@ condensación y exceso de tiempo, de la bodega.
 
 ---
 
-### 9. Nivel de inversión y su riesgo *(página 16)*
+### 9. Nivel de inversión y su riesgo *(página 116)*
 **Respuesta:** Bajo costo **C** · Inversión media **A** · Térmico **D** ·
 Atmósfera modificada **B**.
 
@@ -558,7 +558,7 @@ hacia el tablero semanal.
 
 ---
 
-### 10. Términos del capítulo *(páginas 5, 9, 11, 15)*
+### 10. Términos del módulo *(páginas 105, 109, 111, 115)*
 **Respuesta:** Inóculo **B** · Contaminación cruzada **D** · Agua libre **A** ·
 FIFO **C**.
 
@@ -568,21 +568,21 @@ intermediario.
 
 ---
 
-### 11. La mañana en la bodega de doña Marta *(páginas 9–15)*
+### 11. La mañana en la bodega de doña Marta *(páginas 109–115)*
 **Cinco errores y su corrección:**
 
 1. **Vaciar desde la altura del pecho.** Bajar la altura de caída, amortiguar el
-   punto y reducir el número de transferencias (página 10).
+   punto y reducir el número de transferencias (página 110).
 2. **Tanque del día anterior sin medición.** Tanque, tuberías y superficies
    limpios antes de operar; medir pH y concentración activa con kit; registrar
-   (páginas 11–12).
+   (páginas 111–112).
 3. **Cajón de rechazo abierto junto al empaque.** Recipiente identificado,
    cerrado y lavable; retirarlo por una ruta que no cruce producto limpio;
-   sanear el punto (página 15).
+   sanear el punto (página 115).
 4. **Cajas limpias en el piso junto a las sucias.** Guardar los envases limpios
-   separados del suelo, de los residuos y de los envases sucios (página 13).
+   separados del suelo, de los residuos y de los envases sucios (página 113).
 5. **Estiba al sol esperando chofer.** Sombra y protección del calor, acortando
-   el tiempo hasta el enfriamiento (páginas 10 y 14).
+   el tiempo hasta el enfriamiento (páginas 110 y 114).
 
 **Cómo calificarlo:** no exigir las cinco. Con tres bien identificados y
 corregidos el ejercicio está cumplido. Lo que sí hay que corregir es si alguien
@@ -594,7 +594,7 @@ levantar en plenaria.
 
 ---
 
-### 12. El plan 3 + 2 de don Rafael *(página 18)*
+### 12. El plan 3 + 2 de don Rafael *(página 118)*
 **a) Tres inmediatas**, reversibles y de bajo riesgo. El ejemplo del libro:
 separar la fruta lesionada, reducir el sobrellenado y proteger la carga del sol.
 Se aceptan otras siempre que cumplan las tres condiciones: inmediatas,
@@ -614,7 +614,7 @@ levantar: una meta que se cumple estropeando otra cosa no se cumplió.
 
 ---
 
-### 13. El tanque de la tarde *(páginas 11–12)*
+### 13. El tanque de la tarde *(páginas 111–112)*
 **Respuesta esperada, tres partes:**
 
 - **El concepto.** El desinfectante no esteriliza: evita que el agua reparta
@@ -634,7 +634,7 @@ permite demostrar la mejora.
 
 ---
 
-### 14. El porcentaje de rechazo y lo que cuesta *(páginas 19–20)*
+### 14. El porcentaje de rechazo y lo que cuesta *(páginas 119–120)*
 **a)** 270 ÷ 1 500 × 100 = **18 %**, expresado **en masa (kilos)**. La mitad del
 punto está en declarar la unidad: si no se declara, el número no sirve para
 comparar.
@@ -672,7 +672,7 @@ reales.
 **Lo que no se recorta nunca:**
 
 - **Tramos 32–39 y 39–46** (el agua de lavado y su medición, diapositivas 8 y 9).
-  Es el centro del capítulo y lo único de aquí que toca inocuidad de un alimento
+  Es el centro del módulo y lo único de aquí que toca inocuidad de un alimento
   que se vende.
 - **Tramo 27–32** (las cinco reglas gratis). Es lo único que todo el grupo puede
   aplicar mañana sin invertir.
@@ -692,25 +692,25 @@ el tablero.
       `meta.yaml` tiene `docente: null` y así se queda hasta que se confirme.
       Todo indica que es del Dr. Randall Chacón Cerdas; se le consultó. No
       atribuir el material por suposición.
-- [ ] **Resolver el `FALTA` de la página 12 — concentración, pH y tiempo de
+- [ ] **Resolver el `FALTA` de la página 112 — concentración, pH y tiempo de
       contacto.** Es el más urgente de los tres: el material solo cita el rango
       general de la guía de FDA y aclara que no es receta universal. Hace falta
       lo aplicable bajo normativa de Costa Rica y por cultivo, con producto
       autorizado.
-- [ ] **Resolver el `FALTA` de la página 14 — temperaturas, humedades relativas y
+- [ ] **Resolver el `FALTA` de la página 114 — temperaturas, humedades relativas y
       tiempos máximos de almacenamiento por cultivo.** El material remite
       expresamente al cultivo y al mercado y no da rangos.
-- [ ] **Resolver el `FALTA` de la página 9 — índices de madurez por cultivo**
+- [ ] **Resolver el `FALTA` de la página 109 — índices de madurez por cultivo**
       (color, firmeza, °Brix, días desde floración) para los cultivos del curso.
 - [ ] **Pedir al docente una tabla de los cultivos objetivo del curso.** El
-      material del módulo es genérico para hortifrutícolas; el capítulo gana
+      material del módulo es genérico para hortifrutícolas; el módulo gana
       mucho si se puede nombrar los tres o cuatro cultivos del grupo en los
       ejemplos.
-- [ ] **Conseguir fotografías de campo.** Las cuatro figuras del capítulo son
+- [ ] **Conseguir fotografías de campo.** Las cuatro figuras del módulo son
       diagramas del propio material. Faltan fotos de daño real —pudrición,
       perforación, magulladura— y de un tanque de lavado en operación.
 - [ ] **Confirmar si el curso cubre normativa de inocuidad aparte.** Si existe un
-      módulo de BPA/BPM, este capítulo debe referenciarlo en vez de insinuar que
+      módulo de BPA/BPM, este módulo debe referenciarlo en vez de insinuar que
       agota el tema.
 - [ ] **Revisar los tiempos del guion después del primer dictado.** Los tramos del
       agua (32–46 min) suelen estirarse: anotar cuánto se pasaron y reajustar

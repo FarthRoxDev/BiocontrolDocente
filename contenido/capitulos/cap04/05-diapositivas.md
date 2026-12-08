@@ -1,13 +1,13 @@
 <!-- ============================================================
-     Capítulo 4 — Presentación (18 diapositivas)
+     Módulo 4 — Presentación (18 diapositivas)
      Redactada desde 02-libro.md, que sale del material real de
      William Rivera (01-fuente.md). Contenido real: no es muestra.
 
      Cada diapositiva declara `pagina:` = página GLOBAL del libro que el
      productor tiene abierta, y `seccion:` = slug de la sección en
      salidas/libro/cap04-paginas.json (así verificar_sync.py empareja una
-     por una). El cuerpo del capítulo ocupa las páginas 4–27 del libro;
-     los ejercicios, las páginas 28–34.
+     por una). El cuerpo del módulo ocupa las páginas 34–57 del libro;
+     los ejercicios, las páginas 58–64.
 
      Datos pendientes que arrastra este mazo:
      - las cuatro figuras del documento original (2.1 a 2.4) no venían en
@@ -21,7 +21,7 @@
 
 ---
 slide: 1
-pagina: 4
+pagina: 34
 titulo: "Salud del suelo y biocontrol"
 subtitulo: "Módulo 2 — Biotecnología agrícola aplicada"
 meta: "Dr. William Rivera Méndez · Tecnológico de Costa Rica"
@@ -32,13 +32,13 @@ layout: portada
 **0–02 min · Apertura.** Pregunta a mano alzada: «¿Quién compró un
 bioinsumo que no le dio resultado?». Contar las manos, anotar dos casos en
 la pizarra en una línea cada uno y decir: «volvemos a estos en la página
-10». Mandarlos a abrir el libro en la **página 4** y leer los objetivos sin
+40». Mandarlos a abrir el libro en la **página 34** y leer los objetivos sin
 desarrollarlos.
 :::
 
 ---
 slide: 2
-pagina: 4
+pagina: 34
 seccion: que-es-el-suelo-y-que-hay-que-mirarle
 titulo: "Al suelo se le miran tres columnas, no una"
 layout: tabla
@@ -53,17 +53,17 @@ layout: tabla
 Revisión: **al menos una vez al año**
 
 :::notas
-**02–06 min.** Es el Cuadro 2.1 del libro, **página 4**, completo. Preguntar
+**02–06 min.** Es el Cuadro 2.1 del libro, **página 34**, completo. Preguntar
 quién ha pedido un análisis de suelo en el último año y quién pidió la
 columna biológica: casi nadie pide la tercera.
 
 Insistir en que la columna biológica es la que dice si el suelo está en
-condiciones de recibir un bioinsumo. Ahí se conecta todo el capítulo.
+condiciones de recibir un bioinsumo. Ahí se conecta todo el módulo.
 :::
 
 ---
 slide: 3
-pagina: 6
+pagina: 36
 seccion: calidad-y-salud-no-son-lo-mismo
 titulo: "Calidad es para qué sirve; salud es cómo está hoy"
 layout: columnas
@@ -78,13 +78,13 @@ Qué tan bueno es **para el cultivo que quiero sembrar**. Bueno para tomate; mal
 Cómo están **hoy** los microorganismos, los patógenos, el pH y las raíces.
 
 :::notas
-**06–10 min.** La distinción que sostiene el capítulo. Pizarra en dos
+**06–10 min.** La distinción que sostiene el módulo. Pizarra en dos
 columnas: PARA QUÉ SIRVE / CÓMO ESTÁ HOY.
 
 Ejemplo del libro: un suelo de alta calidad para hortalizas puede ser de
 mala calidad para arroz. El suelo no cambió, cambió el cultivo.
 
-Cerrar con la frase de la **página 6**: la calidad no se decreta con una
+Cerrar con la frase de la **página 36**: la calidad no se decreta con una
 enmienda, se construye cuidando la salud. Mandarlos al glosario de esa
 página (calidad, salud, rizosférico, pelos radiculares).
 
@@ -95,7 +95,7 @@ el documento entregado. En el libro hay un espacio reservado.
 
 ---
 slide: 4
-pagina: 7
+pagina: 37
 seccion: las-cuatro-formas-de-subir-la-salud-del-suelo
 titulo: "Cuatro formas, y la cuarta es gratis"
 layout: vinetas
@@ -107,23 +107,23 @@ layout: vinetas
 - **Cuidar las labores** agrícolas
 
 :::notas
-**10–12 min.** Leer las cuatro de la **página 7** y marcar el patrón: tres
+**10–12 min.** Leer las cuatro de la **página 37** y marcar el patrón: tres
 son aportar algo, la cuarta es dejar de hacer daño. La cuarta no cuesta un
 colón de entrada y en muchas fincas es la que más rinde.
 
 Avisar que hay un orden entre ellas que no conviene saltarse, y que la
-razón se ve en la página 10. Dejar la intriga, no adelantarla.
+razón se ve en la página 40. Dejar la intriga, no adelantarla.
 :::
 
 ---
 slide: 5
-pagina: 8
+pagina: 38
 seccion: materia-organica-entre-3-y-5
 titulo: "Por debajo del 3 % el suelo le sale caro"
 layout: dato
 dato: "3 a 5 %"
 cita: "Porcentaje adecuado de materia orgánica en suelos de clima tropical. Por debajo del 3 %, suelo deficiente y de baja calidad agrícola."
-fuente: "Libro, página 8"
+fuente: "Libro, página 38"
 ---
 
 :::notas
@@ -141,20 +141,20 @@ Si piden dosis de compost o de bocashi: el material no las trae.
 
 ---
 slide: 6
-pagina: 9
+pagina: 39
 seccion: carbono-insoluble-el-que-tarda-cien-anos-en-formarse
 titulo: "Cien años para hacerse, una labor para perderlo"
 layout: dato
 dato: "100–200 años"
 cita: "Lo que tarda en formarse el carbono insoluble en el trópico. No es comida: es hábitat. Enmiendas comerciales: 25 a 50 kg/ha, al voleo."
-fuente: "Libro, página 9"
+fuente: "Libro, página 39"
 ---
 
 :::notas
 **15–19 min.** Dos ideas: el carbono insoluble resiste la degradación y la
 escorrentía —no se lava—, y es **casa**, no comida.
 
-Los números de la **página 9**: 100 a 200 años de formación; enmiendas
+Los números de la **página 39**: 100 a 200 años de formación; enmiendas
 comerciales de 25 a 50 kg/ha aplicadas al voleo, con logística muy sencilla.
 Aclarar en voz alta que ese rango es el uso que reporta el material, no la
 dosis de un producto concreto: **para la dosis exacta, la etiqueta manda**.
@@ -165,17 +165,17 @@ suelo» no venía en el documento. **No improvisar el esquema.**
 
 ---
 slide: 7
-pagina: 10
+pagina: 40
 seccion: si-agrega-microorganismos-y-no-agrega-carbono-esta-botando-la-plata
 titulo: "Microorganismos sin carbono: plata botada"
 layout: dato
 dato: "Primero el carbono"
 cita: "Agregar microorganismos al suelo tiene sentido solamente si, a la vez, se está mejorando la incorporación de materia orgánica y de carbono insoluble."
-fuente: "Libro, página 10 — advertencia expresa del material"
+fuente: "Libro, página 40 — advertencia expresa del material"
 ---
 
 :::notas
-**19–25 min · la página del capítulo.** Es la diapositiva que justifica la
+**19–25 min · la página del módulo.** Es la diapositiva que justifica la
 clase. Volver a los dos casos de la apertura, los que están en la pizarra, y
 preguntar por cada uno: ¿cuánta materia orgánica tenía ese lote? ¿se aplicó
 alguna enmienda de carbono? Casi siempre la respuesta es «no sé» o «nada».
@@ -195,7 +195,7 @@ microorganismos solos**.
 
 ---
 slide: 8
-pagina: 11
+pagina: 41
 seccion: las-labores-cada-practica-agresiva-le-cobra-al-suelo
 titulo: "Después de cada golpe, recargue el suelo"
 layout: vinetas
@@ -211,7 +211,7 @@ muy sensibles a las labores del agricultor. No se trata de prohibir
 nada: cada labor agresiva le cobra algo al suelo que después hay que
 reponer.
 
-Hacer la actividad corta de la **página 11**: cada participante lista las
+Hacer la actividad corta de la **página 41**: cada participante lista las
 labores de su lote en orden y marca las agresivas. Al lado de cada cruz,
 ¿se recarga el suelo después o no? Las cruces sin recarga explican por qué
 el suelo no levanta.
@@ -219,7 +219,7 @@ el suelo no levanta.
 
 ---
 slide: 9
-pagina: 12
+pagina: 42
 seccion: biocontrol-una-estrategia-antigua-con-nombre-nuevo
 titulo: "El biocontrol no es nuevo: es milenario"
 layout: vinetas
@@ -240,13 +240,13 @@ secundarios, inductores de resistencia, productos biotecnológicos.
 Avisar al grupo que el concepto se está moviendo: si dos técnicos
 discrepan sobre si algo «es biocontrol», no es que uno esté mal informado.
 
-Dato de contexto de la **página 12**: son los insumos agrícolas de mayor
+Dato de contexto de la **página 42**: son los insumos agrícolas de mayor
 crecimiento comercial en el mundo.
 :::
 
 ---
 slide: 10
-pagina: 14
+pagina: 44
 seccion: bioproteccion-la-caja-grande
 titulo: "Bioprotección es la caja grande"
 layout: vinetas
@@ -273,7 +273,7 @@ el documento entregado. **No dibujar el esquema de memoria.**
 
 ---
 slide: 11
-pagina: 15
+pagina: 45
 seccion: en-que-forma-se-compra-un-bioinsumo
 titulo: "La forma del envase y la tecnología de adentro"
 layout: columnas
@@ -289,7 +289,7 @@ Artesanal · una variante tecnológica · varios procesos y aditivos · micropar
 
 :::notas
 **34–38 min.** Dos páginas del libro en una diapositiva: presentaciones
-(**página 15**) y niveles tecnológicos (**página 16**). Mandarlos a las dos.
+(**página 45**) y niveles tecnológicos (**página 46**). Mandarlos a las dos.
 
 Enseñar los envases que se trajeron y que el grupo adivine el nivel. La
 frase que hay que dejar: un producto hecho con mayor tecnología tiene mejor
@@ -302,7 +302,7 @@ América Latina» no venía en el documento. **No reconstruirla.**
 
 ---
 slide: 12
-pagina: 18
+pagina: 48
 seccion: cuanto-le-dura-cada-nivel-y-para-que-sirve-cada-producto
 titulo: "El nivel decide cuánto le dura en la bodega"
 layout: tabla
@@ -332,7 +332,7 @@ estimarla.**
 
 ---
 slide: 13
-pagina: 19
+pagina: 49
 seccion: registro-como-saber-si-el-producto-esta-inscrito
 titulo: "Sin registro no hay a quién reclamarle"
 layout: vinetas
@@ -345,7 +345,7 @@ layout: vinetas
 
 :::notas
 **41–44 min.** Mostrar el manual y recorrer las ocho categorías de la
-**página 19**. Explicar que un mismo organismo aparece en dos capítulos
+**página 49**. Explicar que un mismo organismo aparece en dos módulos
 porque así quedó inscrito, no porque sean productos distintos.
 
 Decir por qué hace falta criterio propio: hay poca formación técnica en
@@ -361,7 +361,7 @@ que sí está en el libro. **No dictar una dirección de memoria.**
 
 ---
 slide: 14
-pagina: 20
+pagina: 50
 seccion: al-comprar
 titulo: "Cinco revisiones antes de pagar"
 layout: vinetas
@@ -387,7 +387,7 @@ La regla de 3 o 4 productos protege la economía y la salud del aplicador.
 
 ---
 slide: 15
-pagina: 21
+pagina: 51
 seccion: al-almacenar
 titulo: "Lo abierto se usa; lo artesanal, de una vez"
 layout: vinetas
@@ -399,8 +399,8 @@ layout: vinetas
 - Bacteria casera u hongo en agua: **máximo 2 días**
 
 :::notas
-**46–49 min.** Unir almacenamiento (**página 21**) y preparación de la
-mezcla (**página 22**). Mandarlos a las dos páginas.
+**46–49 min.** Unir almacenamiento (**página 51**) y preparación de la
+mezcla (**página 52**). Mandarlos a las dos páginas.
 
 De la preparación, lo que más se olvida: lo pegado a granos de cereal se
 aplica antes de **2 semanas**, o **4 semanas** si se refrigera; algunos
@@ -413,7 +413,7 @@ dispersantes o adherentes — salvo que el producto ya venga acondicionado.
 
 ---
 slide: 16
-pagina: 22
+pagina: 52
 seccion: con-que-no-se-puede-mezclar
 titulo: "Herbicida, nematicida y fumigante: nunca"
 layout: tabla
@@ -435,14 +435,14 @@ Sí se pueden mezclar siempre: adherentes, penetrantes, coadyuvantes y
 reguladores de dureza del agua. Con fertilizantes sintéticos, algunas
 mezclas se pueden hacer, pero cuidado con los muy ácidos o muy alcalinos.
 
-Cerrar con la advertencia de salud de la **página 22**: que sea biológico no
+Cerrar con la advertencia de salud de la **página 52**: que sea biológico no
 quiere decir que sea inofensivo. Traje de protección siempre, y alerta a
 reacciones alérgicas en personas y animales.
 :::
 
 ---
 slide: 17
-pagina: 23
+pagina: 53
 seccion: al-aplicar-y-durante-el-cultivo
 titulo: "Al suelo, el doble de agua"
 layout: vinetas
@@ -468,7 +468,7 @@ los empaques, no guardarlos en la finca y **no quemarlos**.
 
 ---
 slide: 18
-pagina: 25
+pagina: 55
 seccion: los-criterios-minimos-de-calidad-de-un-bioinsumo
 titulo: "Lo que se lleva al campo"
 layout: cierre
@@ -480,16 +480,16 @@ layout: cierre
 - Para dosis y vencimiento, **la etiqueta manda**
 
 :::notas
-**55–80 min · ejercicios.** Hacer primero la actividad de la **página 25**:
+**55–80 min · ejercicios.** Hacer primero la actividad de la **página 55**:
 cada participante revisa un envase y cuenta las casillas vacías de la tabla
 de criterios. Esa cuenta es la calidad de la información que le vendieron.
 Después, buscar el producto en la base del SFE.
 
-Seguir con el bloque de ejercicios del libro, **páginas 28 a 34**. No
+Seguir con el bloque de ejercicios del libro, **páginas 58 a 64**. No
 proyectar respuestas antes de que el grupo las resuelva.
 
 **80–90 min · cierre.** Repasar los doce puntos del resumen de la **página
-27** en voz alta y rápido. Recordar la afirmación del material: un insumo de
+57** en voz alta y rápido. Recordar la afirmación del material: un insumo de
 la segunda o la tercera tipología **puede ser tan efectivo como un insumo
 químico** — si tiene con qué respaldarlo.
 

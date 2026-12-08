@@ -34,8 +34,8 @@ duracion_detalle:
 # Numeración GLOBAL del libro, tomada de salidas/libro/cap05-paginas.json
 # (lo produce construir_libro.py al medir el PDF). Las diapositivas de
 # 05-diapositivas.md apuntan a estas mismas páginas.
-pagina_inicio: 4
-paginas_total: 18        # cuerpo del capítulo: páginas 4–21
+pagina_inicio: 104
+paginas_total: 18        # cuerpo del capítulo: páginas 104–121
 paginas_ejercicios: "22–28"
 diapositivas_total: 18
 

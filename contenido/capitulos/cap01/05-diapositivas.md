@@ -1,12 +1,12 @@
 <!-- ============================================================
-     Capítulo 1 — Presentación (19 diapositivas)
+     Módulo 1 — Presentación (19 diapositivas)
      Redactada desde 02-libro.md, que a su vez sale del material real
      del docente (01-fuente.md). Contenido real: no es muestra.
 
      Cada diapositiva declara `pagina:` = página GLOBAL del libro que el
      productor tiene abierta, y `seccion:` = slug de la sección en
      salidas/libro/cap01-paginas.json (así verificar_sync.py empareja
-     una por una). El capítulo ocupa las páginas 4–19 del libro.
+     una por una). El módulo ocupa las páginas 129–144 del libro.
 
      Los minutos de cada nota siguen el guion de 04-docente.md.
      Presentaciones comerciales (diapositiva 12) sale del documento
@@ -16,7 +16,7 @@
 
 ---
 slide: 1
-pagina: 4
+pagina: 129
 titulo: "Biofertilización y micorrizas"
 subtitulo: "Módulo 4 — Biotecnología agrícola aplicada"
 meta: "MSc. William Watson Guido · Tecnológico de Costa Rica"
@@ -28,28 +28,28 @@ layout: portada
 un producto biológico que no le dio resultado?». Contar las manos y anotar
 dos o tres casos en la pizarra, una línea cada uno. Decir: «volvemos a
 estos cuando lleguemos a la compatibilidad». Mandarlos a abrir el libro en
-la **página 4** y leer los objetivos sin desarrollarlos.
+la **página 129** y leer los objetivos sin desarrollarlos.
 :::
 
 ---
 slide: 2
-pagina: 4
+pagina: 129
 seccion: que-es-un-biofertilizante
 titulo: "No aporta el nutriente: lo pone a disposición"
 layout: dato
 dato: "No es abono"
 cita: "Son microorganismos vivos. El fertilizante aporta el nutriente; el biofertilizante lo pone a disposición de la planta."
-fuente: "Libro, página 4"
+fuente: "Libro, página 129"
 ---
 
 :::notas
-**05–11 min.** Es la distinción que sostiene todo el capítulo. Escribir en
+**05–11 min.** Es la distinción que sostiene todo el módulo. Escribir en
 la pizarra dos columnas: APORTA / PONE A DISPOSICIÓN. Insistir en la
 consecuencia práctica: si es un ser vivo, **se muere en el tanque, se vence
 y hay un momento para aplicarlo**.
 
 Preguntar al grupo: «¿alguien guarda el producto biológico en la bodega
-donde pega el sol?». Mandarlos al glosario de la **página 4** (rizosfera,
+donde pega el sol?». Mandarlos al glosario de la **página 129** (rizosfera,
 inoculante, endófito).
 
 No dar dosis: el libro no las trae. Si preguntan, responder «lo dice la
@@ -58,7 +58,7 @@ etiqueta».
 
 ---
 slide: 3
-pagina: 5
+pagina: 130
 seccion: por-que-se-esta-usando-cada-vez-mas
 titulo: "No es moda: son tres razones"
 layout: vinetas
@@ -77,12 +77,12 @@ discutirlas. Esa es la primera razón y la sienten en la mano.
 
 Pregunta de discusión: «¿han notado que el mismo lote de potrero o el mismo
 invernadero produce menos con la misma inversión?». Conectarlo con suelo
-cansado. Libro, **página 5**.
+cansado. Libro, **página 130**.
 :::
 
 ---
 slide: 4
-pagina: 5
+pagina: 130
 seccion: por-que-se-esta-usando-cada-vez-mas
 titulo: "Son techos reportados, no promesas"
 layout: tabla
@@ -105,14 +105,14 @@ decir la frase que más les va a servir en la agroveterinaria: «si un
 vendedor se lo garantiza, desconfíe».
 
 Pregunta al grupo: «¿a alguien le han garantizado un porcentaje de aumento
-por escrito?». Libro, **página 5**, bloque de precaución.
+por escrito?». Libro, **página 130**, bloque de precaución.
 
 No agregar ninguna cifra que no esté en esa tabla.
 :::
 
 ---
 slide: 5
-pagina: 6
+pagina: 131
 seccion: los-cuatro-grupos
 titulo: "Cuatro grupos, cuatro trabajos distintos"
 layout: tabla
@@ -135,12 +135,12 @@ Decirlo claro: cuando un vendedor ofrece «un biofertilizante» sin decir de
 cuál de los cuatro habla, todavía no dijo nada. Esa pregunta —«¿de cuál de
 los cuatro grupos es?»— es la que deben llevarse al mostrador.
 
-Los cuatro grupos no compiten: se ayudan. Libro, **página 6**.
+Los cuatro grupos no compiten: se ayudan. Libro, **página 131**.
 :::
 
 ---
 slide: 6
-pagina: 7
+pagina: 132
 seccion: micorrizas-el-hongo-que-explora-donde-la-raiz-no-llega
 titulo: "El hongo llega donde la raíz no llega"
 layout: vinetas
@@ -161,18 +161,18 @@ Insistir en el trato de ida y vuelta: el hongo **no fabrica fósforo**, llega
 a donde la raíz no alcanza. Es la idea que corrige el error más común.
 
 Pregunta: «¿para qué le serviría eso en verano, cuando falta agua?».
-Libro, **página 7**.
+Libro, **página 132**.
 :::
 
 ---
 slide: 7
-pagina: 7
+pagina: 132
 seccion: micorrizas-el-hongo-que-explora-donde-la-raiz-no-llega
 titulo: "Sin raíz viva, la micorriza se muere"
 layout: dato
 dato: "Raíz viva"
 cita: "Biotrofo obligado: en suelo desnudo, antes del cultivo, el producto se bota. Va a la siembra o al trasplante."
-fuente: "Libro, página 7"
+fuente: "Libro, página 132"
 ---
 
 :::notas
@@ -182,12 +182,12 @@ en el suelo preparado, una semana antes de sembrar?». Dejar que contesten y
 que se equivoquen; recién entonces explicar el biotrofo obligado.
 
 Dejar la conclusión escrita en la pizarra: **sin raíz viva, plata botada**.
-Libro, **página 7**, bloque de precaución.
+Libro, **página 132**, bloque de precaución.
 :::
 
 ---
 slide: 8
-pagina: 8
+pagina: 133
 seccion: que-micorriza-viene-en-el-producto
 titulo: "La etiqueta dice qué especie trae"
 layout: columnas
@@ -210,7 +210,7 @@ Sobre todo matriz sólida; menos común, suspensión acuosa
 géneros declara. Si el envase solo dice «micorrizas», ese es el hallazgo.
 
 Criterio de compra concreto: entre dos productos de precio parecido, el que
-declara **varias especies** tiene mejor respaldo. Libro, **página 8**.
+declara **varias especies** tiene mejor respaldo. Libro, **página 133**.
 
 No atribuir efectos por género más allá de la tabla del libro
 (colonización / rendimiento / uso general): el material no dice más.
@@ -218,7 +218,7 @@ No atribuir efectos por género más allá de la tabla del libro
 
 ---
 slide: 9
-pagina: 9
+pagina: 134
 seccion: fijadores-de-nitrogeno-tomarlo-del-aire
 titulo: "El nitrógeno del aire, convertido en amonio"
 layout: vinetas
@@ -239,18 +239,18 @@ nódulo) o de vida libre, porque cambia el momento de aplicación. Si la
 etiqueta no lo dice, preguntar en la agroveterinaria.
 
 Para los frijoleros del grupo: si sacan la planta y no hay nódulos, la
-inoculación no ocurrió. Libro, **página 9**.
+inoculación no ocurrió. Libro, **página 134**.
 :::
 
 ---
 slide: 10
-pagina: 9
+pagina: 134
 seccion: solubilizadores-de-fosforo-liberar-el-que-esta-bajo-llave
 titulo: "El fósforo ya está ahí, pero bajo llave"
 layout: dato
 dato: "90 %"
 cita: "del fósforo del suelo está bloqueado. Los solubilizadores lo abren: no lo traen de afuera."
-fuente: "Libro, página 9"
+fuente: "Libro, página 134"
 ---
 
 :::notas
@@ -262,12 +262,12 @@ Analogía de la llave: el fósforo está en la bodega, con candado. El
 solubilizador no trae fósforo, trae la llave.
 
 *Azospirillum* aparece en tres listas: fija nitrógeno, solubiliza fósforo y
-promueve crecimiento. Libro, **página 9**.
+promueve crecimiento. Libro, **página 134**.
 :::
 
 ---
 slide: 11
-pagina: 10
+pagina: 135
 seccion: pgpr-las-bacterias-que-mandan-senales
 titulo: "Las PGPR no dan comida: mandan señales"
 layout: vinetas
@@ -287,12 +287,12 @@ Dato operativo que sí cambia su calendario: es el único de los cuatro que se
 repite durante el ciclo, cada 15 a 30 días **según el producto y el
 cultivo** —ese «según» es del libro, no sustituirlo por un número fijo.
 
-Géneros: Bacillus, Paenibacillus, Pseudomonas. Libro, **página 10**.
+Géneros: Bacillus, Paenibacillus, Pseudomonas. Libro, **página 135**.
 :::
 
 ---
 slide: 12
-pagina: 11
+pagina: 136
 seccion: presentaciones-comerciales
 titulo: "La presentación cambia cómo se aplica"
 layout: tabla
@@ -312,7 +312,7 @@ Líquida: lejos del calor. Granulado: no va por el inyector.
 :::notas
 **40–44 min.** Abrir con la pregunta: «¿con qué aplica usted hoy: bomba,
 inyector de riego o a mano en el hoyo?». La respuesta decide qué
-presentación le sirve. Libro, **página 11**, Tabla 4.4: son siete
+presentación le sirve. Libro, **página 136**, Tabla 4.4: son siete
 presentaciones; en la diapositiva van solo cuatro.
 
 Los cuatro errores caros, de la precaución: la líquida es sensible al calor y
@@ -320,7 +320,7 @@ puede perder viabilidad guardada; el polvo mojable puede asentarse y tapar filtr
 el granulado en general no sirve para inyectores; muchas formulaciones de
 rizobios requieren refrigeración.
 
-Después la Tabla 4.5, **página 12**: salvo las micorrizas, casi todo lo que
+Después la Tabla 4.5, **página 137**: salvo las micorrizas, casi todo lo que
 hay en Costa Rica es líquido. Leer textual lo que dice «por confirmar» o
 «requieren verificación local»: **no completar con marcas ni con productos
 que no están en el cuadro.**
@@ -328,7 +328,7 @@ que no están en el cuadro.**
 
 ---
 slide: 13
-pagina: 13
+pagina: 138
 seccion: cuando-aplicar-cada-grupo
 titulo: "Los cuatro se aplican temprano"
 layout: tabla
@@ -345,9 +345,9 @@ layout: tabla
 
 :::notas
 **44–46 min.** Esta es la tabla que se llevan al campo: Tabla 4.6,
-**página 13** del libro. Decirles que la marquen.
+**página 138** del libro. Decirles que la marquen.
 
-Hacer la actividad de la página 14: que cada uno dibuje la línea del ciclo
+Hacer la actividad de la página 139: que cada uno dibuje la línea del ciclo
 de su cultivo principal y ubique los cuatro grupos. Si se le apretan todos
 en las primeras semanas, está bien: así es.
 
@@ -357,7 +357,7 @@ cuatro grupos, el momento ya pasó.
 
 ---
 slide: 14
-pagina: 14
+pagina: 139
 seccion: consideraciones-por-grupo
 titulo: "Cada grupo tiene su condición"
 layout: columnas
@@ -383,22 +383,22 @@ diapositiva siguiente.
 Mencionar el tema de los microorganismos **autóctonos**: lo ideal sería
 usar los de la propia zona, pero aislarlos es caro, así que casi todos los
 productos traen cepas de otras latitudes. Lo que hay que buscar es evidencia
-en un cultivo y condiciones parecidas a las suyas. Libro, **página 14**.
+en un cultivo y condiciones parecidas a las suyas. Libro, **página 139**.
 :::
 
 ---
 slide: 15
-pagina: 15
+pagina: 140
 seccion: con-que-no-se-puede-mezclar
 titulo: "Fungicida, bactericida y cobre matan el biofertilizante"
 layout: dato
 dato: "No mezclar"
 cita: "Fungicida, bactericida y cobre matan cualquier biofertilizante. Y el fósforo alto corta la micorriza: la planta deja de necesitarla."
-fuente: "Tabla 4.7, página 15 del libro"
+fuente: "Tabla 4.7, página 140 del libro"
 ---
 
 :::notas
-**48–53 min · el bloque más importante del capítulo.** Si de los 90 minutos
+**48–53 min · el bloque más importante del módulo.** Si de los 90 minutos
 se llevan una sola cosa, es esta. Bajar el ritmo y repetirlo.
 
 El razonamiento, en la pizarra: las micorrizas **son hongos** → el fungicida
@@ -418,7 +418,7 @@ fabricante. **No improvisar ese número.**
 
 ---
 slide: 16
-pagina: 15
+pagina: 140
 seccion: con-que-no-se-puede-mezclar
 titulo: "Compatible, espaciar o no mezclar"
 layout: tabla
@@ -435,7 +435,7 @@ layout: tabla
 Cuánto espaciar lo dice el fabricante.
 
 :::notas
-**53–55 min.** Enseñarles a leer la Tabla 4.7 de la **página 15**, columna
+**53–55 min.** Enseñarles a leer la Tabla 4.7 de la **página 140**, columna
 por columna, con su propio cultivo en mente.
 
 Pedir tres ejemplos al grupo de lo que suelen echar al mismo tanque y
@@ -448,7 +448,7 @@ un número de horas ni de días.
 
 ---
 slide: 17
-pagina: 16
+pagina: 141
 seccion: como-reconocer-un-producto-de-buena-calidad
 titulo: "Cuatro datos o no se puede verificar nada"
 layout: vinetas
@@ -466,7 +466,7 @@ layout: vinetas
 declarar mucha carga y tener la mitad muerta. Son dos datos distintos y los
 dos tienen que estar.
 
-Contar el ejemplo de los dos productos al mismo precio (**página 16**): uno
+Contar el ejemplo de los dos productos al mismo precio (**página 141**): uno
 dice «a base de micorrizas», el otro declara especies, lote, vencimiento y
 cultivos en que se probó. Al mismo precio no son el mismo producto.
 
@@ -475,7 +475,7 @@ Pregunta: «¿quién sabe el lote del producto que tiene en la bodega?».
 
 ---
 slide: 18
-pagina: 17
+pagina: 142
 seccion: antes-de-comprar
 titulo: "Pregunte en qué cultivo se probó"
 layout: vinetas
@@ -489,23 +489,23 @@ layout: vinetas
 
 :::notas
 **59–80 min · actividad y ejercicios.** Repartir los envases reales y hacer la
-actividad de la **página 17**: la tabla de casillas de la etiqueta. Cada
+actividad de la **página 142**: la tabla de casillas de la etiqueta. Cada
 participante cuenta cuántas casillas quedaron vacías; esa cuenta es la
 calidad de la información que le están vendiendo.
 
-Después, el bloque de ejercicios del libro (páginas 20 en adelante). No
+Después, el bloque de ejercicios del libro (páginas 145 en adelante). No
 proyectar respuestas antes de que el grupo las resuelva.
 
 Si preguntan por presentaciones —líquido, polvo, granulado—, remitir a la
-Tabla 4.4 de la **página 11** y a la Tabla 4.5 de la **página 12**, que dice
+Tabla 4.4 de la **página 136** y a la Tabla 4.5 de la **página 137**, que dice
 qué se consigue en Costa Rica. Lo que ahí figura «por confirmar» no se
 completa de viva voz.
 :::
 
 ---
 slide: 19
-pagina: 19
-seccion: resumen-del-capitulo
+pagina: 144
+seccion: resumen-del-modulo
 titulo: "Lo que se lleva al campo"
 layout: cierre
 ---
@@ -518,7 +518,7 @@ layout: cierre
 - La etiqueta manda para dosis y vencimiento
 
 :::notas
-**80–90 min · cierre.** Repasar el resumen de la **página 19**, los diez
+**80–90 min · cierre.** Repasar el resumen de la **página 144**, los diez
 puntos, en voz alta y rápido.
 
 Volver una última vez a los casos de la apertura y preguntar qué harían
@@ -526,6 +526,6 @@ distinto mañana. Pedir que cada uno diga **una** acción concreta: revisar
 una etiqueta, separar el fungicida del biológico, adelantar la aplicación al
 trasplante.
 
-Cerrar con la regla que resuelve las preguntas que el capítulo no contesta:
+Cerrar con la regla que resuelve las preguntas que el módulo no contesta:
 para dosis, almacenamiento y vencimiento, **la etiqueta manda**.
 :::

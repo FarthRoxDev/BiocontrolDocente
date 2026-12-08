@@ -6,7 +6,7 @@ ejercicios_total: 14
 instruccion_ejercicios: "Trabaje primero sin ver la clave. Al lado de cada ejercicio está la página del libro que lo responde."
 ---
 
-# Ejercicios — Capítulo 2
+# Ejercicios — Módulo 2
 
 **14 ejercicios.** La clave de respuestas está al final. Trabaje primero sin
 verla. El razonamiento ampliado de cada uno está en la edición docente.
@@ -16,7 +16,7 @@ verla. El razonamiento ampliado de cada uno está en la edición docente.
 ## A. Selección única
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**1. Qué cambia un buen material de siembra** *(página 4)*
+**1. Qué cambia un buen material de siembra** *(página 8)*
 
 Sembrar material de alta calidad sirve sobre todo para:
 
@@ -27,7 +27,7 @@ Sembrar material de alta calidad sirve sobre todo para:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**2. Material vegetativo** *(página 7)*
+**2. Material vegetativo** *(página 11)*
 
 El riesgo propio del material vegetativo —tubérculos, estacas, esquejes, hijuelos— es que:
 
@@ -38,7 +38,7 @@ El riesgo propio del material vegetativo —tubérculos, estacas, esquejes, hiju
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**3. Qué quiere decir «in vitro»** *(página 9)*
+**3. Qué quiere decir «in vitro»** *(página 13)*
 
 Que un lote de plántulas sea in vitro significa que:
 
@@ -49,7 +49,7 @@ Que un lote de plántulas sea in vitro significa que:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**4. Qué es una semilla artificial** *(página 14)*
+**4. Qué es una semilla artificial** *(página 18)*
 
 Una semilla artificial es:
 
@@ -60,7 +60,7 @@ Una semilla artificial es:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**5. La prueba del frasco** *(página 16)*
+**5. La prueba del frasco** *(página 20)*
 
 Usted mezcla dos productos en un envase transparente y la mezcla queda limpia, sin grumos. Eso demuestra que:
 
@@ -75,7 +75,7 @@ Usted mezcla dos productos en un envase transparente y la mezcla queda limpia, s
 ## B. Falso o verdadero
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**6. Filtros, recepción y trazabilidad** *(páginas 5, 8 y 11)*
+**6. Filtros, recepción y trazabilidad** *(páginas 9, 12 y 15)*
 
 | # | Afirmación | F o V |
 |---|---|---|
@@ -87,7 +87,7 @@ Usted mezcla dos productos en un envase transparente y la mezcla queda limpia, s
 :::
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**7. Aclimatación, prendimiento y semilla artificial** *(páginas 10, 13 y 14)*
+**7. Aclimatación, prendimiento y semilla artificial** *(páginas 14, 17 y 18)*
 
 | # | Afirmación | F o V |
 |---|---|---|
@@ -103,7 +103,7 @@ Usted mezcla dos productos en un envase transparente y la mezcla queda limpia, s
 ## C. Relacionar columnas
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**8. Tipo de material y qué se vigila** *(página 7)*
+**8. Tipo de material y qué se vigila** *(página 11)*
 
 | Tipo de material | | Qué se vigila |
 |---|---|---|
@@ -114,7 +114,7 @@ Usted mezcla dos productos en un envase transparente y la mezcla queda limpia, s
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**9. El semáforo de la mezcla** *(página 16)*
+**9. El semáforo de la mezcla** *(página 20)*
 
 | Lo que usted ve | | Luz |
 |---|---|---|
@@ -128,7 +128,7 @@ Usted mezcla dos productos en un envase transparente y la mezcla queda limpia, s
 ## D. Casos de campo
 
 :::ejercicio{tipo="caso" renglones=8}
-**10. El camión de las dos de la tarde** *(páginas 11 y 20)*
+**10. El camión de las dos de la tarde** *(páginas 15 y 24)*
 
 Don Rafael pidió 1 200 plántulas de chile dulce para trasplantar esa misma
 tarde. El camión llega a las dos. La cuadrilla ya está contratada. Para
@@ -143,7 +143,7 @@ sectores y el proveedor le pide que indique de cuál bandeja salieron.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**11. La mezcla de la bomba** *(páginas 15 y 16)*
+**11. La mezcla de la bomba** *(páginas 19 y 20)*
 
 Doña Marta va a aplicar un inoculante a la raíz de sus plántulas de tomate.
 Decide aprovechar el viaje y echarlo en el mismo tanque con otro producto que
@@ -157,7 +157,7 @@ está fuerte, y además quiere dejar la mezcla lista para aplicarla en la tarde.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**12. El trasplante del mediodía** *(página 17)*
+**12. El trasplante del mediodía** *(página 21)*
 
 En una finca sacan las bandejas de la sombra a las once de la mañana y las
 dejan al borde de la cama mientras terminan de abrir los huecos. Las plántulas
@@ -173,7 +173,7 @@ todo sembrado. Nadie vuelve a revisar el lote hasta el día siguiente.
 ## E. Cálculo
 
 :::ejercicio{tipo="calculo" renglones=6}
-**13. Prendimiento de dos lotes** *(página 13)*
+**13. Prendimiento de dos lotes** *(página 17)*
 
 Las cantidades de este ejercicio son de ejemplo, para practicar la cuenta.
 
@@ -188,7 +188,7 @@ día 30 se cuentan 1 380 vivas en el primero y 1 230 en el segundo.
 :::
 
 :::ejercicio{tipo="calculo" renglones=8}
-**14. Margen bruto de los dos lotes** *(páginas 13 y 19)*
+**14. Margen bruto de los dos lotes** *(páginas 17 y 23)*
 
 Las cifras de este ejercicio son de ejemplo, para practicar la comparación.
 No son precios de referencia.

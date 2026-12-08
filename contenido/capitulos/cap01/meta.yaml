@@ -37,7 +37,7 @@ duracion_detalle:
 # (lo produce construir_libro.py al medir el PDF). Las diapositivas de
 # 05-diapositivas.md apuntan a estas mismas páginas. Si el texto cambia de
 # largo, regenerar el libro y reajustar las marcas y los `pagina:`.
-pagina_inicio: 4
+pagina_inicio: 129
 paginas_total: 16       # cuerpo 4–19; ejercicios y clave 20–26
 
 # --- Objetivos de aprendizaje -----------------------------------------

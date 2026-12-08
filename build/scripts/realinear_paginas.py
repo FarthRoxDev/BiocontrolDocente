@@ -8,9 +8,12 @@ parrafo— las secciones se corren de pagina y esas referencias quedan
 mintiendo. Una marca corrida es el expositor diciendo "abranlo en la 12" y
 la gente cayendo en la 11.
 
-    python3 build/scripts/construir_libro.py --capitulo cap01   # mide
+    python3 build/scripts/construir_libro_completo.py           # mide
     python3 build/scripts/realinear_paginas.py --capitulo cap01 # corrige
-    python3 build/scripts/construir_libro.py --capitulo cap01   # reimprime
+    python3 build/scripts/construir_libro_completo.py           # reimprime
+
+Las paginas de referencia son las del LIBRO COMPLETO, que es el que se
+reparte en clase.
 
 Con --verificar no escribe nada: solo informa y devuelve 1 si hay desfase.
 """
@@ -33,10 +36,12 @@ def main() -> int:
     a = ap.parse_args()
 
     dir_cap = RAIZ / "contenido" / "capitulos" / a.capitulo
-    mapa = RAIZ / "salidas" / "libro" / f"{a.capitulo}-paginas.json"
+    # La referencia es el LIBRO COMPLETO: es el que se reparte en clase, asi
+    # que todas las paginas citadas tienen que ser las suyas.
+    mapa = RAIZ / "salidas" / "libro-completo" / "mapas" / f"{a.capitulo}-paginas.json"
     if not mapa.exists():
-        print(f"error: falta {mapa}. Construi el libro primero:\n"
-              f"  python3 build/scripts/construir_libro.py --capitulo {a.capitulo}",
+        print(f"error: falta {mapa}. Construi el libro completo primero:\n"
+              f"  python3 build/scripts/construir_libro_completo.py",
               file=sys.stderr)
         return 2
 

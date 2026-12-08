@@ -9,6 +9,8 @@
   /* Cada módulo abre en página nueva y reinicia los contadores de
      figura, tabla y sección, que son por capítulo. */
   .bc-modulo{ break-before:page; }
+  .bc-apendice{ break-before:page; }
+  .bc-apendice__lista{ margin:var(--bc-s5) 0 0; padding-left:var(--bc-s5); }
   .bc-indice-general li{ font-size:var(--bc-t-cuerpo); }
   .bc-indice-general .bc-indice__num{ min-width:14mm; }
   .bc-indice-general .bc-indice--mod{ margin-top:var(--bc-s4); font-weight:700; }
@@ -124,11 +126,28 @@
   {{ ej.bloque('Ejercicios del módulo ' ~ c.modulo, c.ejercicios, c.clave,
                c.instruccion, 'ej-' ~ c.id) }}
   {% endif %}
-
-  {# Edición docente: la guía del módulo va después de sus ejercicios. #}
-  {% if c.guia_html %}{{ c.guia_html }}{% endif %}
 </div>
 {% endfor %}
+
+{# ---------- Apéndice docente ----------
+   Las guías van TODAS al final y fuera del índice general: así la edición
+   docente pagina exactamente igual que el libro del productor, y cada
+   «página N» que cite el guion es la misma página que tiene el productor
+   en la mano. Intercaladas entre módulos, corrían todo desde el módulo 2. #}
+{% if libro.es_docente %}
+<section class="bc-apendice bc-libro" id="apendice-docente">
+  <header class="bc-apertura">
+    <p class="bc-apertura__rotulo">Apéndice</p>
+    <h1 class="bc-apertura__titulo">Guías de clase y respuestas explicadas</h1>
+    <p class="bc-apertura__bajada">Solo para el docente. Las páginas que citan estas guías son las
+      del libro que tienen los productores.</p>
+    <ol class="bc-apendice__lista">
+      {% for c in capitulos %}<li>Módulo {{ c.modulo }} · {{ c.titulo }}</li>{% endfor %}
+    </ol>
+  </header>
+</section>
+{% for c in capitulos %}{% if c.guia_html %}{{ c.guia_html }}{% endif %}{% endfor %}
+{% endif %}
 
 </body>
 </html>

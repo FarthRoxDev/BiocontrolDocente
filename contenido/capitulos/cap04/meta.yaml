@@ -29,8 +29,8 @@ publico: "Productores agrícolas"
 
 # --- Paginación --------------------------------------------------------
 # Numeración GLOBAL del libro, medida en salidas/libro/cap04-paginas.json.
-# El cuerpo del capítulo ocupa las páginas 4–27 (los ejercicios van después).
-pagina_inicio: 4
+# El cuerpo del capítulo ocupa las páginas 34–57 (los ejercicios van después).
+pagina_inicio: 34
 paginas_total: 24
 
 # --- Objetivos de aprendizaje -----------------------------------------
