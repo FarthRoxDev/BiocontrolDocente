@@ -27,7 +27,7 @@ La diferencia entre calidad y salud del suelo es que:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**2. Materia orgánica en suelo tropical** *(página 38)*
+**2. Materia orgánica en suelo tropical** *(página 39)*
 
 En suelos de clima tropical como los nuestros, el porcentaje adecuado de materia
 orgánica debería estar:
@@ -39,7 +39,7 @@ orgánica debería estar:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**3. El error que anula todo lo demás** *(página 40)*
+**3. El error que anula todo lo demás** *(página 41)*
 
 Según el módulo, agregar microorganismos al suelo tiene sentido solamente si
 al mismo tiempo:
@@ -51,7 +51,7 @@ al mismo tiempo:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**4. Vida útil del producto artesanal** *(página 48)*
+**4. Vida útil del producto artesanal** *(página 49)*
 
 Un bioinsumo de nivel artesanal —hongos en arroz, bacterias en agua— no debería
 almacenarse más de:
@@ -63,7 +63,7 @@ almacenarse más de:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**5. Aplicación al suelo** *(página 53)*
+**5. Aplicación al suelo** *(página 55)*
 
 Cuando la aplicación de un producto biológico va al suelo o a la raíz, lo
 recomendado es:
@@ -79,7 +79,7 @@ recomendado es:
 ## B. Falso o verdadero
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**6. Suelo y cuidados** *(páginas 34, 37, 39 y 41)*
+**6. Suelo y cuidados** *(páginas 34, 37, 40 y 42)*
 
 | | Afirmación | F | V |
 |---|---|---|---|
@@ -91,7 +91,7 @@ recomendado es:
 :::
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**7. Bioinsumos: compra, mezcla y calidad** *(páginas 50, 52, 53 y 55)*
+**7. Bioinsumos: compra, mezcla y calidad** *(páginas 52, 53, 55 y 57)*
 
 | | Afirmación | F | V |
 |---|---|---|---|
@@ -107,7 +107,7 @@ recomendado es:
 ## C. Relacionar columnas
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**8. Los cuatro niveles tecnológicos** *(páginas 46 y 48)*
+**8. Los cuatro niveles tecnológicos** *(páginas 47 y 49)*
 
 Escriba en el paréntesis el número del nivel que corresponde a cada
 descripción.
@@ -121,7 +121,7 @@ descripción.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**9. Criterios de calidad: qué significa cada uno** *(página 55)*
+**9. Criterios de calidad: qué significa cada uno** *(página 57)*
 
 | Término | | Qué significa |
 |---|---|---|
@@ -132,7 +132,7 @@ descripción.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**10. A dónde va la aplicación** *(página 53)*
+**10. A dónde va la aplicación** *(página 55)*
 
 | Objetivo | | A dónde se dirige la aplicación |
 |---|---|---|
@@ -146,7 +146,7 @@ descripción.
 ## D. Casos de campo
 
 :::ejercicio{tipo="caso" renglones=10 recuadro=si}
-**11. El lote que no responde** *(páginas 38, 40 y 41)*
+**11. El lote que no responde** *(páginas 39, 41 y 42)*
 
 Don Rodrigo siembra tomate y chile en Alajuela. Su último análisis de suelo
 reporta **2,1 % de materia orgánica**. Nunca ha aplicado enmiendas de carbono
@@ -166,7 +166,7 @@ aplicó. No vio diferencia y dice que «el producto no sirve».
 :::
 
 :::ejercicio{tipo="caso" renglones=10 recuadro=si}
-**12. La compra en la agroveterinaria** *(páginas 50, 51 y 55)*
+**12. La compra en la agroveterinaria** *(páginas 52, 53 y 57)*
 
 Doña Marta va a comprar un biocontrolador para su lote de repollo. El vendedor
 le ofrece un producto en bolsa, sin número de registro, que solo dice
@@ -180,7 +180,7 @@ qué debería hacer doña Marta en cada caso.
 :::
 
 :::ejercicio{tipo="caso" renglones=8 recuadro=si}
-**13. Dos conceptos, un mostrador** *(páginas 42 y 44)*
+**13. Dos conceptos, un mostrador** *(páginas 43 y 45)*
 
 Un técnico le dice a usted que su finca necesita «bioprotección», y le ofrece
 una lista: un controlador biológico, un biofertilizante, un extracto de planta,
@@ -200,7 +200,7 @@ es control biológico.
 ## E. Cálculo sencillo
 
 :::ejercicio{tipo="calculo" renglones=8}
-**14. La enmienda de carbono insoluble** *(página 39)*
+**14. La enmienda de carbono insoluble** *(página 40)*
 
 Usted va a aplicar al voleo una enmienda comercial de carbono insoluble en un
 lote de **7 500 m²**. El material del curso indica que estas enmiendas se suelen
@@ -219,10 +219,10 @@ usar **entre 25 y 50 kg por hectárea**.
 
 :::clave
 1. **b)** La calidad dice qué tan bueno es el suelo para el cultivo que se quiere sembrar; la salud dice cómo están hoy sus propiedades dinámicas (página 36).
-2. **b)** Entre el 3 y el 5 %. Por debajo de 3 % el suelo es deficiente y de baja calidad agrícola (página 38).
-3. **c)** Se está mejorando a la vez la incorporación de materia orgánica y de carbono insoluble. Es la advertencia expresa del material (página 40).
-4. **a)** 2 días: son de uso inmediato y pierden más del 50 % de viabilidad cada 24 horas (página 48).
-5. **b)** El doble de la cantidad normal de agua, más una sustancia penetrante (página 53).
+2. **b)** Entre el 3 y el 5 %. Por debajo de 3 % el suelo es deficiente y de baja calidad agrícola (página 39).
+3. **c)** Se está mejorando a la vez la incorporación de materia orgánica y de carbono insoluble. Es la advertencia expresa del material (página 41).
+4. **a)** 2 días: son de uso inmediato y pierden más del 50 % de viabilidad cada 24 horas (página 49).
+5. **b)** El doble de la cantidad normal de agua, más una sustancia penetrante (página 55).
 6. a) **V**. b) **F** — el carbono insoluble tarda entre 100 y 200 años en formarse. c) **V**. d) **F** — la labranza destruye el hábitat de los microorganismos. e) **V**.
 7. a) **F** — lo que importa es el ingrediente activo, con su nombre científico; el nombre comercial no dice qué trae adentro. b) **V**. c) **V**. d) **F** — algunos principios activos de los insumos biológicos pueden causar reacciones alérgicas en personas y animales. e) **V**.
 8. De arriba abajo: **(3) (4) (1) (2)**.

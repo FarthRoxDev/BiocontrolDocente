@@ -9,7 +9,10 @@ ninguna**, porque un productor puede actuar sobre un número equivocado.
 - MSc. William Watson Guido (Biofertilización y micorrizas): **respondió.**
   Envió el desarrollo de presentaciones comerciales, que era el único
   pendiente de su módulo. No necesita correo nuevo.
-- Los demás siguen pendientes; abajo va un correo por docente.
+- Dr. William Rivera Méndez (Salud del suelo): **respondió en parte** el
+  11 dic con el documento revisado (figuras, bibliografía, dirección del SFE).
+  Su correo de abajo ya pide solo los cuatro puntos que faltan.
+- Barboza y Chacón siguen pendientes; abajo va un correo por docente.
 - El material de poscosecha llegó sin autor. Todo indica que es del
   Dr. Randall Chacón Cerdas, así que va en el mismo correo que insectos.
 
@@ -64,49 +67,37 @@ agropecuaria sostenible para agricultores y extensionistas.*
 ## Módulo 2 — Salud del suelo y biocontrol de enfermedades y plagas
 **Para:** Dr. William Rivera Méndez
 
-> **Asunto:** Libro del curso — figuras, referencias y algunos datos del módulo de salud del suelo
+*Versión del 11 dic: el documento revisado ya trajo las figuras, la
+bibliografía y la dirección del SFE. Este correo pide solo lo que falta.*
+
+> **Asunto:** Libro del curso — cuatro datos que faltan del módulo de salud del suelo
 >
 > Estimado Dr. Rivera:
 >
-> Muchas gracias por el capítulo de salud del suelo y biocontrol. Ya está
-> convertido en libro para el productor, presentación y edición docente, y
-> el material quedó muy sólido; la idea central del módulo —que agregar
-> microorganismos no sirve si no se sube a la vez el carbono del suelo— la
-> tratamos como la página más importante del capítulo.
+> Muchas gracias por la versión revisada del capítulo. Ya incorporamos las
+> cuatro figuras, la bibliografía completa al final del módulo y la
+> plataforma de insumos del Servicio Fitosanitario del Estado; también
+> indicamos que la versión digital del manual se le solicita a usted por
+> correo.
 >
-> Al procesar el archivo notamos que algunas cosas se perdieron, y hay otras
-> que nos ayudarían a completarlo:
->
-> **Lo que se perdió en el archivo**
->
-> 1. **Las cuatro figuras.** El texto las menciona, pero el documento no trae
->    ninguna imagen incrustada: 2.1 *Concepto de salud del suelo*, 2.2
->    *Técnicas de protección del carbono del suelo*, 2.3 *El concepto de
->    Bioprotección* y 2.4 *Tipologías de los bioinsumos biológicos usados en
->    América Latina*. ¿Nos las podría enviar sueltas, en PNG o JPG?
-> 2. **Las referencias bibliográficas.** Las citas quedaron como paréntesis
->    vacíos en todo el documento y la sección de bibliografía quedó en
->    blanco; parece que se perdieron los campos del gestor al exportar.
-> 3. **Las dos direcciones web.** La de la plataforma para consultar los
->    registros de bioinsumos quedó como «XXXXXXXXXXXXX», y la del manual de
->    libre acceso quedó en blanco. Son las que le permiten al productor
->    verificar un producto antes de comprarlo.
+> Nos quedan cuatro puntos para cerrar el módulo:
 >
 > **Datos que el material no especifica**
 >
-> 4. **Vida útil del cuarto nivel tecnológico** (micropartículas poliméricas,
->    ARN de interferencia). Para los otros tres niveles el texto la indica.
-> 5. **Rangos adecuados del Cuadro 2.1.** El cuadro lista qué propiedades
+> 1. **Vida útil del cuarto nivel tecnológico** (micropartículas poliméricas,
+>    ARN de interferencia). Para los otros tres niveles el texto la indica;
+>    en el libro ese espacio quedó marcado como pendiente.
+> 2. **Rangos adecuados del Cuadro 2.1.** El cuadro lista qué propiedades
 >    analizar antes de sembrar, pero solo da valores de referencia para
 >    materia orgánica y conductividad eléctrica. Con los rangos del resto, el
 >    productor podría leer su propio análisis de suelo.
 >
 > **Dos temas del temario que el material no desarrolla**
 >
-> 6. **Usos recomendados según la preparación del suelo y la etapa del
+> 3. **Usos recomendados según la preparación del suelo y la etapa del
 >    cultivo.** El documento da recomendaciones generales de aplicación, pero
 >    no un calendario por etapa: siembra, trasplante, desarrollo, floración.
-> 7. **Casos de biocontrol aplicado.** El capítulo explica muy bien el
+> 4. **Casos de biocontrol aplicado.** El capítulo explica muy bien el
 >    concepto y la clasificación, pero no trae ejemplos de qué organismo se
 >    usa contra qué problema, que es lo que más aterriza el tema en clase.
 >

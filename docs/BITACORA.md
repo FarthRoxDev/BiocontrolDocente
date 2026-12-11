@@ -112,6 +112,29 @@ rutas de imágenes): el número que se imprime sale de `modulo:` en cada
   página).
 - Todo dice «módulo»; antes se mezclaba con «capítulo».
 
+### 11 de diciembre — llega el documento revisado de Rivera
+- William Rivera mandó su capítulo corregido: trae las cuatro figuras, las
+  citas completas, la bibliografía (23 referencias) y la dirección de la
+  plataforma del SFE. No trae los otros cuatro datos que se le pidieron.
+- El contenedor de trabajo se había reiniciado: se perdieron `salidas/` y los
+  originales locales (los dos se regeneran o viven en OneDrive). Se
+  reinstalaron dependencias con `requisitos.txt`; `comprobar_entorno.py` en
+  verde.
+- Antes de tocar nada se construyó el libro completo y se guardó como
+  referencia («antes»). Las figuras alargan el módulo 2 de forma desigual,
+  así que sumar un número fijo a las páginas citadas no servía. Se escribió
+  `remapear_paginas.py`: compara el texto de cada página vieja con el libro
+  nuevo y mueve cada cita a donde quedó su contenido; si la página abría una
+  sección, la cita sigue a la sección.
+- Al revisar a mano las citas del módulo 2 aparecieron errores **anteriores**
+  y repartidos en todos los módulos: tablas, figuras y actividades citadas una
+  página antes de donde se imprimen, pies de diapositiva con la numeración
+  vieja de figuras, y concordancias rotas del cambio «Cuadro» → «Tabla»
+  («el Tabla 3.1.4»), algunas apuntando además a la tabla equivocada. Se
+  verificaron todas contra el PDF y se corrigieron.
+- La bibliografía, puesta después del resumen, separaba el título «Resumen del
+  módulo» de su recuadro. Las referencias pasan antes del resumen.
+
 ---
 
 ## Errores propios encontrados y corregidos
@@ -129,6 +152,10 @@ Se documentan porque se repiten fácil, sobre todo con trabajo en paralelo.
 | Ejercicios del libro completo impresos como código | revisión del usuario | una sola macro de ejercicios para las dos salidas |
 | Presentaciones en verde tras el cambio a azul | verificación pedida por el usuario | mismo criterio de color en libro y diapositivas |
 | Edición docente con 2 páginas de corrimiento y ejercicios ~18 páginas más atrás | lo señaló un agente al integrar un módulo | guía al final y fuera del índice; se verifica que las dos ediciones coincidan |
+
+| Concordancia «el Tabla» y tablas equivocadas tras reemplazar «Cuadro N» por «Tabla M.N» | revisión de citas al integrar a Rivera | se mapea cada cuadro de la fuente a la tabla que de verdad se imprime, y se verifica contra el PDF |
+| Citas a tablas y actividades una página antes de donde se imprimen | cruce automático de «Tabla X, página N» con el PDF | se corrigen con la página real; queda el cruce como verificación |
+| Portada del mazo y marca de apertura sin realinear (no tienen sección) | rango de páginas por módulo | `remapear_paginas.py` también mueve los `pagina:` sin sección |
 
 **Lección general:** las piezas que se referencian entre sí (libro, mazo, guion,
 índice) se desfasan cuando se generan por separado. Los verificadores

@@ -13,7 +13,7 @@ es_muestra: false
 
 # --- Atribución --------------------------------------------------------
 docente: "Dr. William Rivera Méndez"
-fuente_original: "salud-suelo-control-biologico.docx"
+fuente_original: "salud-suelo-control-biologico.docx"  # versión revisada del 11 dic. (el docente la mandó como «Capitulo_2._Salud_del_suelo_y_control_biológico.docx»)
 
 # --- Clase -------------------------------------------------------------
 duracion: "90 min"
@@ -69,11 +69,12 @@ archivos:
   diapositivas: 05-diapositivas.md
 
 # --- Control de datos faltantes ---------------------------------------
-# El material original no traía ninguna de las cuatro figuras que su texto
-# referencia (2.1 a 2.4), perdió 18 citas bibliográficas al exportar y dejó
-# la dirección de la plataforma de registros como «XXXXXXXXXXXXX».
+# La versión revisada del documento (11 dic.) trajo las cuatro figuras, la
+# bibliografía y la dirección de la plataforma del SFE. Queda pendiente la
+# vida útil del cuarto nivel tecnológico, más los puntos del temario que el
+# material no cubre (ver docs/PENDIENTES.md).
 # Buscar los marcadores <!-- FALTA: confirmar con el docente --> antes de
-# aprobar el capítulo.
+# aprobar el módulo.
 datos_pendientes: true
 
 # --- Identidad de la obra ---------------------------------------------

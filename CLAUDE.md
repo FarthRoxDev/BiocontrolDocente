@@ -63,6 +63,10 @@ python3 build/scripts/construir_libro.py --capitulo capNN --edicion docente
 # 2. libro completo: mide la paginación de referencia
 python3 build/scripts/construir_libro_completo.py
 # 3. referencias a esas páginas, módulo por módulo
+#    (si un módulo cambió de largo: ANTES de tocar el contenido guardar una
+#    copia del libro completo y de salidas/libro-completo/mapas/, y aquí correr
+#    remapear_paginas.py --antes copia.pdf --mapas-antes copia-mapas --escribir,
+#    que mueve las páginas citadas en prosa según dónde quedó su contenido)
 python3 build/scripts/realinear_paginas.py --capitulo capNN
 # 4. reimprimir con los números buenos, en las dos ediciones
 python3 build/scripts/construir_libro_completo.py

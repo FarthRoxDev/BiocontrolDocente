@@ -29,6 +29,7 @@ convierte en cajas con el color del token correspondiente.
 :::actividad       (ejercicio intercalado en la página)
 :::figura{src="../../../diseno/assets/capNN/foto.jpg" pie="..."}
 :::tabla{titulo="..."}
+:::referencias     (bibliografía del docente, letra chica, al final del módulo)
 ```
 
 ## Sincronización libro ↔ presentación

@@ -16,7 +16,7 @@ verla. El razonamiento ampliado de cada uno está en la edición docente.
 ## A. Selección única
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**1. Para qué sirve la poscosecha** *(página 104)*
+**1. Para qué sirve la poscosecha** *(página 107)*
 
 El manejo poscosecha sirve principalmente para:
 
@@ -27,7 +27,7 @@ El manejo poscosecha sirve principalmente para:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**2. El daño que no se ve** *(página 105)*
+**2. El daño que no se ve** *(página 108)*
 
 Una pieza se empaca aparentemente sana y tres días después el cliente reporta
 oscurecimiento y ablandamiento. La explicación más probable es:
@@ -39,7 +39,7 @@ oscurecimiento y ablandamiento. La explicación más probable es:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**3. Qué hace el desinfectante del tanque** *(página 111)*
+**3. Qué hace el desinfectante del tanque** *(página 114)*
 
 El antimicrobiano autorizado que se agrega al agua de lavado se usa
 principalmente para:
@@ -51,7 +51,7 @@ principalmente para:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**4. El agua que se ve limpia** *(páginas 111–112)*
+**4. El agua que se ve limpia** *(páginas 114–115)*
 
 El agua del tanque se ve igual que en la mañana, pero ya pasaron varias toneladas
 de producto. Lo correcto es:
@@ -63,7 +63,7 @@ de producto. Lo correcto es:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**5. Por dónde empezar a invertir** *(páginas 116–117)*
+**5. Por dónde empezar a invertir** *(páginas 119–120)*
 
 Un productor tiene un 20 % de rechazo y le ofrecen un sistema de atmósfera
 modificada. La secuencia racional indica:
@@ -79,7 +79,7 @@ modificada. La secuencia racional indica:
 ## B. Falso o verdadero
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**6. Diagnóstico y cadena** *(páginas 104–108)*
+**6. Diagnóstico y cadena** *(páginas 107–111)*
 
 | | Afirmación | F / V |
 |---|---|---|
@@ -91,7 +91,7 @@ modificada. La secuencia racional indica:
 :::
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**7. Agua, frío y residuos** *(páginas 110–115)*
+**7. Agua, frío y residuos** *(páginas 113–118)*
 
 | | Afirmación | F / V |
 |---|---|---|
@@ -107,7 +107,7 @@ modificada. La secuencia racional indica:
 ## C. Relacionar columnas
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**8. Etapa y su riesgo prioritario** *(página 108)*
+**8. Etapa y su riesgo prioritario** *(página 111)*
 
 Una el punto crítico con el riesgo que lo caracteriza.
 
@@ -120,7 +120,7 @@ Una el punto crítico con el riesgo que lo caracteriza.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**9. Nivel de inversión y su riesgo** *(página 116)*
+**9. Nivel de inversión y su riesgo** *(página 119)*
 
 Una el tratamiento con lo que puede salir mal si se aplica mal.
 
@@ -133,7 +133,7 @@ Una el tratamiento con lo que puede salir mal si se aplica mal.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**10. Términos del módulo** *(páginas 105, 109, 111, 115)*
+**10. Términos del módulo** *(páginas 108, 112, 114, 118)*
 
 | Término | | Definición |
 |---|---|---|
@@ -148,7 +148,7 @@ Una el tratamiento con lo que puede salir mal si se aplica mal.
 ## D. Casos de campo
 
 :::ejercicio{tipo="caso" renglones=8}
-**11. La mañana en la bodega de doña Marta** *(páginas 109–115)*
+**11. La mañana en la bodega de doña Marta** *(páginas 112–118)*
 
 Doña Marta recibe tomate de tres proveedores en San Carlos. Esta mañana, en su
 bodega: la fruta llegó en sacos que se vaciaron desde la altura del pecho a la
@@ -161,7 +161,7 @@ quedó al sol esperando chofer.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**12. El plan 3 + 2 de don Rafael** *(página 118)*
+**12. El plan 3 + 2 de don Rafael** *(página 121)*
 
 Don Rafael detectó un 20 % de rechazo por pudrición al recibir el lote A, y
 comparando registros ubicó el punto crítico en el transporte.
@@ -173,7 +173,7 @@ pueda empeorar para lograrla.
 :::
 
 :::ejercicio{tipo="caso" renglones=5}
-**13. El tanque de la tarde** *(páginas 111–112)*
+**13. El tanque de la tarde** *(páginas 114–115)*
 
 A las cuatro de la tarde entra al tanque de lavado un lote con varias piezas
 visiblemente podridas. El operario dice: «no importa, el agua lleva
@@ -189,7 +189,7 @@ ahora con el tanque y con el registro.
 ## E. Cálculo sencillo
 
 :::ejercicio{tipo="calculo" renglones=6}
-**14. El porcentaje de rechazo y lo que cuesta** *(páginas 119–120)*
+**14. El porcentaje de rechazo y lo que cuesta** *(páginas 122–123)*
 
 Don Rafael evaluó un lote de 1 500 kg y descartó 270 kg. El valor del producto
 es de ₡600 por kilo. **Las tres cifras son ficticias**, puestas solo para

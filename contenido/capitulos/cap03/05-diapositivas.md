@@ -6,7 +6,7 @@
      Cada diapositiva declara `pagina:` = página GLOBAL del libro que el
      productor tiene abierta, y `seccion:` = slug de la sección en
      salidas/libro/cap03-paginas.json. El cuerpo del módulo ocupa las
-     páginas 65–96 del libro; los ejercicios van después.
+     páginas 68–99 del libro; los ejercicios van después.
 
      Datos pendientes que arrastra este mazo, y que NO se improvisan en
      clase:
@@ -18,7 +18,7 @@
 
 ---
 slide: 1
-pagina: 66
+pagina: 69
 seccion: lo-que-va-a-poder-hacer-al-terminar
 titulo: "Monitoreo y control de insectos"
 subtitulo: "Módulo 3.1 — Biotecnología agrícola aplicada"
@@ -34,17 +34,17 @@ Normalmente el silencio es la respuesta; dejarlo sonar.
 
 Decir la tesis del día en una línea: **cada aplicación innecesaria cuesta
 tres veces — producto, benéficos y resistencia.** Mandarlos a abrir el libro
-en la **página 66** y leer los objetivos sin desarrollarlos.
+en la **página 69** y leer los objetivos sin desarrollarlos.
 :::
 
 ---
 slide: 2
-pagina: 66
+pagina: 69
 seccion: el-proceso-completo-de-un-vistazo
 titulo: "No es una acción: es un proceso que se repite"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-1.png"
-pie: "Figura 1 del libro, página 66."
+pie: "Figura 3.1.1 del libro, página 69."
 ---
 
 Diagnosticar · Monitorear · Interpretar · Decidir · Manejar · Evaluar
@@ -65,7 +65,7 @@ normalmente?».
 
 ---
 slide: 3
-pagina: 67
+pagina: 70
 seccion: diagnostico-cuatro-palabras-que-no-son-lo-mismo
 titulo: "Cuatro palabras que no son lo mismo"
 layout: columnas
@@ -93,12 +93,12 @@ fitotoxicidad, daño mecánico o enfermedad. Aplicar insecticida ahí no
 resuelve nada, sube el costo y mata benéficos.
 
 El diagnóstico se arma con **varias evidencias**, nunca con una sola
-observación. Glosario del libro en la página 67.
+observación. Glosario del libro en la página 70.
 :::
 
 ---
 slide: 4
-pagina: 68
+pagina: 71
 seccion: encontrar-un-insecto-no-es-encontrar-al-culpable
 titulo: "El insecto encontrado no siempre es el culpable"
 layout: tabla
@@ -117,7 +117,7 @@ layout: tabla
 ocasional, polinizador, depredador o parasitoide. Preguntar quién ha matado
 alguna vez una mariquita creyendo que era plaga.
 
-Después el Cuadro 1 completo del libro (página 68), que trae además los
+Después la Tabla 3.1.1 completa del libro (página 72), que trae además los
 grupos asociados a cada tipo de daño. Advertir en voz alta: es **orientación,
 no identificación definitiva** — un mismo daño lo producen especies
 distintas, y una especie produce daños distintos según su estado.
@@ -128,7 +128,7 @@ que la diferencia entre en la mano, no solo en la vista.
 
 ---
 slide: 5
-pagina: 69
+pagina: 72
 seccion: donde-mirar-organo-por-organo
 titulo: "El envés es el órgano que casi nadie revisa"
 layout: vinetas
@@ -143,7 +143,7 @@ layout: vinetas
 
 :::notas
 **24–32 min · Actividad de campo.** Si se puede salir, hacer la actividad de
-la página 69: diez plantas, seis órganos, un minuto por planta, anotando solo
+la página 72: diez plantas, seis órganos, un minuto por planta, anotando solo
 el órgano y si fue daño, síntoma o signo. Si no se puede salir, hacerlo con
 plantas en maceta o con fotos.
 
@@ -157,12 +157,12 @@ Al volver, preguntar: «¿cuál es el órgano que usted nunca revisaba?».
 
 ---
 slide: 6
-pagina: 71
+pagina: 74
 seccion: la-secuencia-de-diagnostico-paso-a-paso
 titulo: "Primero mirar, después pensar"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-6.png"
-pie: "Figura 2 del libro, página 71. Pasos 1–5: observar. Pasos 6–10: razonar."
+pie: "Figura 3.1.2 del libro, página 75. Pasos 1–5: observar. Pasos 6–10: razonar."
 ---
 
 El paso 10 produce una **causa probable**, no un diagnóstico cerrado.
@@ -171,12 +171,12 @@ El paso 10 produce una **causa probable**, no un diagnóstico cerrado.
 **32–38 min.** Recorrer la secuencia marcando el corte entre observar
 (pasos 1 a 5) y razonar (6 a 10).
 
-Enlazar con la página 70 del libro: el **patrón en el lote** —una planta,
+Enlazar con la página 73 del libro: el **patrón en el lote** —una planta,
 focos, bordes, filas, uniforme, o coincidiendo con zonas húmedas o secas— es
 evidencia diagnóstica, pero no se usa aislada. Y los **antecedentes**: cuándo
 empezó, lluvias, agroquímicos, cambio de riego, podas, etapa sensible.
 
-Usar el ejemplo de los dos lotes de chile (página 70): el mismo amarillamiento
+Usar el ejemplo de los dos lotes de chile (página 73): el mismo amarillamiento
 en manchones con melaza, y en franja siguiendo la línea de riego. Mismo
 síntoma, causa distinta.
 
@@ -186,13 +186,13 @@ desconocida, regulada o cuarentenaria, **se pide apoyo especializado**.
 
 ---
 slide: 7
-pagina: 72
+pagina: 75
 seccion: monitoreo-mirar-siempre-igual
 titulo: "Monitorear es mirar siempre igual"
 layout: dato
 dato: "Comparable"
 cita: "El valor del monitoreo está en usar un procedimiento lo bastante consistente como para comparar las observaciones entre fechas."
-fuente: "Libro, página 72"
+fuente: "Libro, página 75"
 ---
 
 :::notas
@@ -209,7 +209,7 @@ diapositiva 9: **las trampas no sustituyen la inspección de la planta**.
 
 ---
 slide: 8
-pagina: 73
+pagina: 76
 seccion: el-recorrido-que-no-se-quede-en-el-borde
 titulo: "La W no es una figura bonita"
 layout: vinetas
@@ -221,7 +221,7 @@ layout: vinetas
 - Revisar solo lo dañado sobreestima la incidencia
 
 :::notas
-**43–50 min · Actividad.** Hacer la actividad de la página 73: cada quien
+**43–50 min · Actividad.** Hacer la actividad de la página 77: cada quien
 dibuja su lote, traza la W con sus paradas y marca con otro color los puntos
 de inspección dirigida (borde del viento, zona húmeda, foco del año pasado,
 entrada).
@@ -229,7 +229,7 @@ entrada).
 El propósito de la W no es geométrico: es **no quedarse en bordes, caminos y
 puntos de acceso fácil**.
 
-Complementar con la página 74: no buscar solo adultos. Huevos, larvas, ninfas,
+Complementar con la página 77: no buscar solo adultos. Huevos, larvas, ninfas,
 pupas visibles, exuvias e individuos parasitados. Varios estados en la misma
 planta = población establecida y reproduciéndose.
 
@@ -240,7 +240,7 @@ preguntan, anotarlo para consultarlo con el docente.
 
 ---
 slide: 9
-pagina: 76
+pagina: 79
 seccion: trampas-amarillas-y-azules
 titulo: "La amarilla abre el panorama; la azul afina la lectura de trips"
 layout: tabla
@@ -257,7 +257,7 @@ layout: tabla
 voladores**: llegada, zonas de mayor actividad, cambios relativos entre
 fechas. Hay otros colores, y algunas llevan feromonas, semioquímicos o luz.
 
-Pasar enseguida a la página 77: para comparar hay que mantener constantes
+Pasar enseguida a la página 80: para comparar hay que mantener constantes
 color, tamaño, ubicación, altura, tiempo de exposición, frecuencia de cambio
 e identificación. Y en cada lectura anotar código, ubicación, fecha de
 instalación, fecha de lectura, grupos objetivo y capturas.
@@ -265,13 +265,13 @@ instalación, fecha de lectura, grupos objetivo y capturas.
 Escribir la regla de oro en la pizarra y dejarla ahí el resto de la clase:
 **la trampa detecta actividad; la planta confirma lo que pasa en el cultivo.**
 
-Contar el ejemplo del tomate (página 77): trampas que suben, cincuenta plantas
+Contar el ejemplo del tomate (página 80): trampas que suben, cincuenta plantas
 sin una ninfa, cultivo vecino recién cosechado.
 :::
 
 ---
 slide: 10
-pagina: 78
+pagina: 81
 seccion: el-registro-convertir-lo-que-vio-en-algo-comparable
 titulo: "Si cambia la unidad, perdió la serie"
 layout: tabla
@@ -282,7 +282,7 @@ layout: tabla
 | 15/06 | A2 | Floración | Trips | adultos/trampa/7 d | 18 | Leve, reciente | Moderados | Seco | Aumentar monitoreo |
 
 :::notas
-**57–63 min · Actividad.** Es el Cuadro 4 del libro. Hacer que copien las diez
+**57–63 min · Actividad.** Es la Tabla 3.1.5 del libro. Hacer que copien las diez
 columnas en una hoja o en el celular y llenen una fila con el recorrido de la
 actividad anterior.
 
@@ -300,13 +300,13 @@ finca?». Sin respuesta a eso, el registro se corta la primera semana ocupada.
 
 ---
 slide: 11
-pagina: 79
+pagina: 82
 seccion: tendencia-el-numero-de-hoy-no-dice-nada-solo
 titulo: "Las dos terminan en 12 y no significan lo mismo"
 layout: dato
 dato: "10 · 11 · 10 · 12   vs.   2 · 4 · 7 · 12"
 cita: "La pregunta principal no es cuántos hay, sino si aumentan, disminuyen o se mantienen."
-fuente: "Libro, página 79"
+fuente: "Libro, página 82"
 ---
 
 :::notas
@@ -325,7 +325,7 @@ funcionó.
 
 ---
 slide: 12
-pagina: 81
+pagina: 84
 seccion: la-pagina-que-no-puede-ignorar-cuando-intervenir
 titulo: "Si se lleva una sola página, que sea esta"
 layout: columnas
@@ -364,43 +364,43 @@ de registro que uno validado.
 
 ---
 slide: 13
-pagina: 82
+pagina: 85
 seccion: la-matriz-de-decision
 titulo: "De seis situaciones, una sola termina en aplicar"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-5.png"
-pie: "Figura 3 del libro, página 82: del monitoreo a la decisión."
+pie: "Figura 3.1.3 del libro, página 86: del monitoreo a la decisión."
 ---
 
-Cuadro 5: las otras cinco terminan en seguir mirando.
+Tabla 3.1.8: las otras cinco terminan en seguir mirando.
 
 :::notas
-**75–82 min.** Leer el Cuadro 5 del libro fila por fila y hacer que el grupo
+**75–82 min.** Leer la Tabla 3.1.8 del libro fila por fila y hacer que el grupo
 cuente cuántas respuestas son «aplicar». Solo una: *considerar una medida
 MIP*, cuando hay población creciente + daño creciente + etapa crítica.
 
-Aprovechar para cerrar la página 80: la etapa del cultivo (hay etapas críticas
+Aprovechar para cerrar la página 83: la etapa del cultivo (hay etapas críticas
 donde un daño pequeño pesa mucho), el clima como contexto y los **benéficos**
 registrados como ausentes, escasos, moderados o abundantes. Una población alta
 que baja con benéficos abundantes no se trata igual que una que sube en un
 lote sin enemigos naturales.
 
-Advertencia de la página 80: aplicar amplio espectro sobre un lote con
+Advertencia de la página 83: aplicar amplio espectro sobre un lote con
 benéficos abundantes elimina al que trabajaba gratis, y el rebrote suele ser
 peor que la población original.
 
-Y la página 83: después de intervenir, **volver a monitorear**. Sin eso nunca
+Y la página 86: después de intervenir, **volver a monitorear**. Sin eso nunca
 se sabe si sirvió.
 :::
 
 ---
 slide: 14
-pagina: 84
+pagina: 87
 seccion: mip-por-niveles-empezar-por-lo-preventivo
 titulo: "Se empieza por arriba y se baja solo si hace falta"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-4.png"
-pie: "Figura 4 del libro, página 84: el MIP por niveles."
+pie: "Figura 3.1.4 del libro, página 87: el MIP por niveles."
 ---
 
 :::notas
@@ -416,7 +416,7 @@ poda de brotes, retiro de frutos, mallas, barreras, embolsado) — y tratar el
 foco antes que el lote.
 
 Nivel 3: distinguir biológico **natural**, por **conservación** y
-**aumentativo**. Y la advertencia de la página 86: «biológico» no es
+**aumentativo**. Y la advertencia de la página 89: «biológico» no es
 automáticamente inocuo; algunos bioplaguicidas tienen efectos adversos,
 incluso subletales, sobre polinizadores. Toda herramienta se evalúa por
 eficacia, selectividad y riesgo.
@@ -424,7 +424,7 @@ eficacia, selectividad y riesgo.
 
 ---
 slide: 15
-pagina: 87
+pagina: 90
 seccion: nivel-4-control-quimico-responsable
 titulo: "Cuatro condiciones antes de aplicar, no tres"
 layout: vinetas
@@ -442,7 +442,7 @@ poder contestar en cada una.
 Definir **cobertura** con el ejemplo del envés: si la gota solo moja el haz,
 la cobertura fue mala aunque el tanque se haya vaciado completo.
 
-Para la condición 4, la lista de verificación de la página 87 antes de
+Para la condición 4, la lista de verificación de la página 90 antes de
 aplicar: floración del cultivo y de las malezas, actividad de abejas, malezas
 florecidas, viento, restricciones de etiqueta y riesgo de deriva. Una
 aplicación en plena floración puede costar el cuajado que se quería proteger.
@@ -453,12 +453,12 @@ acción, que viene en dos diapositivas.
 
 ---
 slide: 16
-pagina: 88
+pagina: 91
 seccion: resistencia-la-que-cambia-es-la-poblacion
 titulo: "La que cambia es la población, no el producto"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-3.png"
-pie: "Figura 5 del libro, página 88: cómo se selecciona la resistencia."
+pie: "Figura 3.1.5 del libro, página 92: cómo se selecciona la resistencia."
 ---
 
 Resistencia = reducción **heredable** de la susceptibilidad.
@@ -476,7 +476,7 @@ repetida al **mismo ingrediente activo**, aunque los productos se llamen
 distinto. Se acelera con aplicaciones frecuentes, mismo modo de acción,
 tratamiento **por calendario** y dependencia del control químico.
 
-Enlazar con la página 89 (Cuadro 6): antes de sospechar resistencia hay que
+Enlazar con la página 93 (Tabla 3.1.10): antes de sospechar resistencia hay que
 descartar mala cobertura, dosis incorrecta, aplicación tardía, lluvia
 posterior y producto no apropiado. Una falla de control es señal para
 investigar, no prueba de resistencia.
@@ -484,7 +484,7 @@ investigar, no prueba de resistencia.
 
 ---
 slide: 17
-pagina: 91
+pagina: 94
 seccion: la-otra-pagina-clave-rotar-por-modo-de-accion
 titulo: "Cambiar de marca no es cambiar de modo de acción"
 layout: tabla
@@ -510,25 +510,25 @@ Rotar de verdad es alternar grupos diferentes (Grupo 1 → Grupo 2 → Grupo 3),
 con productos autorizados, eficaces y usados conforme a la etiqueta, evitando
 exponer generaciones sucesivas al mismo grupo.
 
-Página 93: la dosis es **la de la etiqueta** —ni subdosificar ni aumentar
+Página 96: la dosis es **la de la etiqueta** —ni subdosificar ni aumentar
 arbitrariamente—; la mala cobertura **simula** resistencia; y una mezcla no
 garantiza mejor manejo de resistencia.
 
 **Dato pendiente, no improvisar:** el material no trae la secuencia concreta
 de grupos IRAC ni la duración de las ventanas para los cultivos del curso.
 
-Actividad de la página 93: auditar la temporada pasada y contar cuántas veces
+Actividad de la página 97: auditar la temporada pasada y contar cuántas veces
 seguidas aparece el mismo grupo.
 :::
 
 ---
 slide: 18
-pagina: 94
+pagina: 97
 seccion: que-hacer-cuando-sospecha-resistencia
 titulo: "Subir la dosis y mezclar a ojo empeora todo"
 layout: imagen
 imagen: "../../../diseno/assets/cap03/monitoreo-control-insectos-img-2.png"
-pie: "Figura 6 del libro, página 94."
+pie: "Figura 3.1.6 del libro, página 98."
 ---
 
 Menos aplicaciones + mejor momento + mejor cobertura + dosis correcta +
@@ -536,11 +536,11 @@ rotación real + MIP = **menor presión de selección**
 
 :::notas
 **115–120 min · Cierre.** Señalar que los pasos 3, 4 y 5 de la figura son
-justamente las situaciones del Cuadro 6 que se confunden con resistencia:
+justamente las situaciones de la Tabla 3.1.10 que se confunden con resistencia:
 descartarlas primero ahorra cambiar de producto sin necesidad.
 
-Leer la fórmula de la página 95 en voz alta y dejarla proyectada mientras se
-repasa el resumen del módulo (página 96).
+Leer la fórmula de la página 98 en voz alta y dejarla proyectada mientras se
+repasa el resumen del módulo (página 99).
 
 Cierre accionable, tres compromisos que cada quien escribe en su libro:
 1. la ruta de monitoreo que va a repetir todas las semanas,

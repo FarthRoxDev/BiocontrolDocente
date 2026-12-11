@@ -16,7 +16,7 @@ verla. El razonamiento ampliado de cada uno está en la edición docente.
 ## A. Selección única
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**1. Qué es un biofertilizante** *(página 129)*
+**1. Qué es un biofertilizante** *(página 132)*
 
 Un biofertilizante se diferencia de un fertilizante químico principalmente porque:
 
@@ -27,7 +27,7 @@ Un biofertilizante se diferencia de un fertilizante químico principalmente porq
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**2. Micorrizas y raíz viva** *(página 132)*
+**2. Micorrizas y raíz viva** *(página 135)*
 
 Las micorrizas son biotrofos obligados. La consecuencia práctica es que:
 
@@ -38,7 +38,7 @@ Las micorrizas son biotrofos obligados. La consecuencia práctica es que:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**3. El problema del fósforo** *(página 134)*
+**3. El problema del fósforo** *(página 137)*
 
 En el suelo, la mayor parte del fósforo total está:
 
@@ -49,7 +49,7 @@ En el suelo, la mayor parte del fósforo total está:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**4. Qué hacen las PGPR** *(página 135)*
+**4. Qué hacen las PGPR** *(página 138)*
 
 Las bacterias promotoras del crecimiento vegetal actúan principalmente:
 
@@ -60,7 +60,7 @@ Las bacterias promotoras del crecimiento vegetal actúan principalmente:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**5. Repetición de aplicaciones** *(páginas 135 y 138)*
+**5. Repetición de aplicaciones** *(páginas 138 y 141)*
 
 De los cuatro grupos, el que lleva aplicaciones repetidas cada 15 a 30 días es:
 
@@ -75,7 +75,7 @@ De los cuatro grupos, el que lleva aplicaciones repetidas cada 15 a 30 días es:
 ## B. Falso o verdadero
 
 :::ejercicio{tipo="falso-verdadero" renglones=2}
-**6. Sobre los cuatro grupos** *(páginas 129–135)*
+**6. Sobre los cuatro grupos** *(páginas 132–138)*
 
 Marque F o V. En los falsos, escriba en una línea por qué.
 
@@ -89,7 +89,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 :::
 
 :::ejercicio{tipo="falso-verdadero" renglones=2}
-**7. Sobre compatibilidad** *(página 140)*
+**7. Sobre compatibilidad** *(página 143)*
 
 | # | Afirmación | F / V |
 |---|---|---|
@@ -105,7 +105,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 ## C. Relacionar columnas
 
 :::ejercicio{tipo="relacionar" renglones=1}
-**8. Cada grupo con su trabajo** *(página 131)*
+**8. Cada grupo con su trabajo** *(página 134)*
 
 | | Grupo | | Lo que hace |
 |---|---|---|---|
@@ -116,7 +116,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=1}
-**9. Formas de aplicar** *(páginas 129, 136 y 141)*
+**9. Formas de aplicar** *(páginas 132, 139 y 144)*
 
 | | Término | | Significado |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=1}
-**10. Géneros de micorriza y su aporte** *(página 133)*
+**10. Géneros de micorriza y su aporte** *(página 136)*
 
 | | Género | | Aporte reportado |
 |---|---|---|---|
@@ -140,7 +140,7 @@ Marque F o V. En los falsos, escriba en una línea por qué.
 ## D. Casos de campo
 
 :::ejercicio{tipo="caso" renglones=6}
-**11. El tanque** *(página 140)*
+**11. El tanque** *(página 143)*
 
 Un productor va a aplicar en una misma pasada: un biofertilizante con
 micorrizas, un fungicida químico preventivo y un fertilizante foliar alto en
@@ -151,7 +151,7 @@ las que esa mezcla le sale mal, y proponga cómo reorganizar las aplicaciones.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**12. La compra** *(páginas 141–142)*
+**12. La compra** *(páginas 144–145)*
 
 En la agroveterinaria le ofrecen dos biofertilizantes al mismo precio.
 
@@ -163,7 +163,7 @@ permite verificar.
 :::
 
 :::ejercicio{tipo="caso" renglones=6}
-**13. El momento** *(páginas 138–139)*
+**13. El momento** *(páginas 141–142)*
 
 Un productor de tomate lleva ocho semanas de trasplantado el cultivo y recién
 ahora consigue un inoculante de micorrizas. Quiere aplicarlo de una vez.
@@ -172,7 +172,7 @@ ahora consigue un inoculante de micorrizas. Quiere aplicarlo de una vez.
 haría usted en su lugar para el próximo ciclo.
 :::
 :::ejercicio{tipo="caso" renglones=6}
-**14. El inyector y la bodega** *(páginas 136–137)*
+**14. El inyector y la bodega** *(páginas 139–140)*
 
 Un productor de chile con riego por goteo compró dos biofertilizantes: uno
 granulado y uno líquido. Piensa pasar los dos por el inyector de riego. El

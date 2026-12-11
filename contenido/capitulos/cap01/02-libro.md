@@ -10,7 +10,7 @@ estado: borrador
      delante). Son orientativas: tras construir, ajustarlas con
      salidas/libro/cap01-paginas.json. No anidar comentarios HTML aqui. -->
 
-<!-- pagina: 129 -->
+<!-- pagina: 132 -->
 
 # Biofertilización y micorrizas
 
@@ -36,7 +36,7 @@ Al terminar este módulo, usted podrá:
 - Leer la etiqueta de un biofertilizante y detectar si vale lo que cuesta.
 :::
 
-<!-- pagina: 129 -->
+<!-- pagina: 132 -->
 
 ## Qué es un biofertilizante
 
@@ -73,7 +73,7 @@ pueden llamarse igual y no ser lo mismo: lo que manda es la etiqueta, no el
 nombre comercial.
 :::
 
-<!-- pagina: 130 -->
+<!-- pagina: 133 -->
 
 ## Por qué se está usando cada vez más
 
@@ -107,7 +107,7 @@ aplique bien. Tómelos como «hasta dónde puede llegar esto», no como «esto e
 que va a pasar». Si un vendedor se los garantiza, desconfíe.
 :::
 
-<!-- pagina: 131 -->
+<!-- pagina: 134 -->
 
 ## Los cuatro grupos
 
@@ -135,7 +135,7 @@ la planta. Por eso las formulaciones que combinan varias especies responden
 mejor que las de una sola.
 :::
 
-<!-- pagina: 132 -->
+<!-- pagina: 135 -->
 
 ## Micorrizas: el hongo que explora donde la raíz no llega
 
@@ -167,7 +167,7 @@ Además de los nutrientes, las micorrizas le ayudan a la planta a aguantar
 condiciones adversas y le activan el sistema inmune. Es decir: la planta
 micorrizada resiste mejor el estrés, no solo come mejor.
 
-<!-- pagina: 133 -->
+<!-- pagina: 136 -->
 
 ## Qué micorriza viene en el producto
 
@@ -196,7 +196,7 @@ otros microorganismos benéficos, responden mejor que las de una sola. Si está
 comparando dos productos de precio parecido, ese es un criterio a favor.
 :::
 
-<!-- pagina: 134 -->
+<!-- pagina: 137 -->
 
 ## Fijadores de nitrógeno: tomarlo del aire
 
@@ -230,7 +230,7 @@ libre o asociativos pueden aplicarse al trasplante. Si la etiqueta no dice de
 cuál es, pregunte antes de comprar.
 :::
 
-<!-- pagina: 134 -->
+<!-- pagina: 137 -->
 
 ## Solubilizadores de fósforo: liberar el que está bajo llave
 
@@ -263,7 +263,7 @@ Varios géneros aparecen en más de una lista. *Azospirillum* fija nitrógeno
 comerciales lo incluyen: hace tres trabajos a la vez.
 :::
 
-<!-- pagina: 135 -->
+<!-- pagina: 138 -->
 
 ## PGPR: las bacterias que mandan señales
 
@@ -291,7 +291,7 @@ durante el ciclo: cada 15 a 30 días, según el producto y el cultivo. Los otros
 tres se aplican sobre todo al inicio.
 :::
 
-<!-- pagina: 136 -->
+<!-- pagina: 139 -->
 
 ## Presentaciones comerciales
 
@@ -369,7 +369,7 @@ Note el patrón: salvo las micorrizas, **casi todo lo que se consigue aquí es
 líquido**. Por eso el cuidado del calor no es un detalle: vale para casi
 todo lo que usted va a encontrar en el mostrador.
 
-<!-- pagina: 138 -->
+<!-- pagina: 141 -->
 
 ## Cuándo aplicar cada grupo
 
@@ -392,7 +392,7 @@ cómo** se aplica.
 Note el patrón: **los cuatro grupos se aplican temprano.** Si ya va por media
 cosecha y nunca inoculó, el momento se pasó para tres de los cuatro.
 
-<!-- pagina: 139 -->
+<!-- pagina: 142 -->
 
 ## Consideraciones por grupo
 
@@ -429,7 +429,7 @@ no los invalida: lo que hay que buscar es evidencia de que funcionaron en un
 cultivo como el suyo y en **condiciones parecidas** a las suyas.
 :::
 
-<!-- pagina: 140 -->
+<!-- pagina: 143 -->
 
 ## Con qué no se puede mezclar
 
@@ -469,7 +469,7 @@ Y una que sorprende: **fósforo alto mata la micorriza**. No porque la envenene,
 sino porque la planta deja de necesitarla y corta la sociedad.
 :::
 
-<!-- pagina: 141 -->
+<!-- pagina: 144 -->
 
 ## Cómo reconocer un producto de buena calidad
 
@@ -510,7 +510,7 @@ y cuánto le queda de vida. El primero no le permite verificar nada. Al mismo
 precio, no son el mismo producto.
 :::
 
-<!-- pagina: 142 -->
+<!-- pagina: 145 -->
 
 ## Antes de comprar
 
@@ -537,7 +537,7 @@ Cuente cuántas casillas quedaron vacías. Esa cuenta es la calidad de la
 información que le están vendiendo.
 :::
 
-<!-- pagina: 144 -->
+<!-- pagina: 147 -->
 
 ## Resumen del módulo
 

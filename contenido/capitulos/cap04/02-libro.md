@@ -127,11 +127,7 @@ Y acá está la relación entre las dos, que es lo que importa en la finca:
 Dicho de otro modo: la calidad no se decreta con una enmienda. Se construye
 cuidando la salud.
 
-:::figura{pie="Concepto de salud del suelo."}
-<!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.1
-     «Concepto de salud del suelo». El documento entregado la menciona en el
-     texto pero el archivo no trae ninguna imagen incrustada. No reconstruirla
-     por nuestra cuenta. -->
+:::figura{src="../../../diseno/assets/cap04/fig-2-1-salud-del-suelo.jpeg" pie="La salud del suelo: propiedades físicas, químicas y biológicas que interactúan con la raíz y la nutrición de la planta."}
 :::
 
 <!-- pagina: 37 -->
@@ -149,6 +145,9 @@ prácticas, y usted puede empezar con cualquiera de ellas la semana que viene:
 3. **Agregar microorganismos** benéficos y rizosféricos.
 4. **Cuidar todas las labores agrícolas** que se hacen en el cultivo.
 
+:::figura{src="../../../diseno/assets/cap04/fig-2-2-cuidados-salud-del-suelo.jpeg" pie="Las cuatro formas de cuidar la salud del suelo: carbono orgánico, carbono insoluble, microorganismos benéficos y prácticas agrícolas."}
+:::
+
 :::nota
 Fíjese que de las cuatro, tres son **aportar algo** y la cuarta es **dejar de
 hacer daño**. La cuarta es gratis, y en muchas fincas es la que más rinde.
@@ -163,7 +162,7 @@ la comida y la casa de todo lo que vive en el suelo. Es el insumo del que menos
 se habla en la agroveterinaria y el que más determina si los otros funcionan.
 :::
 
-<!-- pagina: 38 -->
+<!-- pagina: 39 -->
 
 ## Materia orgánica: entre 3 y 5 %
 
@@ -220,7 +219,7 @@ porcentaje de materia orgánica.
    empezar este ciclo, y con qué material tiene a mano.
 :::
 
-<!-- pagina: 39 -->
+<!-- pagina: 40 -->
 
 ## Carbono insoluble: el que tarda cien años en formarse
 
@@ -263,13 +262,7 @@ dosis de un producto en particular. Para la dosis exacta, **la etiqueta manda**:
 cada formulación trae la suya.
 :::
 
-:::figura{pie="Técnicas de protección del carbono del suelo."}
-<!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.2
-     «Técnicas de protección del carbono del suelo». El texto la referencia pero
-     el documento entregado no incluye la imagen. -->
-:::
-
-<!-- pagina: 40 -->
+<!-- pagina: 41 -->
 
 ## Si agrega microorganismos y no agrega carbono, está botando la plata
 
@@ -320,7 +313,7 @@ día. El resultado no va a ser el mismo, y la diferencia no la hizo el producto:
 la hizo lo que había en el suelo antes de que llegara.
 :::
 
-<!-- pagina: 41 -->
+<!-- pagina: 42 -->
 
 ## Las labores: cada práctica agresiva le cobra al suelo
 
@@ -368,7 +361,7 @@ escriba si después de esa labor se recarga el suelo con microorganismos o no.
 Las cruces sin recarga son las que le explican por qué el suelo no levanta.
 :::
 
-<!-- pagina: 42 -->
+<!-- pagina: 43 -->
 
 ## Biocontrol: una estrategia antigua con nombre nuevo
 
@@ -423,7 +416,7 @@ biocontrol ya es una realidad que complementa las estrategias químicas, física
 y culturales, y cada día pesa más entre los productores.
 :::
 
-<!-- pagina: 44 -->
+<!-- pagina: 45 -->
 
 ## Bioprotección: la caja grande
 
@@ -471,13 +464,10 @@ controladores. Saber que todo eso es parte de una misma caja le ayuda a pregunta
 mejor: no «¿tiene un biológico?», sino «¿qué hace exactamente este producto?».
 :::
 
-:::figura{pie="El concepto de Bioprotección."}
-<!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.3
-     «El concepto de Bioprotección». El documento entregado la nombra en el
-     texto pero no trae la imagen. -->
+:::figura{src="../../../diseno/assets/cap04/fig-2-3-bioproteccion.jpeg" pie="La bioprotección agrupa controladores biológicos, biofertilizantes, extractos, mejoradores de suelo, reguladores de crecimiento, inductores de resistencia y coadyuvantes."}
 :::
 
-<!-- pagina: 45 -->
+<!-- pagina: 46 -->
 
 ## En qué forma se compra un bioinsumo
 
@@ -526,7 +516,7 @@ nivel de tecnología usada para producirlos es muy relevante:
 Eso no se ve en el envase a simple vista. La página siguiente le da la forma de
 reconocerlo.
 
-<!-- pagina: 46 -->
+<!-- pagina: 47 -->
 
 ## Los cuatro niveles de tecnología
 
@@ -576,13 +566,10 @@ y tienen enorme potencial en aplicación, costos y efectividad.
 **Vida útil.** Tiempo que el producto se mantiene vivo y efectivo desde que se produce.
 :::
 
-:::figura{pie="Tipologías de los bioinsumos biológicos usados en América Latina."}
-<!-- FALTA: confirmar con el docente — pedirle a William Rivera la Figura 2.4
-     «Tipologías de los bioinsumos biológicos usados en América Latina». El
-     documento entregado la cita pero no incluye la imagen. -->
+:::figura{src="../../../diseno/assets/cap04/fig-2-4-niveles-tecnologicos.jpeg" pie="Los cuatro niveles tecnológicos de los bioinsumos: a más tecnología, más estabilidad y vida útil."}
 :::
 
-<!-- pagina: 48 -->
+<!-- pagina: 49 -->
 
 ## Cuánto le dura cada nivel y para qué sirve cada producto
 
@@ -617,7 +604,7 @@ reguladores hormonales.
 **Viabilidad.** Porcentaje de organismos que siguen vivos y capaces de actuar en el momento de la aplicación.
 :::
 
-<!-- pagina: 49 -->
+<!-- pagina: 50 -->
 
 ## Registro: cómo saber si el producto está inscrito
 
@@ -646,7 +633,7 @@ Ministerio de Agricultura y Ganadería (MAG).
 :::nota
 Hay ingredientes activos —microorganismos o principios activos— que **se repiten
 en varias categorías**, porque así quedaron inscritos. No se confunda si
-encuentra el mismo organismo en dos módulos del manual: es el mismo producto
+encuentra el mismo organismo en dos categorías del manual: es el mismo producto
 con dos registros distintos.
 :::
 
@@ -660,18 +647,12 @@ mercado de insumos agrícolas del país, incluidos los agroquímicos.
 
 :::nota
 También existe una versión del manual como **plataforma digital de libre
-acceso**.
+acceso**. Se solicita por correo electrónico a William Rivera:
+`wirivera@itcr.ac.cr`.
 
-<!-- FALTA: confirmar con el docente — la dirección de la plataforma digital de
-     libre acceso del manual quedó en blanco en el material entregado. -->
-
-Y la plataforma donde se consultan los contactos de la empresa registrante y
-distribuidora, junto con los detalles de los registros.
-
-<!-- FALTA: confirmar con el docente — en el material entregado esta dirección
-     aparece literalmente como «XXXXXXXXXXXXX». Es un dato que el productor
-     necesita para verificar un producto antes de comprarlo: pedirlo a William
-     Rivera antes de imprimir. -->
+Los contactos de la empresa que registra cada producto y de la que lo
+distribuye, junto con los detalles del registro, se consultan en esa misma
+plataforma del Servicio Fitosanitario del Estado.
 :::
 
 :::nota
@@ -683,7 +664,7 @@ no siempre pueden hacerle una recomendación adecuada. Por eso las cuatro págin
 que siguen son recomendaciones para que usted decida con criterio propio.
 :::
 
-<!-- pagina: 50 -->
+<!-- pagina: 52 -->
 
 ## Al comprar
 
@@ -729,7 +710,7 @@ Un producto sin número de registro puede ser más barato. Lo que está ahorrand
 es exactamente la verificación: nadie comprobó qué trae adentro ni que funcione.
 :::
 
-<!-- pagina: 51 -->
+<!-- pagina: 53 -->
 
 ## Al almacenar
 
@@ -785,7 +766,7 @@ no es el producto que usted compró el viernes.
 **Protector ultravioleta.** Aditivo que protege al organismo de la luz del sol después de aplicado.
 :::
 
-<!-- pagina: 52 -->
+<!-- pagina: 54 -->
 
 ## Con qué no se puede mezclar
 
@@ -820,7 +801,7 @@ Y esté alerta: algunos principios activos de los insumos biológicos pueden cau
 decir que sea inofensivo.
 :::
 
-<!-- pagina: 53 -->
+<!-- pagina: 55 -->
 
 ## Al aplicar y durante el cultivo
 
@@ -872,7 +853,7 @@ suelo con microorganismos mejoradores y reguladores del crecimiento.
 lavado** para los envases. Los empaques deben recogerse y disponerse
 adecuadamente. No los conserve en la finca por mucho tiempo y **no los queme**.
 
-<!-- pagina: 55 -->
+<!-- pagina: 57 -->
 
 ## Los criterios mínimos de calidad de un bioinsumo
 
@@ -931,13 +912,43 @@ vendieron. Después busque el producto en la base del Servicio Fitosanitario del
 Estado y vea si aparece.
 :::
 
-<!-- pagina: 57 -->
+<!-- pagina: 58 -->
+
+## Referencias
+
+:::referencias
+- Adeleke, E., Wills, S., & Carter, T. (2024). Dynamic soil properties for soil health (DSP4SH) database 1.0. Data in Brief, 54, 110478.
+- Bautista, A., Etchevers, J., del Castillo, R. F., & Gutiérrez, C. (2004). La calidad del suelo y sus indicadores. Ecosistemas, 13(2), 90–97.
+- Bender, S. F., Wagg, C., & van der Heijden, M. G. A. (2016). An underground revolution: Biodiversity and soil ecological engineering for agricultural sustainability. Trends in Ecology & Evolution, 31(6), 440–452.
+- Berendsen, R. L., Pieterse, C. M. J., & Bakker, P. A. H. M. (2012). The rhizosphere microbiome and plant health. Trends in Plant Science, 17(8), 478–486.
+- Bocos-Asenjo, I. T., Niño-Sánchez, J., Ginésy, M., & Diez, J. J. (2025). Spray-induced gene silencing to control plant pathogenic fungi: A review. Journal of Integrative Plant Biology, 67(2), 273–291.
+- Brady, N. C., & Weil, R. R. (2016). The Nature and Properties of Soils (15.ª ed.). Pearson.
+- Bullor, L., Braude, H., Monzón, J., Cotes Prado, A. M., Casavola, V., Carbajal Morón, N., & Risopoulos, J. (2023). Bioinsumos: Oportunidades de inversión en América Latina (Direcciones de inversión N.° 9). Organización de las Naciones Unidas para la Alimentación y la Agricultura. https://doi.org/10.4060/cc9060es.
+- Bünemann, E. K., Bongiorno, G., Bai, Z., Creamer, R. E., De Deyn, G., de Goede, R., Fleskens, L., Geissen, V., Kuyper, T. W., Mäder, P., Pulleman, M., Sukkel, W., van Groenigen, J. W., & Brussaard, L. (2018). Soil quality – A critical review. Soil Biology and Biochemistry, 120, 105–125.
+- Centre for Agriculture and Bioscience International. (2025, 27 de junio). Guía de bioprotección en la práctica. CABI BioProtection Portal.
+- Comisión Económica para América Latina y el Caribe. (2023). Bioinsumos de uso agrícola en América Latina y el Caribe: contexto, marco regulatorio y políticas públicas. Naciones Unidas / CEPAL. Repositorio CEPAL
+- Delgado, A., & Gómez, J. A. (2017). El suelo: propiedades biológicas, físicas y químicas. Universidad de León / Publicaciones técnicas agrarias.
+- du Jardin, P. (2015). Plant biostimulants: Definition, concept, main categories and regulation. Scientia Horticulturae, 196, 3–14.
+- Goulet, F., Hubert, B., & Salles-Filho, S. (2023). Bioinsumos de uso agrícola: Análisis de políticas públicas y marcos regulatorios en América Latina (Documentos de Proyectos LC/TS.2023/145). Comisión Económica para América Latina y el Caribe (CEPAL).
+- Hajek, A. E., & Eilenberg, J. (2018). Natural enemies: An introduction to biological control (2.ª ed.). Cambridge University Press.
+- Hartmann, M., Frey, B., Mayer, J., Mäder, P., & Widmer, F. (2015). Distinct soil microbial diversity under long-term organic and conventional farming. The ISME Journal, 9(5), 1177–1194.
+- International Biocontrol Manufacturers Association. (2018). IBMA definition – Bioprotection as the global term for all biocontrol technologies. IBMA Global.https://ibma-global.org/wp-content/uploads/2022/03/ibmadefinitionleafletweb.pdf
+- Marrone, P. G. (2024). Status of the biopesticide market and future prospects. New Biotechnology, 81, 1–8.
+- Méndez, J. C., & Bertsch, F. (2012). Guía para la interpretación de la fertilidad de los suelos de Costa Rica. Asociación Costarricense de la Ciencia del Suelo.
+- Nardi, S., Schiavon, M., & Francioso, O. (2021). Chemical structure and biological activity of humic substances define their role as plant growth promoters. Molecules, 26(8), 2256.
+- Organización de las Naciones Unidas para la Alimentación y la Agricultura. (2011). El estado de los recursos de tierras y aguas del mundo para la alimentación y la agricultura: La gestión de los sistemas en situación de riesgo. FAO.fao.org
+- Organización de las Naciones Unidas para la Alimentación y la Agricultura. (2017). Carbono orgánico del suelo: el potencial oculto. FAO.
+- Porta, J., López-Acevedo, M., & Poch, R. M. (2019). Edafología: Uso y protección de suelos (4.ª ed.). Ediciones Mundi-Prensa.
+- Stenberg, J. A., Sundh, I., Becher, P. G., Björkman, C., Dubey, M., Egan, P. A., Friberg, H., Gil, J. F., Jensen, D. F., Jonsson, M., Karlsson, M., Khalil, S., Ninkovic, V., Rehermann, G., Vetukuri, R. R., & Viketoft, M. (2021). When is it biological control? A framework of definitions, mechanisms, and classifications. Journal of Pest Science, 94(3), 665–676.
+:::
+
+<!-- pagina: 60 -->
 
 ## Resumen del módulo
 
 :::resumen
 1. La **calidad** del suelo dice si sirve para el cultivo que usted quiere sembrar; la **salud** dice cómo están hoy sus partes vivas. La calidad se construye cuidando la salud.
-2. Antes de sembrar, analice las propiedades físicas, químicas y biológicas del Tabla 2.1, **al menos una vez al año**. La columna biológica es la que casi nadie pide y la que más dice sobre los bioinsumos.
+2. Antes de sembrar, analice las propiedades físicas, químicas y biológicas de la Tabla 2.1, **al menos una vez al año**. La columna biológica es la que casi nadie pide y la que más dice sobre los bioinsumos.
 3. Hay cuatro formas de subir la salud del suelo: más carbono orgánico, más carbono insoluble, más microorganismos y mejores labores.
 4. En suelo tropical, la materia orgánica debe estar **entre 3 y 5 %**. Por debajo de 3 % el suelo es deficiente y la fertilización le va a costar mucho más.
 5. El **carbono insoluble** tarda de **100 a 200 años** en formarse y es la casa de los organismos del suelo. Hay enmiendas comerciales: se usan **25 a 50 kg/ha al voleo**.

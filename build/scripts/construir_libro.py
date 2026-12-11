@@ -226,6 +226,13 @@ def render_nodos(nodos: list[Nodo], dir_base: Path, aparte: dict) -> str:
             salida.append(render_tabla(nodo))
             continue
 
+        if nodo.tipo == "referencias":
+            # Bibliografia del docente: letra chica y sangria francesa, para
+            # que 20 o 30 referencias no ocupen dos paginas del libro.
+            salida.append('<div class="bc-referencias">'
+                          + md_a_html(lineas_de(nodo)) + '</div>')
+            continue
+
         if nodo.tipo in CAJAS:
             interno = render_nodos(nodo.hijos, dir_base, aparte)
             salida.append(

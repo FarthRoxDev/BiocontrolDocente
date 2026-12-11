@@ -129,7 +129,7 @@ Los tramos son los mismos que están en las notas de cada diapositiva en
 - **Idea única:** no basta con que se vea verde.
 - **Material físico:** la bolsa de semilla o el atado de estacas. Que el grupo aplique los cuatro filtros en voz alta.
 - **Pizarra:** dejar escrita la pregunta que los resume: «¿qué es, de dónde viene, cómo se produjo y qué debo hacer al recibirlo?».
-- Es la actividad de las páginas 9–10 del libro, hecha en vivo.
+- Es la actividad de la página 11 del libro, hecha en vivo.
 
 ### 14–19 min · Cuatro tipos de material
 **Diapositiva 4, «"Semilla" no es una sola cosa» · libro página 11**

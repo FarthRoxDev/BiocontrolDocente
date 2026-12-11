@@ -11,7 +11,7 @@ estado: borrador
      delante). Son orientativas: tras construir, ajustarlas con
      salidas/libro/cap03-paginas.json. No anidar comentarios HTML aqui. -->
 
-<!-- pagina: 65 -->
+<!-- pagina: 68 -->
 
 # Monitoreo y control de insectos en la agricultura
 
@@ -45,7 +45,7 @@ Al terminar este módulo, usted podrá:
 - Reconocer las señales de resistencia y rotar de verdad por modo de acción.
 :::
 
-<!-- pagina: 66 -->
+<!-- pagina: 69 -->
 
 ## El proceso completo, de un vistazo
 
@@ -80,7 +80,7 @@ insectos que usted encuentra en un recorrido son ocasionales, polinizadores,
 depredadores o parasitoides. El trabajo no es matarlos: es distinguirlos.
 :::
 
-<!-- pagina: 67 -->
+<!-- pagina: 70 -->
 
 ## Diagnóstico: cuatro palabras que no son lo mismo
 
@@ -121,7 +121,7 @@ producción y le pega a los organismos benéficos que sí estaban ayudando. Por 
 el diagnóstico se arma con **varias evidencias**, nunca con una sola observación.
 :::
 
-<!-- pagina: 68 -->
+<!-- pagina: 71 -->
 
 ## Encontrar un insecto no es encontrar al culpable
 
@@ -161,7 +161,7 @@ y una misma especie puede generar daños distintos según su estado de desarroll
 su densidad y el órgano que ataque.
 :::
 
-<!-- pagina: 69 -->
+<!-- pagina: 72 -->
 
 ## Dónde mirar: órgano por órgano
 
@@ -201,7 +201,7 @@ daño, un síntoma o un signo. Al terminar va a tener claro cuál es el órgano 
 usted, por costumbre, nunca revisaba.
 :::
 
-<!-- pagina: 70 -->
+<!-- pagina: 73 -->
 
 ## El patrón en el lote y lo que pasó antes
 
@@ -245,7 +245,7 @@ la línea de riego, sin un solo insecto encima. No es la misma causa, aunque el
 síntoma se vea igual. Aplicar insecticida en el segundo lote es tirar la plata.
 :::
 
-<!-- pagina: 71 -->
+<!-- pagina: 74 -->
 
 ## La secuencia de diagnóstico, paso a paso
 
@@ -274,7 +274,7 @@ cuando corresponda, hacer diagnóstico de laboratorio.
 **Plaga cuarentenaria.** Plaga de importancia económica potencial para un país que todavía no está presente en él, o que está presente pero no distribuida y bajo control oficial. Detectar una obliga a reportarla, no a tratarla por cuenta propia.
 :::
 
-<!-- pagina: 72 -->
+<!-- pagina: 75 -->
 
 ## Monitoreo: mirar siempre igual
 
@@ -312,7 +312,7 @@ inspección directa de las plantas**. Una trampa llena no le dice qué está pas
 dentro del cultivo; se lo dice la planta.
 :::
 
-<!-- pagina: 73 -->
+<!-- pagina: 76 -->
 
 ## El recorrido: que no se quede en el borde
 
@@ -369,7 +369,7 @@ Ese dibujo es su ruta de monitoreo. Que sea la misma todas las semanas: ahí est
 la mitad del valor del monitoreo.
 :::
 
-<!-- pagina: 74 -->
+<!-- pagina: 77 -->
 
 ## Qué revisar y qué estados buscar
 
@@ -415,7 +415,7 @@ niveles difíciles de manejar.
 <!-- FALTA: confirmar con el docente — frecuencia de monitoreo recomendada
      (días entre recorridos) para los cultivos del curso. -->
 
-<!-- pagina: 76 -->
+<!-- pagina: 79 -->
 
 ## Trampas amarillas y azules
 
@@ -454,7 +454,7 @@ voladores**, que pueden estar de paso por encima del lote sin haberse establecid
 en el cultivo. Antes de decidir nada, vaya a la planta.
 :::
 
-<!-- pagina: 77 -->
+<!-- pagina: 80 -->
 
 ## Instalar, mantener y leer la trampa
 
@@ -504,7 +504,7 @@ pagado producto y jornada por matar insectos que todavía no se habían
 establecido, y habrían perdido los benéficos que sí estaban adentro.
 :::
 
-<!-- pagina: 78 -->
+<!-- pagina: 81 -->
 
 ## El registro: convertir lo que vio en algo comparable
 
@@ -540,8 +540,8 @@ Además de la unidad, conserve en lo posible el método de observación, el tiem
 de exposición de las trampas y el número de unidades revisadas.
 
 :::actividad
-**Arme su hoja de registro.** Copie el Tabla 3.1.4 en una hoja o en el celular, con
-las diez columnas. Llénelo con el recorrido que hizo en la actividad de la página
+**Arme su hoja de registro.** Copie la Tabla 3.1.5 en una hoja o en el celular, con
+las diez columnas. Llénela con el recorrido que hizo en la actividad
 anterior, aunque sea con una sola fila.
 
 Después conteste dos preguntas: ¿qué unidad va a usar para esa plaga de aquí en
@@ -549,7 +549,7 @@ adelante?, y ¿quién llena la hoja cuando usted no está en la finca? Si no hay
 respuesta para la segunda, el registro se va a cortar la primera semana ocupada.
 :::
 
-<!-- pagina: 79 -->
+<!-- pagina: 82 -->
 
 ## Tendencia: el número de hoy no dice nada solo
 
@@ -591,7 +591,7 @@ nuevos, hojas jóvenes, frutos recién cuajados. Ahí sí se ve si la población
 activa.
 :::
 
-<!-- pagina: 80 -->
+<!-- pagina: 83 -->
 
 ## Etapa, clima y benéficos
 
@@ -642,7 +642,7 @@ de la plaga suele ser peor que la población original, porque vuelve sin nadie q
 la frene.
 :::
 
-<!-- pagina: 81 -->
+<!-- pagina: 84 -->
 
 ## La página que no puede ignorar: cuándo intervenir
 
@@ -686,7 +686,7 @@ elementos, todos los cuales usted ya tiene anotados si llevó el registro:
 5. la **presencia de benéficos**,
 6. y los **antecedentes** del lote.
 
-<!-- pagina: 82 -->
+<!-- pagina: 85 -->
 
 ## La matriz de decisión
 
@@ -724,7 +724,7 @@ población, si bajó el daño reciente, si dejaron de aparecer focos y si se pro
 la etapa crítica. Sin ese segundo monitoreo usted nunca sabe si lo que hizo
 sirvió, y el año que viene va a repetirlo a ciegas.
 
-<!-- pagina: 84 -->
+<!-- pagina: 87 -->
 
 ## MIP por niveles: empezar por lo preventivo
 
@@ -751,7 +751,7 @@ uno a otro.
 | **3. Biológico** | Conservar o reforzar la regulación natural | Que la controle otro organismo |
 | **4. Químico responsable** | Intervenir cuando el riesgo lo justifica | Resolver sin generar resistencia |
 
-<!-- pagina: 85 -->
+<!-- pagina: 88 -->
 
 ## Niveles 1 y 2: prevenir y retirar
 
@@ -799,7 +799,7 @@ que la biología y la movilidad de la plaga lo permitan. Baja el costo y expone
 menos a los benéficos.
 :::
 
-<!-- pagina: 86 -->
+<!-- pagina: 89 -->
 
 ## Nivel 3: control biológico
 
@@ -839,7 +839,7 @@ selectividad y riesgo**.
 **Efecto subletal.** El que no mata al organismo, pero le altera el comportamiento, la orientación o la reproducción. En una abeja puede significar que no encuentre el camino de regreso.
 :::
 
-<!-- pagina: 87 -->
+<!-- pagina: 90 -->
 
 ## Nivel 4: control químico responsable
 
@@ -890,7 +890,7 @@ resistencia se desarrollan en las páginas siguientes. Son parte de la condició
 —producto apropiado—, pero merecen módulo propio.
 :::
 
-<!-- pagina: 88 -->
+<!-- pagina: 91 -->
 
 ## Resistencia: la que cambia es la población
 
@@ -929,7 +929,7 @@ mismo modo de acción, cuando **se trata por calendario** y cuando se depende
 demasiado del control químico. El manejo de resistencia busca reducir esa presión
 de selección y conservar la eficacia de las herramientas que usted tiene.
 
-<!-- pagina: 89 -->
+<!-- pagina: 92 -->
 
 ## Resistencia no es lo mismo que falla de control
 
@@ -969,7 +969,7 @@ La confirmación de resistencia puede requerir bioensayos, pruebas bioquímicas 
 pruebas moleculares hechas en laboratorios especializados. No se confirma en la
 finca.
 
-<!-- pagina: 91 -->
+<!-- pagina: 94 -->
 
 ## Cómo resiste el insecto
 
@@ -1006,7 +1006,7 @@ resistentes.** Por eso el monitoreo, los umbrales y el MIP no son solo una forma
 de ahorrar: son, directamente, manejo de resistencia.
 :::
 
-<!-- pagina: 91 -->
+<!-- pagina: 94 -->
 
 ## La otra página clave: rotar por modo de acción
 
@@ -1051,7 +1051,7 @@ específicas.
 <!-- FALTA: confirmar con el docente — secuencia de grupos IRAC recomendada y
      duración de cada ventana para las plagas principales del curso. -->
 
-<!-- pagina: 93 -->
+<!-- pagina: 96 -->
 
 ## Dosis, momento, cobertura y mezclas
 
@@ -1088,13 +1088,13 @@ tratamiento.
 
 ### El historial de aplicaciones
 
-Mantener el historial al día —como el Tabla 3.1.7— le permite identificar
+Mantener el historial al día —como la Tabla 3.1.12— le permite identificar
 repeticiones inadvertidas del mismo grupo aunque haya usado marcas o ingredientes
 activos diferentes. Es la única forma práctica de ver el 4A tres veces seguidas
 antes de que el control se le caiga.
 
 :::actividad
-**Audite su temporada pasada.** Arme el Tabla 3.1.7 con las aplicaciones de
+**Audite su temporada pasada.** Arme la Tabla 3.1.12 con las aplicaciones de
 insecticida que hizo en el último ciclo: fecha, plaga, producto, ingrediente
 activo, grupo IRAC, dosis y resultado.
 
@@ -1106,7 +1106,7 @@ Al terminar, cuente cuántas veces seguidas aparece el mismo grupo. Esa cuenta e
 su presión de selección del año pasado.
 :::
 
-<!-- pagina: 94 -->
+<!-- pagina: 97 -->
 
 ## Qué hacer cuando sospecha resistencia
 
@@ -1127,7 +1127,7 @@ por supuesto, cambiar la estrategia de aplicaciones.
 :::
 
 Los pasos 3, 4 y 5 —dosis y calibración, cobertura y estado de desarrollo, clima
-y reinfestación— son justamente las situaciones del Tabla 3.1.6 que **se confunden**
+y reinfestación— son justamente las situaciones de la Tabla 3.1.10 que **se confunden**
 con resistencia. Descartarlas primero le ahorra cambiar de producto sin
 necesidad.
 
@@ -1143,7 +1143,7 @@ En términos prácticos, la fórmula completa es:
 > menos aplicaciones innecesarias + mejor momento + mejor cobertura + dosis
 > correcta + rotación real + MIP = **menor presión de selección**
 
-<!-- pagina: 95 -->
+<!-- pagina: 98 -->
 
 ## Todo junto: la secuencia operativa
 

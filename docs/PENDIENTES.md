@@ -20,13 +20,13 @@ Correo listo para enviar.
 - [ ] Semilla artificial: cultivos con disponibilidad en Costa Rica, protocolo y costo
 
 ### Dr. William Rivera Méndez — Módulo 2, Salud del suelo y biocontrol
-Correo listo para enviar.
-- [ ] Las cuatro figuras (2.1 a 2.4): el documento no traía ninguna imagen
-- [ ] Bibliografía: 18 citas quedaron vacías al exportar
-- [ ] Dirección de la plataforma de consulta de registros (quedó «XXXXXXXXXXXXX»)
-- [ ] Dirección del manual de libre acceso (quedó en blanco)
+Mandó el documento revisado el 11 dic. Correo actualizado con lo que falta.
+- [x] ~~Las cuatro figuras (2.1 a 2.4)~~ — **llegaron el 11 dic**, en el libro
+- [x] ~~Bibliografía~~ — **llegó el 11 dic** (23 referencias), al final del módulo
+- [x] ~~Dirección de la plataforma de consulta de registros~~ — plataforma de insumos del SFE
+- [x] ~~Manual de libre acceso~~ — se pide por correo al docente; así quedó en el libro
 - [ ] Vida útil del cuarto nivel tecnológico
-- [ ] Rangos adecuados del Cuadro 2.1 (solo trae materia orgánica y conductividad)
+- [ ] Rangos adecuados de la Tabla 2.1 (su «Cuadro 2.1»: solo trae materia orgánica y conductividad)
 - [ ] Tema del temario sin desarrollar: usos según preparación del suelo y etapa del cultivo
 - [ ] Tema del temario sin desarrollar: casos concretos de biocontrol aplicado
 
@@ -77,6 +77,10 @@ Correo listo para enviar.
       Hoy la guía docente va al final de cada módulo, a propósito: así la
       edición docente pagina igual que la del productor y las páginas que cita
       el guion valen en los dos ejemplares.
+- [ ] **Guías docentes con nombres de archivo.** Varias guías impresas dicen
+      «`meta.yaml`», «`05-diapositivas.md`» o «`02-libro.md`» (46 menciones en
+      los cinco módulos). Son rutas internas: en la versión final deberían decir
+      «la presentación», «el libro», etc.
 - [ ] **PaperBanana + Three.js** (plan en `PLAN-paperbanana.md`): diferido.
       Sería un entregable aparte para el expositor, no parte del libro impreso.
 - [ ] **Montaje local** en la computadora del usuario (`montar.bat`). Claude

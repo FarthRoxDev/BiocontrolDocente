@@ -897,3 +897,21 @@ ul.bc-opciones>li::before{
    más se repite en el libro y lo ancla al TEC sin teñir el resto. */
 .bc-apertura__numero{ color:var(--bc-tec-azul-20) !important; }
 .bc-apertura__rotulo{ color:var(--bc-tec-azul) !important; }
+
+
+/* ------------------------------------------------------------
+   Referencias bibliográficas (:::referencias)
+   ------------------------------------------------------------ */
+.bc-referencias{ font-size:var(--bc-t-pie); line-height:1.45; color:var(--bc-tinta-suave); text-align:left; hyphens:manual; }
+.bc-referencias ul, .bc-referencias ol{ list-style:none; margin:0; padding:0; }
+.bc-referencias li{
+  padding-left:var(--bc-s5); text-indent:calc(-1 * var(--bc-s5));
+  margin:0 0 var(--bc-s2); break-inside:avoid;
+}
+.bc-referencias a{ color:var(--bc-agua-700); word-break:break-all; }
+
+/* Las infografías verticales a ancho completo medirían una página entera
+   y dejarían huecos grandes en el texto. Con tope de alto, una figura
+   vertical comparte página con el texto; las horizontales no se tocan,
+   porque llegan antes al ancho que al alto. */
+.bc-figura img{ max-height:185mm; width:auto; }

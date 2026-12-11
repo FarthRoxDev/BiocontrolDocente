@@ -1,7 +1,7 @@
 # Fuente — cap04
 
-- **Docente:** William Rivera
-- **Ingerido:** 2026-11-26
+- **Docente:** Dr. William Rivera Méndez
+- **Ingerido:** 2026-12-11
 - **Archivos:** salud-suelo-control-biologico.docx
 
 > Transcripcion fiel del material entregado. No editar para estilo: la redaccion didactica se hace en `02-libro.md`.
@@ -17,7 +17,7 @@ CAPÍTULO 2: SALUD DEL SUELO Y BIOCONTROL DE ENFERMEDADES Y PLAGAS
 
 2.1 Suelo
 
-El suelo es un sistema estructurado de materiales orgánicos y minerales donde se desarrolla la vida vegetal, animal y microbiana. Se puede estudiar a través de la determinación de sus propiedades físicas, químicas y biológicas (). Desde el punto de vista de la agricultura, interesa como el medio sobre el que crecen las plantas y en el que éstas establecen relaciones con otros organismos.
+El suelo es un sistema estructurado de materiales orgánicos y minerales donde se desarrolla la vida vegetal, animal y microbiana. Se puede estudiar a través de la determinación de sus propiedades físicas, químicas y biológicas (Porta et al., 2019; Brady y Weil, 2026, Delgado y Gómez, 2017). Desde el punto de vista de la agricultura, interesa como el medio sobre el que crecen las plantas y en el que éstas establecen relaciones con otros organismos.
 
 Para la agricultura es necesario revisar, al menos una vez al año, algunas de las características que se muestran en el siguiente cuadro.
 
@@ -25,9 +25,9 @@ Cuadro 2.1 Propiedades del suelo que se deben analizar previo a la siembra
 
 2.2 Salud y calidad del suelo
 
-La salud y la calidad del suelo son condiciones propias de cualquier agroecosistema. La calidad hace referencia a qué tan ideal es un tipo de suelo para producir un determinado cultivo (), es decir, si un suelo es apto para sembrarlo. Por ejemplo, existen suelos muy buenos para la siembra de hortalizas y eso hace que sean suelos de alta calidad para estos cultivos, pero este mismo suelo puede ser de mala calidad para la siembra de cereales como el arroz.
+La salud y la calidad del suelo son condiciones propias de cualquier agroecosistema. La calidad hace referencia a qué tan ideal es un tipo de suelo para producir un determinado cultivo (Bautista et al., 2004; Bunemann et al, 2018), es decir, si un suelo es apto para sembrarlo. Por ejemplo, existen suelos muy buenos para la siembra de hortalizas y eso hace que sean suelos de alta calidad para estos cultivos, pero este mismo suelo puede ser de mala calidad para la siembra de cereales como el arroz.
 
-La salud del suelo por su parte es el estado de las propiedades dinámicas del suelo, es decir, cómo se encuentran en un momento dado cada uno de los componentes del suelo en relación con los demás (). La salud del suelo se fija en la condición en que se encuentran los microorganismos benéficos, los organismos rizosféricos, los patógenos, la concentración y disponibilidad de elementos químicos, el pH y su influencia en las comunidades de micro y macroorganismos, el efecto de todos los componentes sobre el estado de las raíces y pelos radiculares, y el efecto en general sobre la nutrición y desarrollo de las plantas.
+La salud del suelo por su parte es el estado de las propiedades dinámicas del suelo, es decir, cómo se encuentran en un momento dado cada uno de los componentes del suelo en relación con los demás (Adekele et al., 2024; Organización de las Naciones Unidas para la Alimentación y la Agricultura, 2011). La salud del suelo se fija en la condición en que se encuentran los microorganismos benéficos, los organismos rizosféricos, los patógenos, la concentración y disponibilidad de elementos químicos, el pH y su influencia en las comunidades de micro y macroorganismos, el efecto de todos los componentes sobre el estado de las raíces y pelos radiculares, y el efecto en general sobre la nutrición y desarrollo de las plantas.
 
 Normalmente que un suelo sea apto para sembrar un cultivo, depende del estado de la salud integral de todos los elementos del suelo. Es decir que la calidad de un suelo para la agricultura depende de sus propiedades físicas, químicas, biológicas y sus relaciones entre ellas y con la planta.
 
@@ -35,7 +35,7 @@ Figura 2.1 Concepto de salud del suelo
 
 2.3 Cuidados para la salud del suelo
 
-Muchas investigaciones sobre el estudio del suelo apuntan que su salud es la base fundamental para crear un suelo de calidad para las condiciones agrícolas (). Las principales formas para aumentar la salud del suelo se pueden resumir en las cuatro siguientes estrategias:
+Muchas investigaciones sobre el estudio del suelo apuntan que su salud es la base fundamental para crear un suelo de calidad para las condiciones agrícolas. Las principales formas para aumentar la salud del suelo se pueden resumir en las cuatro siguientes estrategias:
 
 - aumentar el carbono orgánico del suelo
 
@@ -45,27 +45,27 @@ Muchas investigaciones sobre el estudio del suelo apuntan que su salud es la bas
 
 - cuidar todas las prácticas agrícolas que se realicen en el cultivo
 
-Aumentar el carbón orgánico del suelo es equivalente a incrementar la cantidad de materia orgánica disponible. En suelos de clima tropical como el de nuestro país, los porcentajes adecuados de materia orgánica deberían estar entre el 3 y el 5% (). Los valores por debajo de esto indican un suelo con deficiencia y de baja calidad agrícola, que para hacerlo producir se deberán hacer grandes inversiones en fertilización.
+Aumentar el carbón orgánico del suelo es equivalente a incrementar la cantidad de materia orgánica disponible. En suelos de clima tropical como el de nuestro país, los porcentajes adecuados de materia orgánica deberían estar entre el 3 y el 5% (Méndez y Bertsch, 2012). Los valores por debajo de esto indican un suelo con deficiencia y de baja calidad agrícola, que para hacerlo producir se deberán hacer grandes inversiones en fertilización.
 
 Existen prácticas sencillas como la incorporación de compost, bocashi, lombricompost, disminución en las labores de labranza, obras adecuadas de nivelación y drenaje, y todas las técnicas para reducir la escorrentía que permiten mejorar el porcentaje de materia orgánica del suelo a mediano plazo.
 
-El carbono insoluble del suelo es indispensable para la estabilidad de todos los seres vivos en las fincas (). Es un carbono de alta resistencia contra la degradación y la escorrentía y es el resultado final del proceso de producción de suelo, el cual puede tardar entre 100 y 200 años en estas zonas tropicales. Este carbono sirve como hábitat para los macro y microorganismos. En la actualidad, existen enmiendas comerciales basadas en carbono insoluble, que se aplican a una baja dosificación y con una logística muy sencilla, por ejemplo, se suelen usar entre 25 y 50 kg por hectárea y se aplican al voleo.
+El carbono insoluble del suelo es indispensable para la estabilidad de todos los seres vivos en las fincas (Organización de las Naciones Unidas para la Alimentación y la Agricultura, 2017; Nardi et al., 2021). Es un carbono de alta resistencia contra la degradación y la escorrentía y es el resultado final del proceso de producción de suelo, el cual puede tardar entre 100 y 200 años en estas zonas tropicales. Este carbono sirve como hábitat para los macro y microorganismos. En la actualidad, existen enmiendas comerciales basadas en carbono insoluble, que se aplican a una baja dosificación y con una logística muy sencilla, por ejemplo, se suelen usar entre 25 y 50 kg por hectárea y se aplican al voleo.
 
-Aumentar la cantidad de microorganismos formadores de suelo y rizosféricos es una de las mejores estrategias para promover la salud del suelo (). Actualmente existe un gran catálogo de productos biológicos clasificados como mejoradores de suelo, biofertilizantes, enmiendas de suelo, controladores biológicos e inductores de resistencia que se consiguen fácilmente en los comercios de venta de insumos agrícolas. La siguiente sección en este capítulo de la guía hará énfasis en este tipo de productos. Es necesario advertir que, agregar microorganismos al suelo tiene sentido en tanto se esté mejorando a la vez la incorporación de materia orgánica y de carbono insoluble al suelo.
+Aumentar la cantidad de microorganismos formadores de suelo y rizosféricos es una de las mejores estrategias para promover la salud del suelo (Berendsen et al., 2012). Actualmente existe un gran catálogo de productos biológicos clasificados como mejoradores de suelo, biofertilizantes, enmiendas de suelo, controladores biológicos e inductores de resistencia que se consiguen fácilmente en los comercios de venta de insumos agrícolas. La siguiente sección en este capítulo de la guía hará énfasis en este tipo de productos. Es necesario advertir que, agregar microorganismos al suelo tiene sentido en tanto se esté mejorando a la vez la incorporación de materia orgánica y de carbono insoluble al suelo.
 
-Los microorganismos que cuidan la relación de las plantas con el suelo y que son fundamentales para la interacción de todas las propiedades físicas y químicas con la planta, son altamente susceptibles a las labores que el agricultor realiza (). Por esta razón, es que los productores deben cuidar cada una de las labores que se aplican en el suelo, desde su preparación y hasta la aplicación de los insumos que se utilizan durante el desarrollo del cultivo. La labranza y el uso de insumos puede afectar drásticamente la salud del suelo al destruir el hábitat y las comunidades de los microorganismos.
+Los microorganismos que cuidan la relación de las plantas con el suelo y que son fundamentales para la interacción de todas las propiedades físicas y químicas con la planta, son altamente susceptibles a las labores que el agricultor realiza (Hartmann et al., 2015; Bender et al., 2016). Por esta razón, es que los productores deben cuidar cada una de las labores que se aplican en el suelo, desde su preparación y hasta la aplicación de los insumos que se utilizan durante el desarrollo del cultivo. La labranza y el uso de insumos puede afectar drásticamente la salud del suelo al destruir el hábitat y las comunidades de los microorganismos.
 
 Figura 2.2. Técnicas de protección del carbono del suelo
 
 2.4 Biocontrol
 
-El control biológico de plagas y enfermedades es una estrategia milenaria para la protección de cultivos, que está basada en procesos naturales de control de poblaciones (). En la actualidad se utiliza dentro del concepto de manejo integrado de plagas como una herramienta fundamental para la protección de la salud del suelo y de los agroecosistemas. Puede denominarse también biocontrol o de una forma más moderna, bioprotección ().
+El control biológico de plagas y enfermedades es una estrategia milenaria para la protección de cultivos, que está basada en procesos naturales de control de poblaciones (Hajek y Eilenberg, 2018). En la actualidad se utiliza dentro del concepto de manejo integrado de plagas como una herramienta fundamental para la protección de la salud del suelo y de los agroecosistemas. Puede denominarse también biocontrol o de una forma más moderna, bioprotección (CABI, 2025).
 
-Históricamente solía clasificarse como control biológico clásico, por aumentación y por conservación, basado sobre todo en el grado intervención humana. Ahora es mucho más frecuente clasificarlo según el tipo de organismo o producto que se utilice. Encontramos entonces el uso de invertebrados, nemátodos, hongos, bacterias, virus, metabolitos secundarios, inductores de resistencia y otros tipos de productos de la industria biotecnológica (). Actualmente se está en un periodo de transición donde muchos científicos y técnicos aceptan incluir estos últimos productos dentro del biocontrol.
+Históricamente solía clasificarse como control biológico clásico, por aumentación y por conservación, basado sobre todo en el grado intervención humana. Ahora es mucho más frecuente clasificarlo según el tipo de organismo o producto que se utilice. Encontramos entonces el uso de invertebrados, nemátodos, hongos, bacterias, virus, metabolitos secundarios, inductores de resistencia y otros tipos de productos de la industria biotecnológica (Stenberg et al., 2021). Actualmente se está en un periodo de transición donde muchos científicos y técnicos aceptan incluir estos últimos productos dentro del biocontrol.
 
-En nuestro país, se ha utilizado control biológico de forma comercial en los últimos 50 años, pero es en los últimos 15 años donde han ido ganando aceptación y se ha expandido la industria local de producción de biocontroladores (). Además, se está haciendo uso de muchos bioinsumos importados y registrados en el país.
+En nuestro país, se ha utilizado control biológico de forma comercial en los últimos 50 años, pero es en los últimos 25 años donde han ido ganando aceptación y se ha expandido la industria local de producción de biocontroladores. Además, se está haciendo uso de muchos bioinsumos importados y registrados en el país.
 
-Internacionalmente, los insumos de control biológico son los productos de uso agrícola de mayor crecimiento comercial y en los que muchas de las empresas tradicionales de producción de insumos agrícolas están basando sus estrategias de crecimiento (). El control biológico de plagas y enfermedades hoy es una realidad que complementa estrategias químicas, físicas y culturales y que día con día adquiere mayor relevancia entre los productores locales y en la agricultura mundial.
+Internacionalmente, los insumos de control biológico son los productos de uso agrícola de mayor crecimiento comercial y en los que muchas de las empresas tradicionales de producción de insumos agrícolas están basando sus estrategias de crecimiento (CEPAL, 2023). El control biológico de plagas y enfermedades hoy es una realidad que complementa estrategias químicas, físicas y culturales y que día con día adquiere mayor relevancia entre los productores locales y en la agricultura mundial.
 
 2.5 Bioprotección
 
@@ -73,7 +73,7 @@ El desarrollo tecnológico de nuevas formas de protección de cultivos ha genera
 
 También como parte de las estrategias de fertilización se han desarrollado una serie de productos que actúan directamente en la nutrición de la planta, o que apoyan la nutrición. Algunos de estos insumos provienen de extractos de plantas, de animales, o son directamente bacterias y hongos.
 
-Toda esta gama de productos ha motivado un cambio en el concepto del control biológico, ampliando la definición de este y dando lugar al nacimiento de un nuevo término: la bioprotección (). Bajo este término de bioprotección se incluye no solo controladores biológicos, sino también biofertilizantes, extractos, reguladores de crecimiento, inductores de resistencia, mejoradores de suelo, coadyuvantes para el estrés vegetal y para la síntesis proteica. Este concepto es mucho más amplio y flexible para los productores, técnicos y científicos.
+Toda esta gama de productos ha motivado un cambio en el concepto del control biológico, ampliando la definición de este y dando lugar al nacimiento de un nuevo término: la bioprotección (International Biocontrol Manufacturers Association, 2018). Bajo este término de bioprotección se incluye no solo controladores biológicos, sino también biofertilizantes, extractos, reguladores de crecimiento, inductores de resistencia, mejoradores de suelo, coadyuvantes para el estrés vegetal y para la síntesis proteica. Este concepto es mucho más amplio y flexible para los productores, técnicos y científicos.
 
 Figura 2.3 El concepto de Bioprotección
 
@@ -85,15 +85,15 @@ También, por la naturaleza de algunos de estos organismos existen presentacione
 
 Es importante entender coma que en el mercado centroamericano se pueden conseguir controladores biológicos con diferente nivel de calidad y de tecnología usada para su producción es muy relevante que los usuarios entiendan que un producto que emplea mayor tecnología en su producción tiene una mejor calidad y normalmente coma un mejor desempeño en las fincas.
 
-Se pueden distinguir al menos cautro niveles tecnológicos  o tipologías para los biocontroladores disponibles en el América Latina (). El primer nivel es el artesanal, que requiere de poco equipo y su nivel tecnológico es bajo punto muchos productores locales de bioinsumos están en este nivel. Generalmente estos productos no están formulados y su vida útil y capacidad de almacenamiento es prácticamente inexistente. En este nivel de producción se encuentran los hongos producidos sobre cereales, o los concentrados de esporas lavados directamente en agua. También se encuentran las bacterias producidas en estañones o en envases sin control de la fermentación, sin determinación de cinéticas y sin preservación posterior.
+Se pueden distinguir al menos cuatro niveles tecnológicos  o tipologías para los biocontroladores disponibles en el América Latina (Bullor et al., 2023). El primer nivel es el artesanal, que requiere de poco equipo y su nivel tecnológico es bajo punto muchos productores locales de bioinsumos están en este nivel. Generalmente estos productos no están formulados y su vida útil y capacidad de almacenamiento es prácticamente inexistente. En este nivel de producción se encuentran los hongos producidos sobre cereales, o los concentrados de esporas lavados directamente en agua. También se encuentran las bacterias producidas en estañones o en envases sin control de la fermentación, sin determinación de cinéticas y sin preservación posterior.
 
 En el segundo nivel se encuentran los bioinsumos donde en su proceso de elaboración se ha empleado al menos una variante tecnológica, ya sea en la fermentación o en la formulación. Por ejemplo, los organismos que se producen mediante fermentación bifásica, es decir, un inoculo se fermenta de forma líquida y el producto final se fermenta de forma sólida. O los biocontroladores que sufren un proceso de deshidratación y posterior molido para reducir el tamaño de la partícula. Estos productos ya tienen algún nivel de vida útil sin utilizar refrigeración, pero aun así este tiempo es corto, normalmente menor a 10 días. Aunque existen algunos productos donde el hongo como ingrediente activo se ha deshidratado adecuadamente, pueden sobrevivir hasta 2 meses si se le incorpora algún material inerte.
 
-Los biocontroladores del tercer nivel generalmente sufren varios procesos físicos para su producción y en su formulación se incorporan distintos aditivos para conseguir diferentes cualidades (). Acá se encuentran las bacterias que son sedimentadas, luego son deshidratadas y se formulan con sustratos inertes mezclados con otros elementos que alargan su conservación o su resistencia. Igualmente encontramos los hongos que se deshidratan siguiendo protocolos estrictos, se tamizan o en los que se emplean las fuerzas dinámicas del aire y el peso de las esporas para su separación, y luego se formulan con diferentes materiales que permiten la preservación de la espora, su protección contra rayos ultravioleta, la adherencia a las hojas o a los tallos, etcétera. También los nematodos de actividad entomopatógena que se formulan en soluciones preservantes. Ya el país cuenta con algunas empresas que están ofreciendo este tipo de insumos, aunque por el momento, la mayoría de estos biocontroladores de tercer nivel vienen de empresas extranjeras que hacen sus procesos productivos sobre todo en Europa y Estados Unidos.
+Los biocontroladores del tercer nivel generalmente sufren varios procesos físicos para su producción y en su formulación se incorporan distintos aditivos para conseguir diferentes cualidades. Acá se encuentran las bacterias que son sedimentadas, luego son deshidratadas y se formulan con sustratos inertes mezclados con otros elementos que alargan su conservación o su resistencia. Igualmente encontramos los hongos que se deshidratan siguiendo protocolos estrictos, se tamizan o en los que se emplean las fuerzas dinámicas del aire y el peso de las esporas para su separación, y luego se formulan con diferentes materiales que permiten la preservación de la espora, su protección contra rayos ultravioleta, la adherencia a las hojas o a los tallos, etcétera. También los nematodos de actividad entomopatógena que se formulan en soluciones preservantes. Ya el país cuenta con algunas empresas que están ofreciendo este tipo de insumos, aunque por el momento, la mayoría de estos biocontroladores de tercer nivel vienen de empresas extranjeras que hacen sus procesos productivos sobre todo en Europa y Estados Unidos.
 
-Hay una nueva generación de bioinsumos, pueden constituir un cuarto nivel tecnológico, donde se utilizan procesos físicos y químicos de alta complejidad tecnológica para su formulación. Por ejemplo, el uso de hongos y bacterias dentro de micropartículas poliméricas, o el empleo de ácidos ribonucleicos de interferencia (RNAi) protegidos en nanopartículas, en micropartículas o en películas. Estas presentaciones comerciales están siendo introducidas en el mundo y presentan un enorme potencial en cuanto a aplicación, costos y efectividad ().
+Hay una nueva generación de bioinsumos, pueden constituir un cuarto nivel tecnológico, donde se utilizan procesos físicos y químicos de alta complejidad tecnológica para su formulación. Por ejemplo, el uso de hongos y bacterias dentro de micropartículas poliméricas, o el empleo de ácidos ribonucleicos de interferencia (RNAi) protegidos en nanopartículas, en micropartículas o en películas. Estas presentaciones comerciales están siendo introducidas en el mundo y presentan un enorme potencial en cuanto a aplicación, costos y efectividad (Bocos-Asenjo et al., 2025).
 
-Al igual que con los insumos químicos, los insumos biológicos pueden agruparse según su función ya sean fungicidas, bactericidas, insecticidas, fertilizantes, nematicidas, acaricidas, herbicidas y coadyuvantes. También dentro de los nuevos esquemas comerciales de venta se pueden presentar como inductores de resistencia, mejoradores de suelo, coadyuvantes en el estrés, promotores de crecimiento y reguladores hormonales ().
+Al igual que con los insumos químicos, los insumos biológicos pueden agruparse según su función ya sean fungicidas, bactericidas, insecticidas, fertilizantes, nematicidas, acaricidas, herbicidas y coadyuvantes. También dentro de los nuevos esquemas comerciales de venta se pueden presentar como inductores de resistencia, mejoradores de suelo, coadyuvantes en el estrés, promotores de crecimiento y reguladores hormonales (Goulet et al., 2023; du Jardin, P. 2015).
 
 Figura 2.4 Tipologías de los bioinsumos biológicos usados en América Latina.
 
@@ -121,7 +121,7 @@ Capítulo VII. Bioremediadores
 
 Capítulo VIII. Enmiendas y Acondicionadores de Suelo de Origen Orgánico
 
-Existen varios ingredientes activos (microorganismos o principios activos) que se repiten en varias categorías por estar inscritos de esta forma. Te recomienda familiarizarse con el uso del manual para obtener la información disponible de cada producto. En las clases prácticas enseñaremos cómo utilizarlo. Además, existe una versión como plataforma digital de libre acceso que se puede consultar acá:
+Existen varios ingredientes activos (microorganismos o principios activos) que se repiten en varias categorías por estar inscritos de esta forma. Te recomienda familiarizarse con el uso del manual para obtener la información disponible de cada producto. En las clases prácticas enseñaremos cómo utilizarlo. Además, existe una versión como plataforma digital de libre acceso que se puede solicitar a este correo electrónico: wirivera@itcr.ac.cr.
 
 2.8 Recomendaciones para el uso de insumos biológicos y categorías afines
 
@@ -189,11 +189,59 @@ En la aplicación y durante el desarrollo del cultivo:
 
 - Debe disponer de los empaques y envases de formar responsables. En nuestro país existe el programa de triple lavado para los envases y los empaques deben recogerte y disponerse adecuadamente. No los conserve en la finca por mucho tiempo y no los queme.
 
-El uso de bioinsumos es cada vez más frecuente, tanto por las necesidades del productor como por las exigencias de los mercados (). Un insumo biológico de la segunda y la tercera tipología del control biológico puede ser tan efectivo como un insumo químico. Pero el agricultor debe recordar que los insumos que usa deben tener elementos que aseguren su calidad.
+El uso de bioinsumos es cada vez más frecuente, tanto por las necesidades del productor como por las exigencias de los mercados (Marrone, P.G. 2024). Un insumo biológico de la segunda y la tercera tipología del control biológico puede ser tan efectivo como un insumo químico. Pero el agricultor debe recordar que los insumos que usa deben tener elementos que aseguren su calidad.
 
-Entre estos elementos el primero debe ser que el insumo tenga un número de registro de la autoridad nacional competente. Luego que las etiquetas y panfletos deben indicar la concentración, la viabilidad, la pureza y la eficacia contra la que fue desarrollado el producto. Un tercer elemento importante es poder contactar al distribuidor, formulador o fabricante. Los contactos de la empresa registrante y distribuidora, así como los detalles de los registros se pueden consultar en la plataforma: XXXXXXXXXXXXX.
+Entre estos elementos el primero debe ser que el insumo tenga un número de registro de la autoridad nacional competente. Luego que las etiquetas y panfletos deben indicar la concentración, la viabilidad, la pureza y la eficacia contra la que fue desarrollado el producto. Un tercer elemento importante es poder contactar al distribuidor, formulador o fabricante. En Costa Rica los contactos de la empresa registrante y distribuidora, así como los detalles de los registros se pueden consultar en la plataforma del Servicio Fitosanitario del Estado: https://app.sfe.go.cr/SFEInsumos/aspx/Seguridad/Home.aspx
 
 Bibliografía:
+
+Adeleke, E., Wills, S., & Carter, T. (2024). Dynamic soil properties for soil health (DSP4SH) database 1.0. Data in Brief, 54, 110478.
+
+Bautista, A., Etchevers, J., del Castillo, R. F., & Gutiérrez, C. (2004). La calidad del suelo y sus indicadores. Ecosistemas, 13(2), 90–97.
+
+Bender, S. F., Wagg, C., & van der Heijden, M. G. A. (2016). An underground revolution: Biodiversity and soil ecological engineering for agricultural sustainability. Trends in Ecology & Evolution, 31(6), 440–452.
+
+Berendsen, R. L., Pieterse, C. M. J., & Bakker, P. A. H. M. (2012). The rhizosphere microbiome and plant health. Trends in Plant Science, 17(8), 478–486.
+
+Bocos-Asenjo, I. T., Niño-Sánchez, J., Ginésy, M., & Diez, J. J. (2025). Spray-induced gene silencing to control plant pathogenic fungi: A review. Journal of Integrative Plant Biology, 67(2), 273–291.
+
+Brady, N. C., & Weil, R. R. (2016). The Nature and Properties of Soils (15.ª ed.). Pearson.
+
+Bullor, L., Braude, H., Monzón, J., Cotes Prado, A. M., Casavola, V., Carbajal Morón, N., & Risopoulos, J. (2023). Bioinsumos: Oportunidades de inversión en América Latina (Direcciones de inversión N.° 9). Organización de las Naciones Unidas para la Alimentación y la Agricultura. https://doi.org/10.4060/cc9060es.
+
+Bünemann, E. K., Bongiorno, G., Bai, Z., Creamer, R. E., De Deyn, G., de Goede, R., Fleskens, L., Geissen, V., Kuyper, T. W., Mäder, P., Pulleman, M., Sukkel, W., van Groenigen, J. W., & Brussaard, L. (2018). Soil quality – A critical review. Soil Biology and Biochemistry, 120, 105–125.
+
+Centre for Agriculture and Bioscience International. (2025, 27 de junio). Guía de bioprotección en la práctica. CABI BioProtection Portal.
+
+Comisión Económica para América Latina y el Caribe. (2023). Bioinsumos de uso agrícola en América Latina y el Caribe: contexto, marco regulatorio y políticas públicas. Naciones Unidas / CEPAL. Repositorio CEPAL
+
+Delgado, A., & Gómez, J. A. (2017). El suelo: propiedades biológicas, físicas y químicas. Universidad de León / Publicaciones técnicas agrarias.
+
+du Jardin, P. (2015). Plant biostimulants: Definition, concept, main categories and regulation. Scientia Horticulturae, 196, 3–14.
+
+Goulet, F., Hubert, B., & Salles-Filho, S. (2023). Bioinsumos de uso agrícola: Análisis de políticas públicas y marcos regulatorios en América Latina (Documentos de Proyectos LC/TS.2023/145). Comisión Económica para América Latina y el Caribe (CEPAL).
+
+Hajek, A. E., & Eilenberg, J. (2018). Natural enemies: An introduction to biological control (2.ª ed.). Cambridge University Press.
+
+Hartmann, M., Frey, B., Mayer, J., Mäder, P., & Widmer, F. (2015). Distinct soil microbial diversity under long-term organic and conventional farming. The ISME Journal, 9(5), 1177–1194.
+
+International Biocontrol Manufacturers Association. (2018). IBMA definition – Bioprotection as the global term for all biocontrol technologies. IBMA Global.https://ibma-global.org/wp-content/uploads/2022/03/ibmadefinitionleafletweb.pdf
+
+Marrone, P. G. (2024). Status of the biopesticide market and future prospects. New Biotechnology, 81, 1–8.
+
+Méndez, J. C., & Bertsch, F. (2012). Guía para la interpretación de la fertilidad de los suelos de Costa Rica. Asociación Costarricense de la Ciencia del Suelo.
+
+Nardi, S., Schiavon, M., & Francioso, O. (2021). Chemical structure and biological activity of humic substances define their role as plant growth promoters. Molecules, 26(8), 2256.
+
+Organización de las Naciones Unidas para la Alimentación y la Agricultura. (2011). El estado de los recursos de tierras y aguas del mundo para la alimentación y la agricultura: La gestión de los sistemas en situación de riesgo. FAO.fao.org
+
+Organización de las Naciones Unidas para la Alimentación y la Agricultura. (2017). Carbono orgánico del suelo: el potencial oculto. FAO.
+
+fao.org
+
+Porta, J., López-Acevedo, M., & Poch, R. M. (2019). Edafología: Uso y protección de suelos (4.ª ed.). Ediciones Mundi-Prensa.
+
+Stenberg, J. A., Sundh, I., Becher, P. G., Björkman, C., Dubey, M., Egan, P. A., Friberg, H., Gil, J. F., Jensen, D. F., Jonsson, M., Karlsson, M., Khalil, S., Ninkovic, V., Rehermann, G., Vetukuri, R. R., & Viketoft, M. (2021). When is it biological control? A framework of definitions, mechanisms, and classifications. Journal of Pest Science, 94(3), 665–676.
 
 
 
@@ -214,3 +262,18 @@ Agregación | pH | Hongos patógenos
  | Capacidad de intercambio catiónico | Levaduras totales
 
  | Relaciones de cationes intercambiables | 
+
+
+### Imagenes del documento
+
+
+<!-- FUENTE: un .docx no conserva la posicion de las imagenes en el texto; ubicarlas al redactar 02-libro.md. -->
+
+
+![](../../../diseno/assets/cap04/fig-2-4-niveles-tecnologicos.jpeg)
+
+![](../../../diseno/assets/cap04/fig-2-3-bioproteccion.jpeg)
+
+![](../../../diseno/assets/cap04/fig-2-2-cuidados-salud-del-suelo.jpeg)
+
+![](../../../diseno/assets/cap04/fig-2-1-salud-del-suelo.jpeg)

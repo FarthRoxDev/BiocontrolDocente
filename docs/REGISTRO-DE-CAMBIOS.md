@@ -32,6 +32,12 @@ historial de git.
 | 8 dic | **La edición docente completa pagina idéntica a la del productor**: las cinco guías de clase van juntas al final, en un apéndice, fuera del índice general. Antes iban intercaladas y corrían todo desde el módulo 2 |
 | 8 dic | **Todo dice «módulo»**: 158 apariciones de «capítulo» en texto, guion y diapositivas, más la apertura («Módulo 4», no «Capítulo 01»), el índice y el resumen de cada módulo |
 | 8 dic | La instrucción de los ejercicios dice «Al final del módulo están las respuestas» |
+| 11 dic | Nueva paginación tras el documento revisado de Rivera (el módulo 2 crece 3 páginas; el libro pasa de 151 a 154). Módulo 1: 8–33 · Módulo 2: 34–67 · Módulo 3.1: 68–106 · Módulo 3.2: 107–131 · Módulo 4: 132–154. Las 425 citas en prosa se trasladaron **por contenido** (`remapear_paginas.py`), no sumando un número fijo, porque el módulo 2 se estiró de forma desigual |
+| 11 dic | **Citas a tablas, figuras y actividades corregidas en guiones y diapositivas.** 18 citas «Tabla X, página N» apuntaban una página antes de donde se imprime la tabla (módulos 2, 3.1, 3.2 y 4); 14 citas a actividades, lo mismo (módulos 1, 2, 3.1 y 4); los pies de 8 diapositivas de los módulos 3.1 y 3.2 decían «Figura 2 del libro, página 74» con la numeración vieja: ahora «Figura 3.1.2, página 75» |
+| 11 dic | Guiones y notas del expositor dicen «Tabla 3.1.5», como el libro, en lugar del «Cuadro 4» del material del docente. En el módulo 3.1 la numeración no coincide (el libro tiene más tablas que la fuente): Cuadro 2 → Tabla 3.1.3, Cuadro 4 → 3.1.5, Cuadro 5 → 3.1.8, Cuadro 6 → 3.1.10, Cuadro 7 → 3.1.12 |
+| 11 dic | Concordancia rota por el cambio de «Cuadro» a «Tabla» de diciembre: «Copie **el** Tabla 3.1.4», «**del** Tabla 2.1» → «la Tabla», «de la Tabla» (6 casos). En el módulo 3.1 además apuntaban a la tabla equivocada: la hoja de registro es la 3.1.5, no la 3.1.4; el historial de aplicaciones es la 3.1.12, no la 3.1.7; las situaciones que se confunden con resistencia, la 3.1.10, no la 3.1.6 |
+| 11 dic | Bloque nuevo `:::referencias` para la bibliografía del docente: letra chica, sangría francesa, alineada a la izquierda. Va antes del resumen, que sigue cerrando el módulo |
+| 11 dic | Las figuras verticales se imprimen con un alto máximo de 185 mm para que compartan página con el texto |
 | 7 dic | **Edición docente idéntica al libro del productor hasta la guía.** Antes, los títulos de la guía de clase entraban al índice (41 entradas de más en un solo módulo) y la guía se insertaba entre el cuerpo y los ejercicios; todo se corría y las páginas que cita el guion no coincidían con el ejemplar del docente. Ahora la guía va al final de cada módulo, fuera del índice, y la clave conserva su salto de página |
 
 ---
@@ -66,7 +72,8 @@ dos calcos de oficina.
 **Dr. William Rivera Méndez** · carpeta `cap04`
 
 **Fuente:** documento Word del docente (26 nov). Sin imágenes incrustadas; las
-citas bibliográficas quedaron vacías al exportar.
+citas bibliográficas quedaron vacías al exportar. Reemplazado el 11 dic por la
+versión revisada, con figuras y bibliografía (ver abajo).
 
 **Correcciones de redacción (4 dic)**
 
@@ -85,6 +92,21 @@ Además: siete calcos académicos («altamente susceptibles», «a nivel
 internacional», «disponibles reglamentariamente», «en el marco de trabajo
 de»…) y un contraste que la fuente no sostenía. La frase central del capítulo,
 que es del docente, se dejó intacta.
+
+**Documento revisado del docente (11 dic)** — `Capitulo_2._Salud_del_suelo_y_control_biológico.docx`
+
+| Qué | Cómo quedó |
+|---|---|
+| Las cuatro figuras (2.1 a 2.4) | Llegaron como imágenes. Entran al libro: Figura 2.1 en «Calidad y salud» (pág. 37), 2.2 en «Las cuatro formas» (pág. 38), 2.3 en «Bioprotección» (pág. 46) y 2.4 en «Los cuatro niveles» (pág. 49). Las cuatro venían juntas al final del Word; su ubicación la decidimos por tema |
+| 19 citas vacías «()» | Completas en el documento nuevo. La bibliografía (23 referencias) va al final del módulo, sección «Referencias» |
+| Plataforma de registros («XXXXXXXXXXXXX») | Ahora es la plataforma de insumos del SFE (`app.sfe.go.cr/SFEInsumos/…`), con registros y contactos de registrante y distribuidor |
+| Manual de libre acceso (en blanco) | El documento indica que la versión digital se pide por correo al docente (`wirivera@itcr.ac.cr`) |
+| Guía docente y notas del expositor | Los avisos «la figura no venía» pasan a «mostrar la Figura 2.x del libro»; las direcciones remiten a la página impresa |
+| Diapositiva de cierre | Apuntaba a «Criterios de calidad» (pág. 57); ahora al resumen (pág. 60), como en los demás módulos |
+| Falso positivo del cambio capítulo → módulo | «dos módulos del manual» → «dos **categorías** del manual» (libro y nota de la diapositiva 13) |
+
+Sigue pendiente: vida útil del cuarto nivel, rangos de la Tabla 2.1, usos por
+etapa del cultivo y casos concretos de biocontrol (el documento revisado no los trae).
 
 ---
 

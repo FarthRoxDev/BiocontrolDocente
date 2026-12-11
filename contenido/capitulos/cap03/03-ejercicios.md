@@ -16,7 +16,7 @@ verla. El razonamiento ampliado de cada uno está en la edición docente.
 ## A. Selección única
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**1. Daño, síntoma y causa** *(página 67)*
+**1. Daño, síntoma y causa** *(página 70)*
 
 Usted encuentra hojas amarillas en un sector del lote. Esa observación es:
 
@@ -27,7 +27,7 @@ Usted encuentra hojas amarillas en un sector del lote. Esa observación es:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**2. El insecto encontrado** *(página 68)*
+**2. El insecto encontrado** *(página 71)*
 
 Durante el recorrido encuentra un insecto caminando sobre una hoja perforada. Lo
 correcto es concluir que:
@@ -39,7 +39,7 @@ correcto es concluir que:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**3. Para qué sirve el recorrido en W** *(página 73)*
+**3. Para qué sirve el recorrido en W** *(página 76)*
 
 El propósito del recorrido en W o en zigzag es:
 
@@ -50,7 +50,7 @@ El propósito del recorrido en W o en zigzag es:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**4. Trampa amarilla o azul** *(página 76)*
+**4. Trampa amarilla o azul** *(página 79)*
 
 Usted ya confirmó que su problema son trips y quiere seguir su actividad de forma
 dirigida. La trampa más indicada es:
@@ -62,7 +62,7 @@ dirigida. La trampa más indicada es:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**5. Umbral de acción** *(página 81)*
+**5. Umbral de acción** *(página 84)*
 
 La diferencia entre el umbral de acción y el nivel de daño económico es que:
 
@@ -73,7 +73,7 @@ La diferencia entre el umbral de acción y el nivel de daño económico es que:
 :::
 
 :::ejercicio{tipo="seleccion" renglones=1}
-**6. Rotación real** *(página 91)*
+**6. Rotación real** *(página 94)*
 
 Usted aplicó tres productos de marcas distintas contra la misma plaga en un mes.
 Para saber si de verdad rotó, debe mirar:
@@ -89,7 +89,7 @@ Para saber si de verdad rotó, debe mirar:
 ## B. Falso o verdadero
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**7. Diagnóstico y monitoreo** *(páginas 67 a 77)*
+**7. Diagnóstico y monitoreo** *(páginas 70 a 80)*
 
 | # | Afirmación | F | V |
 |---|---|---|---|
@@ -101,7 +101,7 @@ Para saber si de verdad rotó, debe mirar:
 :::
 
 :::ejercicio{tipo="falso-verdadero" renglones=0}
-**8. Decisión, MIP y resistencia** *(páginas 81 a 93)*
+**8. Decisión, MIP y resistencia** *(páginas 84 a 96)*
 
 | # | Afirmación | F | V |
 |---|---|---|---|
@@ -117,7 +117,7 @@ Para saber si de verdad rotó, debe mirar:
 ## C. Relacionar columnas
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**9. Lo que se ve y el tipo de daño** *(página 68)*
+**9. Lo que se ve y el tipo de daño** *(página 71)*
 
 Una la manifestación de la izquierda con el tipo de daño de la derecha.
 
@@ -131,7 +131,7 @@ Una la manifestación de la izquierda con el tipo de daño de la derecha.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**10. Nivel del MIP y medida** *(páginas 84 a 87)*
+**10. Nivel del MIP y medida** *(páginas 87 a 90)*
 
 | # | Medida | | Nivel |
 |---|---|---|---|
@@ -142,7 +142,7 @@ Una la manifestación de la izquierda con el tipo de daño de la derecha.
 :::
 
 :::ejercicio{tipo="relacionar" renglones=0}
-**11. Lectura del monitoreo y respuesta** *(página 82)*
+**11. Lectura del monitoreo y respuesta** *(página 85)*
 
 | # | Situación observada | | Respuesta |
 |---|---|---|---|
@@ -158,7 +158,7 @@ Una la manifestación de la izquierda con el tipo de daño de la derecha.
 ## D. Casos de campo
 
 :::ejercicio{tipo="caso" renglones=8 recuadro=si}
-**12. El recorrido de don Rafael** *(páginas 70 a 78)*
+**12. El recorrido de don Rafael** *(páginas 73 a 81)*
 
 Don Rafael tiene chile en Cartago. Entra al lote por el portón, camina cien metros
 por el camino principal, revisa seis plantas que se ven feas y sale. Anota en un
@@ -172,7 +172,7 @@ Al ver el «12» decide aplicar un insecticida de amplio espectro a todo el lote
 :::
 
 :::ejercicio{tipo="caso" renglones=8 recuadro=si}
-**13. La mosca blanca que no se muere** *(páginas 89 a 94)*
+**13. La mosca blanca que no se muere** *(páginas 92 a 97)*
 
 Doña Marta tiene tomate. Aplicó contra mosca blanca el 1 de mayo con el Producto
 A y le fue bien. El 12 de mayo volvió a aplicar, esta vez con el Producto B, de
@@ -199,7 +199,7 @@ resistencia.
 ## E. Cálculo sencillo
 
 :::ejercicio{tipo="calculo" renglones=8 recuadro=si}
-**14. Mantener la serie comparable** *(páginas 78 y 79)*
+**14. Mantener la serie comparable** *(páginas 81 y 82)*
 
 En su lote usted usa la unidad **adultos por trampa por siete días**, igual que la
 hoja de registro del libro.
